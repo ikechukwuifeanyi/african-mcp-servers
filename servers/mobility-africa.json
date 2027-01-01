@@ -1,0 +1,11 @@
+{
+  "name": "Mobility MCP Africa",
+  "summary": "Offers one way for agents to search, book and track rides, which any ride company can plug into.",
+  "countries": [],
+  "purpose": "transport",
+  "maker": "bamikalea",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can book a ride once a ride company is connected.",
+  "repo": "bamikalea/mobility-mcp-africa"
+}

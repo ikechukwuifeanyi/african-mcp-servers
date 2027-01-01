@@ -1,0 +1,13 @@
+{
+  "name": "African Speech Corpora",
+  "summary": "Helps researchers choose speech recordings by measured quality, starting with Wolof.",
+  "countries": [
+    "SN"
+  ],
+  "purpose": "language",
+  "maker": "papasega",
+  "official": false,
+  "money": "none",
+  "repo": "papasega/african-speech-mcp",
+  "pypi": "african-speech-mcp"
+}

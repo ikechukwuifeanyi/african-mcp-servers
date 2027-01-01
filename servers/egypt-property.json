@@ -1,0 +1,13 @@
+{
+  "name": "Egypt property prices",
+  "summary": "Gives the median asking price per square metre and current listings in Egypt.",
+  "countries": [
+    "EG"
+  ],
+  "purpose": "property",
+  "maker": "Retalista",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://www.retalista.com/mcp",
+  "website": "https://www.retalista.com/mcp"
+}

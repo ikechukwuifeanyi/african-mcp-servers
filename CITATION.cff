@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this list or its data, please cite it.
+title: "Motor Park: African MCP servers"
+type: dataset
+abstract: A list of MCP servers for people in African countries, with a daily check of each hosted one.
+authors:
+  - name: Ifeanyi Ikechukwu
+version: 1.0.0
+date-released: 2027-01-01
+license: CC-BY-4.0
+repository-code: https://github.com/ikechukwuifeanyi/african-mcp-servers
+url: https://ikechukwuifeanyi.github.io/african-mcp-servers/
+keywords: [MCP, Model Context Protocol, Africa, Nigeria, AI agents]

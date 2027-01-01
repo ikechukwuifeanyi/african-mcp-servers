@@ -1,0 +1,13 @@
+{
+  "name": "Morocco statistics",
+  "summary": "Reads the quarterly bulletin of Morocco's planning commission.",
+  "countries": [
+    "MA"
+  ],
+  "purpose": "government",
+  "maker": "Pipeworx",
+  "official": false,
+  "money": "none",
+  "repo": "pipeworx-io/mcp-morocco-hcp-statistics",
+  "endpoint": "https://gateway.pipeworx.io/morocco-hcp-statistics/mcp"
+}

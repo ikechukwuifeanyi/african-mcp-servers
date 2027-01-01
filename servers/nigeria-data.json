@@ -1,0 +1,12 @@
+{
+  "name": "Nigeria MCP",
+  "summary": "Twelve small servers for Nigerian data: states and LGAs, exchange rates, health facilities, trade, sanctions and more.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "government",
+  "maker": "Wycord",
+  "official": true,
+  "money": "none",
+  "repo": "wycord/nigeria-mcp"
+}

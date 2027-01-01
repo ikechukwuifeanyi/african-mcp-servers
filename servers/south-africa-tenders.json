@@ -1,0 +1,13 @@
+{
+  "name": "South African tenders",
+  "summary": "Searches public tenders published by South Africa's National Treasury.",
+  "countries": [
+    "ZA"
+  ],
+  "purpose": "government",
+  "maker": "Pipeworx",
+  "official": false,
+  "money": "none",
+  "repo": "pipeworx-io/mcp-south-africa-tenders",
+  "endpoint": "https://gateway.pipeworx.io/south-africa-tenders/mcp"
+}

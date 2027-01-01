@@ -1,0 +1,13 @@
+{
+  "name": "Harmattan",
+  "summary": "Checks FHIR health records against the standard and real Nigerian situations, and gives the fix. Works offline.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "health",
+  "maker": "Harmattan",
+  "official": true,
+  "money": "none",
+  "repo": "harmattan-fhir/harmattan",
+  "website": "https://harmattan-fhir.github.io/harmattan/"
+}

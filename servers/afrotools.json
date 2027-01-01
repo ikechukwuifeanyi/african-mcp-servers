@@ -1,0 +1,11 @@
+{
+  "name": "Afro.tools",
+  "summary": "Gives coding agents exact descriptions of African APIs, with working examples.",
+  "countries": [],
+  "purpose": "developers",
+  "maker": "Afro.tools",
+  "official": true,
+  "money": "none",
+  "repo": "afrotools/afrotools",
+  "endpoint": "https://mcp.afro.tools/mcp"
+}

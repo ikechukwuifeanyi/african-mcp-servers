@@ -1,0 +1,17 @@
+name: Correct or remove a server
+description: Something on a page is wrong, or you own a server and want it taken out.
+title: "Correct: "
+labels: [correction]
+body:
+  - type: input
+    id: server
+    attributes:
+      label: Which server?
+      placeholder: A name, or the address of its page
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is right?
+      description: A link that shows it helps. To take out your own server, say so here. No reason is needed.
+    validations: {required: true}

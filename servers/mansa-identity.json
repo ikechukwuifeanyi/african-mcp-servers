@@ -1,0 +1,11 @@
+{
+  "name": "Mansa African Identity",
+  "summary": "Looks up African bank codes, account names, mobile networks, holidays and currencies.",
+  "countries": [],
+  "purpose": "banking",
+  "maker": "Mansa",
+  "official": true,
+  "money": "none",
+  "repo": "HeyZod/mansa-african-identity-mcp",
+  "endpoint": "https://mansaapi.com/api/mcp"
+}

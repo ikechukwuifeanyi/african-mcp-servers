@@ -1,0 +1,18 @@
+{
+  "name": "Islam West Africa Collection",
+  "summary": "Searches thousands of newspaper articles and publications on Islam in West Africa.",
+  "countries": [
+    "BF",
+    "BJ",
+    "CI",
+    "NE",
+    "NG",
+    "TG"
+  ],
+  "purpose": "research",
+  "maker": "ZMO",
+  "official": true,
+  "money": "none",
+  "repo": "fmadore/iwac-mcp-server",
+  "endpoint": "https://islam.zmo.de/mcp/"
+}

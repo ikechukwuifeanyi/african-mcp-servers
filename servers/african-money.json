@@ -1,0 +1,11 @@
+{
+  "name": "African Money",
+  "summary": "Works out take-home pay and mobile money fees, and gives central bank rates, for 12 African countries.",
+  "countries": [],
+  "purpose": "tax",
+  "maker": "Mulabase",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://mulabase.com/mcp/",
+  "website": "https://mulabase.com/developers/"
+}

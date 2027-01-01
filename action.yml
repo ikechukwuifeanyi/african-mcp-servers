@@ -1,0 +1,34 @@
+name: Check an MCP server
+description: Reads the tools of an MCP server, says what stands out, and fails when they differ from the ones you agreed to.
+author: Ifeanyi Ikechukwu
+branding:
+  icon: check-square
+  color: yellow
+inputs:
+  url:
+    description: The address of the server.
+    required: true
+  known:
+    description: A file in your repository with the tools you last agreed to. The step fails when they differ.
+  token:
+    description: A bearer token, if the server needs one. Use a secret.
+  local:
+    description: Set to true to allow http and a server started in the same job.
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: 24
+    - shell: bash
+      env:
+        URL: ${{ inputs.url }}
+        KNOWN: ${{ inputs.known }}
+        MCP_TOKEN: ${{ inputs.token }}
+        LOCAL: ${{ inputs.local }}
+      run: |
+        args=(check "$URL")
+        if [ -n "$KNOWN" ]; then args+=(--known "$KNOWN"); fi
+        if [ "$LOCAL" = true ]; then args+=(--local); fi
+        node "$GITHUB_ACTION_PATH/src/cli.ts" "${args[@]}"

@@ -1,0 +1,11 @@
+{
+  "name": "FounderStack Africa",
+  "summary": "Finds startup tools, funding programmes and company profiles by country and sector.",
+  "countries": [],
+  "purpose": "business",
+  "maker": "FounderStack Africa",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://founderstackafrica.com/mcp",
+  "website": "https://founderstackafrica.com/use-with-ai"
+}

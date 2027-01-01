@@ -1,0 +1,17 @@
+{
+  "name": "Paystack, read only",
+  "summary": "Looks up payments, subscriptions and settlements in a live Paystack account, using a fixed list of read requests.",
+  "countries": [
+    "NG",
+    "GH",
+    "KE",
+    "ZA",
+    "CI"
+  ],
+  "purpose": "payments",
+  "maker": "pushthev1be",
+  "official": false,
+  "money": "reads",
+  "moneyNote": "Sees live payments. Has no request that charges, refunds or transfers.",
+  "repo": "pushthev1be/paystack-readonly-mcp"
+}

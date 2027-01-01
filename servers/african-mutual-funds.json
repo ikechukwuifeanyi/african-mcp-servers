@@ -1,0 +1,13 @@
+{
+  "name": "African Mutual Funds",
+  "summary": "Gives Nigerian mutual fund returns and pension fund allocation, month by month.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "markets",
+  "maker": "African Mutual Funds",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://www.africanmutualfunds.com/mcp",
+  "website": "https://www.africanmutualfunds.com/"
+}

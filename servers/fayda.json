@@ -1,0 +1,12 @@
+{
+  "name": "Fayda ID",
+  "summary": "Verifies people with Ethiopia's Fayda national ID, online or from the QR code.",
+  "countries": [
+    "ET"
+  ],
+  "purpose": "identity",
+  "maker": "izzy-Ti",
+  "official": false,
+  "money": "none",
+  "repo": "izzy-Ti/fayda-mcp"
+}

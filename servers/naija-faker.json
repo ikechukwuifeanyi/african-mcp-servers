@@ -1,0 +1,13 @@
+{
+  "name": "Naija Faker",
+  "summary": "Makes invented Nigerian names, addresses and phone numbers for testing software.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "developers",
+  "maker": "Codegrenade",
+  "official": false,
+  "money": "none",
+  "repo": "kodegrenade/naija-faker-mcp",
+  "npm": "@codegrenade/naija-faker-mcp"
+}

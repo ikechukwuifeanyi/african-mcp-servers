@@ -1,0 +1,12 @@
+{
+  "name": "Ghana Health Access",
+  "summary": "Answers how far the nearest hospital or clinic is, using OpenStreetMap.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "health",
+  "maker": "Frank Osei",
+  "official": false,
+  "money": "none",
+  "repo": "frank-osei/ghana-health-access-mcp"
+}

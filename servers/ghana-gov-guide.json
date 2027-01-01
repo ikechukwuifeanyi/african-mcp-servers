@@ -1,0 +1,13 @@
+{
+  "name": "Ghana public services guide",
+  "summary": "Gives the steps, documents and fees for public services in Ghana, and checks agency web addresses.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "government",
+  "maker": "Kweku Anansi",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://kwekuanansi.ai/mcp/ghana-gov-guide",
+  "website": "https://kwekuanansi.ai/plugins"
+}

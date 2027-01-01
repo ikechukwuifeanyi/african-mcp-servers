@@ -1,0 +1,13 @@
+{
+  "name": "Safaricom Daraja for PHP",
+  "summary": "Connects to M-Pesa for customer payments, payouts, balances and transaction checks.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "payments",
+  "maker": "Meshack Musyoka",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can send money from a business to customers and other businesses.",
+  "repo": "Meshhack/safaricom-daraja-mcp"
+}

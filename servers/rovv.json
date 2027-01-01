@@ -1,0 +1,12 @@
+{
+  "name": "Rovv rides",
+  "summary": "Estimates fares, books rides and follows trips in African cities.",
+  "countries": [],
+  "purpose": "transport",
+  "maker": "Rovv",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "Can book a ride that costs money.",
+  "endpoint": "https://rovvafrica.com/api/v1/mcp",
+  "website": "https://rovvafrica.com"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Egyptian ID reader",
+  "summary": "Reads the details on an Egyptian national ID card, entirely on your own computer.",
+  "countries": [
+    "EG"
+  ],
+  "purpose": "identity",
+  "maker": "Hassan Salama",
+  "official": false,
+  "money": "none",
+  "repo": "HassanSalama2001/Egyptian-National-ID-Open-Source",
+  "pypi": "egyptian-national-id-ocr"
+}

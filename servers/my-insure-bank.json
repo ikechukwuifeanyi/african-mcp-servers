@@ -1,0 +1,14 @@
+{
+  "name": "My Insure Bank",
+  "summary": "Compares insurance quotes from Nigerian insurers and gives a link for buying the policy.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "insurance",
+  "maker": "My Insure Bank",
+  "official": true,
+  "money": "none",
+  "moneyNote": "Payment happens on the company's own page, never through the agent.",
+  "repo": "ignitesolutions-op/mib-mcp",
+  "endpoint": "https://mcp.myinsurebank.com/mcp"
+}

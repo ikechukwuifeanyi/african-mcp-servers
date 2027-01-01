@@ -1,0 +1,13 @@
+# Names in the MCP Registry that were looked at and left out, one pattern on each line. * stands for anything.
+# The weekly search skips them.
+# Directories, booking pages and price lists written mainly for search engines:
+com.spas*
+com.expat*
+com.aitrainingjobs*
+uk.crash-slots/*
+com.esimkenya/*
+io.github.CloudCorpRecords/*
+africa.transfersco/*
+il.co.moroc/*
+# One server for each time zone:
+io.github.sadri-dridi/*

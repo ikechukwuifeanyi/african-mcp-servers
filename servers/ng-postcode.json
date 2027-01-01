@@ -1,0 +1,14 @@
+{
+  "name": "NG Postcode",
+  "summary": "Checks Nigeria's new building-level postcodes and turns described addresses into them.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "places",
+  "maker": "Adeniyi Kayode",
+  "official": false,
+  "money": "none",
+  "repo": "Adeniyikayodee/ng-postcode",
+  "npm": "ng-postcode-mcp",
+  "pypi": "ng-postcode-mcp"
+}

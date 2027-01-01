@@ -1,0 +1,12 @@
+{
+  "name": "Africa Payments",
+  "summary": "Brings M-Pesa, Paystack, MTN MoMo and other payment companies into one server.",
+  "countries": [],
+  "purpose": "payments",
+  "maker": "KenyaClaw",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can request payments, send payouts and reverse them.",
+  "repo": "kenyaclaw/africa-payments-mcp",
+  "npm": "@kenyaclaw/africa-payments-mcp"
+}

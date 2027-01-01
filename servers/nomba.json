@@ -1,0 +1,14 @@
+{
+  "name": "Nomba",
+  "summary": "Checks balances and transactions in Nomba, and can pay people, buy airtime and settle bills when you allow it.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "payments",
+  "maker": "NombaOSS",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Money tools are off until you switch them on, and it starts in the sandbox.",
+  "repo": "NombaOSS/nomba-mcp",
+  "npm": "@nombaoss/nomba-mcp"
+}

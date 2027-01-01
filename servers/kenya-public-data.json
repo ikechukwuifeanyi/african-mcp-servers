@@ -1,0 +1,12 @@
+{
+  "name": "Kenya public data",
+  "summary": "Reads public records on counties, institutions, health facilities, budgets and tenders.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "government",
+  "maker": "devstephenke",
+  "official": false,
+  "money": "none",
+  "repo": "devstephenke-sys/kenya-mcp"
+}

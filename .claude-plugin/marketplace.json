@@ -1,0 +1,516 @@
+{
+  "name": "motor-park",
+  "description": "African MCP servers that run online. Install only the ones you need.",
+  "owner": {
+    "name": "Ifeanyi Ikechukwu"
+  },
+  "plugins": [
+    {
+      "name": "africa-compliance",
+      "source": "./plugins/hosted",
+      "description": "Gives public holidays, VAT, withholding tax and filing deadlines for 54 African countries.",
+      "category": "tax",
+      "homepage": "https://africacompliancedata.com",
+      "mcpServers": {
+        "africa-compliance": {
+          "type": "http",
+          "url": "https://api.africacompliancedata.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "africa-pay",
+      "source": "./plugins/hosted",
+      "description": "Works out take-home pay and payroll deductions in Ghana, Kenya, Nigeria and South Africa.",
+      "category": "tax",
+      "homepage": "https://kwekuanansi.ai/plugins",
+      "mcpServers": {
+        "africa-pay": {
+          "type": "http",
+          "url": "https://kwekuanansi.ai/mcp/africa-pay"
+        }
+      }
+    },
+    {
+      "name": "africa-scam-check",
+      "source": "./plugins/hosted",
+      "description": "Compares a message or call with known fraud patterns in Kenya and Nigeria, and says where to report it.",
+      "category": "safety",
+      "homepage": "https://kwekuanansi.ai/plugins",
+      "mcpServers": {
+        "africa-scam-check": {
+          "type": "http",
+          "url": "https://kwekuanansi.ai/mcp/africa-scam-check"
+        }
+      }
+    },
+    {
+      "name": "african-charter",
+      "source": "./plugins/hosted",
+      "description": "Searches decisions of the African Commission and the African Court on Human and Peoples' Rights.",
+      "category": "law",
+      "homepage": "https://github.com/lszoszk/mcp-banjul",
+      "mcpServers": {
+        "african-charter": {
+          "type": "http",
+          "url": "https://150.254.115.204/banjul-mcp/mcp"
+        }
+      }
+    },
+    {
+      "name": "african-court",
+      "source": "./plugins/hosted",
+      "description": "Finds cases and decisions of the African Court on Human and Peoples' Rights.",
+      "category": "law",
+      "homepage": "https://github.com/pipeworx-io/mcp-african-court",
+      "mcpServers": {
+        "african-court": {
+          "type": "http",
+          "url": "https://gateway.pipeworx.io/african-court/mcp"
+        }
+      }
+    },
+    {
+      "name": "african-money",
+      "source": "./plugins/hosted",
+      "description": "Works out take-home pay and mobile money fees, and gives central bank rates, for 12 African countries.",
+      "category": "tax",
+      "homepage": "https://mulabase.com/developers/",
+      "mcpServers": {
+        "african-money": {
+          "type": "http",
+          "url": "https://mulabase.com/mcp/"
+        }
+      }
+    },
+    {
+      "name": "african-mutual-funds",
+      "source": "./plugins/hosted",
+      "description": "Gives Nigerian mutual fund returns and pension fund allocation, month by month.",
+      "category": "markets",
+      "homepage": "https://www.africanmutualfunds.com/",
+      "mcpServers": {
+        "african-mutual-funds": {
+          "type": "http",
+          "url": "https://www.africanmutualfunds.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "africas-talking",
+      "source": "./plugins/hosted",
+      "description": "Sends SMS, airtime, mobile data and voice calls through Africa's Talking, and checks the balance. Take care: Spends the account's balance on SMS, airtime, data and calls.",
+      "category": "messaging",
+      "homepage": "https://github.com/m190/usefulapi-mcp",
+      "mcpServers": {
+        "africas-talking": {
+          "type": "http",
+          "url": "https://africas-talking.usefulapi.io/mcp"
+        }
+      }
+    },
+    {
+      "name": "afrotools",
+      "source": "./plugins/hosted",
+      "description": "Gives coding agents exact descriptions of African APIs, with working examples.",
+      "category": "developers",
+      "homepage": "https://github.com/afrotools/afrotools",
+      "mcpServers": {
+        "afrotools": {
+          "type": "http",
+          "url": "https://mcp.afro.tools/mcp"
+        }
+      }
+    },
+    {
+      "name": "aloc",
+      "source": "./plugins/hosted",
+      "description": "Serves past WAEC, JAMB, NECO and Post-UTME questions, with the curriculum and worked answers.",
+      "category": "education",
+      "homepage": "https://github.com/MaSSTeck/aloc-mcp-server",
+      "mcpServers": {
+        "aloc": {
+          "type": "http",
+          "url": "https://aloc.com.ng/mcp/v1"
+        }
+      }
+    },
+    {
+      "name": "cv-chap-chap",
+      "source": "./plugins/hosted",
+      "description": "Checks a CV, explains what employers expect in different countries and finds jobs in Tanzania.",
+      "category": "jobs",
+      "homepage": "https://www.cvchapchap.com/ai-connector",
+      "mcpServers": {
+        "cv-chap-chap": {
+          "type": "http",
+          "url": "https://www.cvchapchap.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "divisi",
+      "source": "./plugins/hosted",
+      "description": "Gives farmers planting dates, pest guides and market prices, and keeps farm and sales records.",
+      "category": "farming",
+      "homepage": "https://divisi.africa/connect-ai/",
+      "mcpServers": {
+        "divisi": {
+          "type": "http",
+          "url": "https://mcp.divisi.africa"
+        }
+      }
+    },
+    {
+      "name": "egypt-property",
+      "source": "./plugins/hosted",
+      "description": "Gives the median asking price per square metre and current listings in Egypt.",
+      "category": "property",
+      "homepage": "https://www.retalista.com/mcp",
+      "mcpServers": {
+        "egypt-property": {
+          "type": "http",
+          "url": "https://www.retalista.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "flutterwave-readonly",
+      "source": "./plugins/hosted",
+      "description": "Looks up Flutterwave transactions, transfers, settlements and wallet balances with your own key.",
+      "category": "payments",
+      "homepage": "https://github.com/shipofficial/flutterwave-mcp",
+      "mcpServers": {
+        "flutterwave-readonly": {
+          "type": "http",
+          "url": "https://mcp.shipofficial.dev/flutterwave/mcp"
+        }
+      }
+    },
+    {
+      "name": "founderstack",
+      "source": "./plugins/hosted",
+      "description": "Finds startup tools, funding programmes and company profiles by country and sector.",
+      "category": "business",
+      "homepage": "https://founderstackafrica.com/use-with-ai",
+      "mcpServers": {
+        "founderstack": {
+          "type": "http",
+          "url": "https://founderstackafrica.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "ghana-driving",
+      "source": "./plugins/hosted",
+      "description": "Gives speed limits, road fines and nearby speed camera counts in Ghana.",
+      "category": "transport",
+      "homepage": "https://traffialert.com/",
+      "mcpServers": {
+        "ghana-driving": {
+          "type": "http",
+          "url": "https://mcp.traffialert.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "ghana-gov-guide",
+      "source": "./plugins/hosted",
+      "description": "Gives the steps, documents and fees for public services in Ghana, and checks agency web addresses.",
+      "category": "government",
+      "homepage": "https://kwekuanansi.ai/plugins",
+      "mcpServers": {
+        "ghana-gov-guide": {
+          "type": "http",
+          "url": "https://kwekuanansi.ai/mcp/ghana-gov-guide"
+        }
+      }
+    },
+    {
+      "name": "ghana-numbers",
+      "source": "./plugins/hosted",
+      "description": "Counts people by place, age, sex and schooling from Ghana's 2021 census.",
+      "category": "government",
+      "homepage": "https://kwekuanansi.ai/plugins",
+      "mcpServers": {
+        "ghana-numbers": {
+          "type": "http",
+          "url": "https://kwekuanansi.ai/mcp/ghana-numbers"
+        }
+      }
+    },
+    {
+      "name": "ghana-translate",
+      "source": "./plugins/hosted",
+      "description": "Translates short text between English and Twi, Ewe or Ga, using Khaya.",
+      "category": "language",
+      "homepage": "https://kwekuanansi.ai/plugins",
+      "mcpServers": {
+        "ghana-translate": {
+          "type": "http",
+          "url": "https://kwekuanansi.ai/mcp/ghana-translate"
+        }
+      }
+    },
+    {
+      "name": "iwac",
+      "source": "./plugins/hosted",
+      "description": "Searches thousands of newspaper articles and publications on Islam in West Africa.",
+      "category": "research",
+      "homepage": "https://github.com/fmadore/iwac-mcp-server",
+      "mcpServers": {
+        "iwac": {
+          "type": "http",
+          "url": "https://islam.zmo.de/mcp/"
+        }
+      }
+    },
+    {
+      "name": "kenya-law",
+      "source": "./plugins/hosted",
+      "description": "Finds judgments, legislation, cause lists and Gazette notices from Kenya Law.",
+      "category": "law",
+      "homepage": "https://github.com/Verantu-Labs/kenya-law-mcp",
+      "mcpServers": {
+        "kenya-law": {
+          "type": "http",
+          "url": "https://kenya-law-mcp.robinskarani1.workers.dev/mcp"
+        }
+      }
+    },
+    {
+      "name": "kenya-licence-check",
+      "source": "./plugins/hosted",
+      "description": "Checks whether a loan app, payment provider or SACCO is in the Kenyan regulator's own list.",
+      "category": "banking",
+      "homepage": "https://github.com/africanmarketos591/mvr-framework",
+      "mcpServers": {
+        "kenya-licence-check": {
+          "type": "http",
+          "url": "https://africanmarketos.com/mcp/registers"
+        }
+      }
+    },
+    {
+      "name": "lomi",
+      "source": "./plugins/hosted",
+      "description": "Connects to lomi., a payment company for West Africa. Take care: A payment company's own server. Its tools are visible only after signing in.",
+      "category": "payments",
+      "homepage": "https://lomi.africa",
+      "mcpServers": {
+        "lomi": {
+          "type": "http",
+          "url": "https://mcp.lomi.africa/mcp"
+        }
+      }
+    },
+    {
+      "name": "mansa-identity",
+      "source": "./plugins/hosted",
+      "description": "Looks up African bank codes, account names, mobile networks, holidays and currencies.",
+      "category": "banking",
+      "homepage": "https://github.com/HeyZod/mansa-african-identity-mcp",
+      "mcpServers": {
+        "mansa-identity": {
+          "type": "http",
+          "url": "https://mansaapi.com/api/mcp"
+        }
+      }
+    },
+    {
+      "name": "mansa-markets",
+      "source": "./plugins/hosted",
+      "description": "Gives share prices, indices and market movers from 13 African stock exchanges.",
+      "category": "markets",
+      "homepage": "https://github.com/HeyZod/mansa-african-markets-mcp",
+      "mcpServers": {
+        "mansa-markets": {
+          "type": "http",
+          "url": "https://mcp.mansamarkets.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "mono-banking",
+      "source": "./plugins/hosted",
+      "description": "Reads linked Nigerian bank accounts through Mono, checks account names and starts payments. Take care: Can start a payment from a linked account.",
+      "category": "banking",
+      "homepage": "https://github.com/sin4ch/mono-mcp",
+      "mcpServers": {
+        "mono-banking": {
+          "type": "http",
+          "url": "https://mono-banking-mcp.fastmcp.app/mcp"
+        }
+      }
+    },
+    {
+      "name": "morocco-communes",
+      "source": "./plugins/hosted",
+      "description": "Gives the official codes, names, population and borders of Morocco's regions, provinces and communes.",
+      "category": "places",
+      "homepage": "https://github.com/zkousama/morocco-communes",
+      "mcpServers": {
+        "morocco-communes": {
+          "type": "http",
+          "url": "https://communes.pages.dev/mcp"
+        }
+      }
+    },
+    {
+      "name": "morocco-companies",
+      "source": "./plugins/hosted",
+      "description": "Finds Moroccan companies and directors from notices in the Official Journal.",
+      "category": "business",
+      "homepage": "https://github.com/jaridalik/jaridalik-mcp",
+      "mcpServers": {
+        "morocco-companies": {
+          "type": "http",
+          "url": "https://jaridalik.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "morocco-jobs",
+      "source": "./plugins/hosted",
+      "description": "Finds open public sector recruitment exams in Morocco, with past papers and salaries.",
+      "category": "jobs",
+      "homepage": "https://www.wadifa-info.com/en/api",
+      "mcpServers": {
+        "morocco-jobs": {
+          "type": "http",
+          "url": "https://www.wadifa-info.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "morocco-statistics",
+      "source": "./plugins/hosted",
+      "description": "Reads the quarterly bulletin of Morocco's planning commission.",
+      "category": "government",
+      "homepage": "https://github.com/pipeworx-io/mcp-morocco-hcp-statistics",
+      "mcpServers": {
+        "morocco-statistics": {
+          "type": "http",
+          "url": "https://gateway.pipeworx.io/morocco-hcp-statistics/mcp"
+        }
+      }
+    },
+    {
+      "name": "my-insure-bank",
+      "source": "./plugins/hosted",
+      "description": "Compares insurance quotes from Nigerian insurers and gives a link for buying the policy.",
+      "category": "insurance",
+      "homepage": "https://github.com/ignitesolutions-op/mib-mcp",
+      "mcpServers": {
+        "my-insure-bank": {
+          "type": "http",
+          "url": "https://mcp.myinsurebank.com/mcp"
+        }
+      }
+    },
+    {
+      "name": "paystack-usefulapi",
+      "source": "./plugins/hosted",
+      "description": "Reads transactions, settlements and disputes in Paystack, and creates customers, checkouts and payment requests. Take care: Can start a checkout and send a payment request.",
+      "category": "payments",
+      "homepage": "https://github.com/m190/usefulapi-mcp",
+      "mcpServers": {
+        "paystack-usefulapi": {
+          "type": "http",
+          "url": "https://paystack.usefulapi.io/mcp"
+        }
+      }
+    },
+    {
+      "name": "plotweaver",
+      "source": "./plugins/hosted",
+      "description": "Creates speech, transcripts, translations and dubbing in Yoruba, Hausa, Igbo, Pidgin and other languages.",
+      "category": "language",
+      "homepage": "https://github.com/PlotweaverAI/Plotweaver-mcp-docs",
+      "mcpServers": {
+        "plotweaver": {
+          "type": "http",
+          "url": "https://mcp.plotweaver.app/mcp"
+        }
+      }
+    },
+    {
+      "name": "rovv",
+      "source": "./plugins/hosted",
+      "description": "Estimates fares, books rides and follows trips in African cities. Take care: Can book a ride that costs money.",
+      "category": "transport",
+      "homepage": "https://rovvafrica.com",
+      "mcpServers": {
+        "rovv": {
+          "type": "http",
+          "url": "https://rovvafrica.com/api/v1/mcp"
+        }
+      }
+    },
+    {
+      "name": "south-africa-law",
+      "source": "./plugins/hosted",
+      "description": "Searches and opens the Acts published on South Africa's government website.",
+      "category": "law",
+      "homepage": "https://github.com/pipeworx-io/mcp-south-africa-law",
+      "mcpServers": {
+        "south-africa-law": {
+          "type": "http",
+          "url": "https://gateway.pipeworx.io/south-africa-law/mcp"
+        }
+      }
+    },
+    {
+      "name": "south-africa-tenders",
+      "source": "./plugins/hosted",
+      "description": "Searches public tenders published by South Africa's National Treasury.",
+      "category": "government",
+      "homepage": "https://github.com/pipeworx-io/mcp-south-africa-tenders",
+      "mcpServers": {
+        "south-africa-tenders": {
+          "type": "http",
+          "url": "https://gateway.pipeworx.io/south-africa-tenders/mcp"
+        }
+      }
+    },
+    {
+      "name": "thndr",
+      "source": "./plugins/hosted",
+      "description": "Connects to a Thndr investment account for the portfolio, orders and market data.",
+      "category": "markets",
+      "homepage": "https://docs.thndr.app/reference",
+      "mcpServers": {
+        "thndr": {
+          "type": "http",
+          "url": "https://mcp.thndr.app/mcp"
+        }
+      }
+    },
+    {
+      "name": "trotro-guide",
+      "source": "./plugins/hosted",
+      "description": "Recommends reviewed restaurants, listening bars and chocolate makers, starting with Ghana and Morocco.",
+      "category": "food",
+      "homepage": "https://github.com/kopias/trotro-guide-mcp",
+      "mcpServers": {
+        "trotro-guide": {
+          "type": "http",
+          "url": "https://trotro.loreto.io/mcp"
+        }
+      }
+    },
+    {
+      "name": "ufriends",
+      "source": "./plugins/hosted",
+      "description": "Helps developers use the Ufriends API for airtime, data, bills and identity checks. Take care: Can buy airtime, data and exam PINs.",
+      "category": "payments",
+      "homepage": "https://github.com/UFriends-IT/mcp",
+      "mcpServers": {
+        "ufriends": {
+          "type": "http",
+          "url": "https://www.ufriends.com.ng/mcp"
+        }
+      }
+    }
+  ]
+}

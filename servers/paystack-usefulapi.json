@@ -1,0 +1,18 @@
+{
+  "name": "Paystack by UsefulAPI",
+  "summary": "Reads transactions, settlements and disputes in Paystack, and creates customers, checkouts and payment requests.",
+  "countries": [
+    "NG",
+    "GH",
+    "KE",
+    "ZA",
+    "CI"
+  ],
+  "purpose": "payments",
+  "maker": "UsefulAPI",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can start a checkout and send a payment request.",
+  "repo": "m190/usefulapi-mcp",
+  "endpoint": "https://paystack.usefulapi.io/mcp"
+}

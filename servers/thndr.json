@@ -1,0 +1,14 @@
+{
+  "name": "Thndr",
+  "summary": "Connects to a Thndr investment account for the portfolio, orders and market data.",
+  "countries": [
+    "EG"
+  ],
+  "purpose": "markets",
+  "maker": "Thndr",
+  "official": true,
+  "money": "reads",
+  "moneyNote": "Sees your account. Thndr says it can propose orders, which you approve in its app.",
+  "endpoint": "https://mcp.thndr.app/mcp",
+  "website": "https://docs.thndr.app/reference"
+}

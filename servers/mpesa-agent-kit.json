@@ -1,0 +1,14 @@
+{
+  "name": "M-Pesa Daraja Agent Kit",
+  "summary": "Calls Safaricom's M-Pesa API, and teaches coding agents how to use it well.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "payments",
+  "maker": "Gichogu Macharia",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can request payments and send payouts. Starts in the sandbox.",
+  "repo": "Mr-Macharia/mpesa-daraja-skills-and-mcp",
+  "pypi": "mpesa-daraja-mcp"
+}

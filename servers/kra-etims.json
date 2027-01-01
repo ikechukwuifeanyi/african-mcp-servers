@@ -1,0 +1,12 @@
+{
+  "name": "KRA eTIMS",
+  "summary": "Gives coding agents the rules, schemas and error codes for Kenya's electronic tax invoices.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "tax",
+  "maker": "JacksCodeVault",
+  "official": false,
+  "money": "none",
+  "repo": "JacksCodeVault/kra-etims-mcp"
+}

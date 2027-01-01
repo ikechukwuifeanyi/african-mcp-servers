@@ -1,0 +1,13 @@
+{
+  "name": "Morocco's communes",
+  "summary": "Gives the official codes, names, population and borders of Morocco's regions, provinces and communes.",
+  "countries": [
+    "MA"
+  ],
+  "purpose": "places",
+  "maker": "zkousama",
+  "official": false,
+  "money": "none",
+  "repo": "zkousama/morocco-communes",
+  "endpoint": "https://communes.pages.dev/mcp"
+}

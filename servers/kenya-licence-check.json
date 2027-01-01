@@ -1,0 +1,13 @@
+{
+  "name": "Kenya licence check",
+  "summary": "Checks whether a loan app, payment provider or SACCO is in the Kenyan regulator's own list.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "banking",
+  "maker": "African Market OS",
+  "official": true,
+  "money": "none",
+  "repo": "africanmarketos591/mvr-framework",
+  "endpoint": "https://africanmarketos.com/mcp/registers"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "African Charter Researcher",
+  "summary": "Searches decisions of the African Commission and the African Court on Human and Peoples' Rights.",
+  "countries": [],
+  "purpose": "law",
+  "maker": "lszoszk",
+  "official": false,
+  "money": "none",
+  "repo": "lszoszk/mcp-banjul",
+  "endpoint": "https://150.254.115.204/banjul-mcp/mcp"
+}

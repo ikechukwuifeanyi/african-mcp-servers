@@ -1,0 +1,14 @@
+{
+  "name": "ALOC Station",
+  "summary": "Serves past WAEC, JAMB, NECO and Post-UTME questions, with the curriculum and worked answers.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "education",
+  "maker": "ALOC",
+  "official": true,
+  "money": "none",
+  "repo": "MaSSTeck/aloc-mcp-server",
+  "endpoint": "https://aloc.com.ng/mcp/v1",
+  "npm": "@massteck/aloc-mcp-server"
+}

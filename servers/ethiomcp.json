@@ -1,0 +1,12 @@
+{
+  "name": "ethioMCP",
+  "summary": "Analyses words in Ethiopian and Eritrean languages with established language tools.",
+  "countries": [
+    "ET"
+  ],
+  "purpose": "language",
+  "maker": "fodydev",
+  "official": false,
+  "money": "none",
+  "repo": "fodydev/ethioMCP"
+}

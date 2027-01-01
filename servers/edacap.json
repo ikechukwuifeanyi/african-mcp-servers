@@ -1,0 +1,12 @@
+{
+  "name": "EDACaP climate",
+  "summary": "Gives seasonal rainfall, temperature and crop yield forecasts for Ethiopian farmers.",
+  "countries": [
+    "ET"
+  ],
+  "purpose": "climate",
+  "maker": "eagleisbatman",
+  "official": false,
+  "money": "none",
+  "repo": "eagleisbatman/edacap-mcp-server"
+}

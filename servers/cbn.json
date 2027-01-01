@@ -1,0 +1,12 @@
+{
+  "name": "Central Bank of Nigeria",
+  "summary": "Finds Central Bank of Nigeria circulars and published data.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "banking",
+  "maker": "Zfinix",
+  "official": false,
+  "money": "none",
+  "repo": "Zfinix/cbn_mcp"
+}

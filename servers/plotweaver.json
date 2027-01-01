@@ -1,0 +1,13 @@
+{
+  "name": "PlotWeaver",
+  "summary": "Creates speech, transcripts, translations and dubbing in Yoruba, Hausa, Igbo, Pidgin and other languages.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "language",
+  "maker": "PlotWeaver",
+  "official": true,
+  "money": "none",
+  "repo": "PlotweaverAI/Plotweaver-mcp-docs",
+  "endpoint": "https://mcp.plotweaver.app/mcp"
+}

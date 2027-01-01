@@ -1,0 +1,12 @@
+{
+  "name": "Egyptian law",
+  "summary": "Opens Egyptian legislation article by article, in Arabic. An early version that no lawyer has checked yet.",
+  "countries": [
+    "EG"
+  ],
+  "purpose": "law",
+  "maker": "eboegy",
+  "official": false,
+  "money": "none",
+  "repo": "eboegy/egyptian-law-mcp"
+}

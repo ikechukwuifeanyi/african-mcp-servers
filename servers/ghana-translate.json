@@ -1,0 +1,13 @@
+{
+  "name": "Ghana Translate",
+  "summary": "Translates short text between English and Twi, Ewe or Ga, using Khaya.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "language",
+  "maker": "Kweku Anansi",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://kwekuanansi.ai/mcp/ghana-translate",
+  "website": "https://kwekuanansi.ai/plugins"
+}

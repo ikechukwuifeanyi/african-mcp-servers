@@ -1,0 +1,12 @@
+{
+  "name": "Ghana Search",
+  "summary": "Searches Ghanaian government, university and legal sources and returns the original pages and PDFs.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "government",
+  "maker": "Ghana Open AI",
+  "official": true,
+  "money": "none",
+  "repo": "GhanaOpenAI/ghana-search"
+}

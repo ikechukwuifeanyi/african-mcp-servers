@@ -1,0 +1,13 @@
+{
+  "name": "Kenya Health",
+  "summary": "Works out SHIF contributions and explains maternal care visits and health rights. Experimental, with a small facility sample.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "health",
+  "maker": "Gabriel Mahia",
+  "official": false,
+  "money": "none",
+  "repo": "gabrielmahia/kenya-health-mcp",
+  "pypi": "kenya-health-mcp"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Morocco public jobs",
+  "summary": "Finds open public sector recruitment exams in Morocco, with past papers and salaries.",
+  "countries": [
+    "MA"
+  ],
+  "purpose": "jobs",
+  "maker": "Wadifa Info",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://www.wadifa-info.com/mcp",
+  "website": "https://www.wadifa-info.com/en/api"
+}

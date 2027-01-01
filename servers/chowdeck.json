@@ -1,0 +1,13 @@
+{
+  "name": "Chowdeck",
+  "summary": "Finds food and groceries on Chowdeck, builds a cart, places the order and tracks the delivery.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "shopping",
+  "maker": "Hendrix Nwaokolo",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can place an order and charge a saved card.",
+  "repo": "thathman/chowdeck-mcp"
+}

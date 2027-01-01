@@ -1,0 +1,15 @@
+{
+  "name": "Ufriends",
+  "summary": "Helps developers use the Ufriends API for airtime, data, bills and identity checks.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "payments",
+  "maker": "Ufriends",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "Can buy airtime, data and exam PINs.",
+  "repo": "UFriends-IT/mcp",
+  "endpoint": "https://www.ufriends.com.ng/mcp",
+  "npm": "@ufriends/mcp"
+}

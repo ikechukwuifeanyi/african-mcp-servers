@@ -1,0 +1,13 @@
+{
+  "name": "Ghana driving",
+  "summary": "Gives speed limits, road fines and nearby speed camera counts in Ghana.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "transport",
+  "maker": "TraffiAlert",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://mcp.traffialert.com/mcp",
+  "website": "https://traffialert.com/"
+}

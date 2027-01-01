@@ -1,0 +1,12 @@
+{
+  "name": "Divisi",
+  "summary": "Gives farmers planting dates, pest guides and market prices, and keeps farm and sales records.",
+  "countries": [],
+  "purpose": "farming",
+  "maker": "Divisi",
+  "official": true,
+  "money": "reads",
+  "moneyNote": "Sees the farm's own sales and money records.",
+  "endpoint": "https://mcp.divisi.africa",
+  "website": "https://divisi.africa/connect-ai/"
+}

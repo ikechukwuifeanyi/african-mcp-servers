@@ -1,0 +1,12 @@
+{
+  "name": "Ghana Data",
+  "summary": "Reads the Ghana Stock Exchange, Bank of Ghana, Ghana Statistical Service and IMF figures for Ghana.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "markets",
+  "maker": "epigos",
+  "official": false,
+  "money": "none",
+  "repo": "epigos/ghana-data-mcp"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Africa API",
+  "summary": "Gives economic, trade, election and policy data for all 54 African countries.",
+  "countries": [],
+  "purpose": "government",
+  "maker": "Africa API",
+  "official": true,
+  "money": "none",
+  "repo": "africa-api/africa-api-mcp",
+  "npm": "africa-api-mcp"
+}

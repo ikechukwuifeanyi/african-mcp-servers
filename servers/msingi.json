@@ -1,0 +1,12 @@
+{
+  "name": "Msingi",
+  "summary": "Turns the records of Kenya's Parliament into searchable debates, members, bills and topics.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "government",
+  "maker": "Mwananchi Tech",
+  "official": true,
+  "money": "none",
+  "repo": "mwananchi-tech/msingi"
+}

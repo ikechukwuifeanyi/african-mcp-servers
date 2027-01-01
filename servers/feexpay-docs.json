@@ -1,0 +1,17 @@
+{
+  "name": "FeexPay documentation",
+  "summary": "Searches the documentation of FeexPay, a payment company in West and Central Africa.",
+  "countries": [
+    "BJ",
+    "CI",
+    "TG",
+    "SN",
+    "CG",
+    "BF"
+  ],
+  "purpose": "developers",
+  "maker": "misterkante",
+  "official": false,
+  "money": "none",
+  "repo": "misterkante/feexpay-docs-mcp"
+}

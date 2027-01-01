@@ -1,0 +1,18 @@
+{
+  "name": "Paystack",
+  "summary": "Reaches the whole Paystack API through a small set of tools, so an agent can look up an operation and then run it.",
+  "countries": [
+    "NG",
+    "GH",
+    "KE",
+    "ZA",
+    "CI"
+  ],
+  "purpose": "payments",
+  "maker": "Paystack",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "One tool can call any Paystack operation, including refunds and transfers. In public preview.",
+  "repo": "PaystackOSS/paystack-mcp-server",
+  "npm": "@paystack/mcp-server"
+}

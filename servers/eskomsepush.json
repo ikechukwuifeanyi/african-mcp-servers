@@ -1,0 +1,12 @@
+{
+  "name": "EskomSePush",
+  "summary": "Gives the current load shedding stage and, on a paid plan, the schedule for an area.",
+  "countries": [
+    "ZA"
+  ],
+  "purpose": "power",
+  "maker": "zukhanyendiki9-code",
+  "official": false,
+  "money": "none",
+  "repo": "zukhanyendiki9-code/eskomsepush-mcp"
+}

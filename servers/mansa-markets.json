@@ -1,0 +1,11 @@
+{
+  "name": "Mansa African Markets",
+  "summary": "Gives share prices, indices and market movers from 13 African stock exchanges.",
+  "countries": [],
+  "purpose": "markets",
+  "maker": "Mansa",
+  "official": true,
+  "money": "none",
+  "repo": "HeyZod/mansa-african-markets-mcp",
+  "endpoint": "https://mcp.mansamarkets.com/mcp"
+}

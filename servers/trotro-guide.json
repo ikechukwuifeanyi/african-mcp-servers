@@ -1,0 +1,14 @@
+{
+  "name": "Trotro Guide",
+  "summary": "Recommends reviewed restaurants, listening bars and chocolate makers, starting with Ghana and Morocco.",
+  "countries": [
+    "GH",
+    "MA"
+  ],
+  "purpose": "food",
+  "maker": "Trotro Guide",
+  "official": true,
+  "money": "none",
+  "repo": "kopias/trotro-guide-mcp",
+  "endpoint": "https://trotro.loreto.io/mcp"
+}

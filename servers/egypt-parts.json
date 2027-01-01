@@ -1,0 +1,12 @@
+{
+  "name": "Egypt electronics parts",
+  "summary": "Searches 21 Egyptian electronics shops at once and prices a whole parts list.",
+  "countries": [
+    "EG"
+  ],
+  "purpose": "shopping",
+  "maker": "Ahmed Shaalan",
+  "official": false,
+  "money": "none",
+  "repo": "AhmedShaalan/Egypt-Electronics-Parts-Search"
+}

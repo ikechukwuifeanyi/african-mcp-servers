@@ -1,0 +1,12 @@
+{
+  "name": "Cape Town Open Data",
+  "summary": "Queries the City of Cape Town's open data, from load shedding blocks to any published map layer.",
+  "countries": [
+    "ZA"
+  ],
+  "purpose": "government",
+  "maker": "Richard Wooding",
+  "official": false,
+  "money": "none",
+  "repo": "richardwooding/capetown-opendata-mcp"
+}

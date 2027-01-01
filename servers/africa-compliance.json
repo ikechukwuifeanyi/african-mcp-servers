@@ -1,0 +1,11 @@
+{
+  "name": "Africa Compliance Data",
+  "summary": "Gives public holidays, VAT, withholding tax and filing deadlines for 54 African countries.",
+  "countries": [],
+  "purpose": "tax",
+  "maker": "Africa Compliance Data",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://api.africacompliancedata.com/mcp",
+  "website": "https://africacompliancedata.com"
+}

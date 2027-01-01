@@ -1,0 +1,12 @@
+{
+  "name": "Daraja documentation",
+  "summary": "Searches a saved copy of Safaricom's M-Pesa API documentation.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "developers",
+  "maker": "JacksCodeVault",
+  "official": false,
+  "money": "none",
+  "repo": "JacksCodeVault/mpesa-daraja-mcp"
+}

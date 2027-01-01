@@ -1,0 +1,12 @@
+{
+  "name": "GhanaPost GPS",
+  "summary": "Turns a GhanaPost GPS address into a location.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "places",
+  "maker": "kreativwiz1",
+  "official": false,
+  "money": "none",
+  "repo": "kreativwiz1/GhanaPostGPS-MCP"
+}

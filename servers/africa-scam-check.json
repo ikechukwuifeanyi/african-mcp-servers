@@ -1,0 +1,14 @@
+{
+  "name": "Africa Scam Check",
+  "summary": "Compares a message or call with known fraud patterns in Kenya and Nigeria, and says where to report it.",
+  "countries": [
+    "KE",
+    "NG"
+  ],
+  "purpose": "safety",
+  "maker": "Kweku Anansi",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://kwekuanansi.ai/mcp/africa-scam-check",
+  "website": "https://kwekuanansi.ai/plugins"
+}

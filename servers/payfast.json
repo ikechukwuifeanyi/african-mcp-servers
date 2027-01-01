@@ -1,0 +1,14 @@
+{
+  "name": "PayFast",
+  "summary": "Looks up PayFast transactions and manages subscriptions and refunds.",
+  "countries": [
+    "ZA"
+  ],
+  "purpose": "payments",
+  "maker": "J P Bester",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can charge a stored card and create refunds. Starts in the sandbox.",
+  "repo": "jpbester/payfast-mcp",
+  "npm": "payfast-mcp"
+}

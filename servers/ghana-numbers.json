@@ -1,0 +1,13 @@
+{
+  "name": "Ghana in numbers",
+  "summary": "Counts people by place, age, sex and schooling from Ghana's 2021 census.",
+  "countries": [
+    "GH"
+  ],
+  "purpose": "government",
+  "maker": "Kweku Anansi",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://kwekuanansi.ai/mcp/ghana-numbers",
+  "website": "https://kwekuanansi.ai/plugins"
+}

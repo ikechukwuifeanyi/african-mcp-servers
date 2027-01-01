@@ -1,0 +1,13 @@
+{
+  "name": "Moroccan company register",
+  "summary": "Finds Moroccan companies and directors from notices in the Official Journal.",
+  "countries": [
+    "MA"
+  ],
+  "purpose": "business",
+  "maker": "Jaridalik",
+  "official": true,
+  "money": "none",
+  "repo": "jaridalik/jaridalik-mcp",
+  "endpoint": "https://jaridalik.com/mcp"
+}

@@ -1,0 +1,37 @@
+name: Suggest a server
+description: A server for people in an African country that is not listed yet.
+title: "Add: "
+labels: [suggestion]
+body:
+  - type: input
+    id: name
+    attributes: {label: Name}
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes:
+      label: Code or website
+      description: Where people can read about it.
+      placeholder: https://github.com/owner/name
+    validations: {required: true}
+  - type: input
+    id: endpoint
+    attributes:
+      label: Hosted address
+      description: Only if it runs online. It is checked right away and the result is posted here.
+      placeholder: https://example.com/mcp
+  - type: input
+    id: countries
+    attributes: {label: Which countries is it for?}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do, and can it move or spend money?
+    validations: {required: true}
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Who made it
+      options:
+        - label: I made it, or I work for the people who did

@@ -1,0 +1,14 @@
+{
+  "name": "Mono open banking",
+  "summary": "Reads linked Nigerian bank accounts through Mono, checks account names and starts payments.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "banking",
+  "maker": "sin4ch",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can start a payment from a linked account.",
+  "repo": "sin4ch/mono-mcp",
+  "endpoint": "https://mono-banking-mcp.fastmcp.app/mcp"
+}

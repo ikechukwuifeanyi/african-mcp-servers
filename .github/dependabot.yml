@@ -1,0 +1,16 @@
+# Opens pull requests for newer libraries and actions. The wait lets a bad release be found first.
+# Security fixes do not wait.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: {interval: monthly}
+    cooldown: {default-days: 7}
+    groups:
+      libraries: {patterns: ["*"]}
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
+    cooldown: {default-days: 7}
+    groups:
+      actions: {patterns: ["*"]}

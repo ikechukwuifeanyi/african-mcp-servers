@@ -1,0 +1,13 @@
+{
+  "name": "NG Flood",
+  "summary": "Checks Google's river flood forecast for any place in Nigeria. Research software, not an official warning.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "climate",
+  "maker": "Adeniyi Kayode",
+  "official": false,
+  "money": "none",
+  "repo": "Adeniyikayodee/ng-flood",
+  "pypi": "ng-flood"
+}

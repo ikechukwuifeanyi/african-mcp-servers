@@ -1,0 +1,14 @@
+{
+  "name": "M-Pesa and Africa's Talking",
+  "summary": "Requests and checks M-Pesa payments, and sends SMS and airtime.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "payments",
+  "maker": "Gabriel Mahia",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can request payments and send airtime. Live mode asks a person first.",
+  "repo": "gabrielmahia/mpesa-mcp",
+  "pypi": "mpesa-mcp"
+}

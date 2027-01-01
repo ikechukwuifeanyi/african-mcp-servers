@@ -1,0 +1,14 @@
+{
+  "name": "Monnify",
+  "summary": "Accepts payments, manages virtual accounts and checks identities through Monnify.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "payments",
+  "maker": "Monnify",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "Can charge cards, debit mandates and issue refunds.",
+  "repo": "Monnify/mcp-server",
+  "npm": "@monnify/mcp-server"
+}

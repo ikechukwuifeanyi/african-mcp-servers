@@ -1,0 +1,20 @@
+{
+  "name": "Flutterwave, read only",
+  "summary": "Looks up Flutterwave transactions, transfers, settlements and wallet balances with your own key.",
+  "countries": [
+    "NG",
+    "GH",
+    "KE",
+    "ZA",
+    "UG",
+    "TZ",
+    "RW"
+  ],
+  "purpose": "payments",
+  "maker": "ShipOfficial",
+  "official": false,
+  "money": "reads",
+  "moneyNote": "Sees transactions and balances. Every tool is labelled read only.",
+  "repo": "shipofficial/flutterwave-mcp",
+  "endpoint": "https://mcp.shipofficial.dev/flutterwave/mcp"
+}

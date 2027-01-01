@@ -1,0 +1,12 @@
+{
+  "name": "Africa's Talking by UsefulAPI",
+  "summary": "Sends SMS, airtime, mobile data and voice calls through Africa's Talking, and checks the balance.",
+  "countries": [],
+  "purpose": "messaging",
+  "maker": "UsefulAPI",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Spends the account's balance on SMS, airtime, data and calls.",
+  "repo": "m190/usefulapi-mcp",
+  "endpoint": "https://africas-talking.usefulapi.io/mcp"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Flutterwave",
+  "summary": "Creates payment links, charges customers, sends transfers and pays bills through the Flutterwave API.",
+  "countries": [
+    "NG",
+    "GH",
+    "KE",
+    "ZA",
+    "UG",
+    "TZ",
+    "RW"
+  ],
+  "purpose": "payments",
+  "maker": "bajoski34",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can charge cards and mobile money, send transfers and pay bills.",
+  "repo": "bajoski34/mcp-flutterwave",
+  "npm": "mcp-flutterwave"
+}

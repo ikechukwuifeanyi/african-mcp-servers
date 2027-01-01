@@ -1,0 +1,16 @@
+{
+  "name": "Africa Pay",
+  "summary": "Works out take-home pay and payroll deductions in Ghana, Kenya, Nigeria and South Africa.",
+  "countries": [
+    "GH",
+    "KE",
+    "NG",
+    "ZA"
+  ],
+  "purpose": "tax",
+  "maker": "Kweku Anansi",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://kwekuanansi.ai/mcp/africa-pay",
+  "website": "https://kwekuanansi.ai/plugins"
+}

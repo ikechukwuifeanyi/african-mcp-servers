@@ -1,0 +1,13 @@
+{
+  "name": "CV Chap Chap",
+  "summary": "Checks a CV, explains what employers expect in different countries and finds jobs in Tanzania.",
+  "countries": [
+    "TZ"
+  ],
+  "purpose": "jobs",
+  "maker": "CV Chap Chap",
+  "official": true,
+  "money": "none",
+  "endpoint": "https://www.cvchapchap.com/mcp",
+  "website": "https://www.cvchapchap.com/ai-connector"
+}

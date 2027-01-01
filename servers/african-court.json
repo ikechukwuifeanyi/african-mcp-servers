@@ -1,0 +1,11 @@
+{
+  "name": "African Court cases",
+  "summary": "Finds cases and decisions of the African Court on Human and Peoples' Rights.",
+  "countries": [],
+  "purpose": "law",
+  "maker": "Pipeworx",
+  "official": false,
+  "money": "none",
+  "repo": "pipeworx-io/mcp-african-court",
+  "endpoint": "https://gateway.pipeworx.io/african-court/mcp"
+}

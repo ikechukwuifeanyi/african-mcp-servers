@@ -1,0 +1,11 @@
+{
+  "name": "Africa's Talking airtime",
+  "summary": "Sends airtime through Africa's Talking and keeps a record of each top-up.",
+  "countries": [],
+  "purpose": "messaging",
+  "maker": "nasoma",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Spends the account's airtime balance.",
+  "repo": "nasoma/africastalking-airtime-mcp"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Thndr community toolkit",
+  "summary": "Reads a Thndr portfolio, orders and market data, and manages watchlists and alerts. Not made by Thndr.",
+  "countries": [
+    "EG"
+  ],
+  "purpose": "markets",
+  "maker": "armaaar",
+  "official": false,
+  "money": "reads",
+  "moneyNote": "Sees your account. Places no orders and moves no funds.",
+  "repo": "armaaar/thndr-mcp"
+}

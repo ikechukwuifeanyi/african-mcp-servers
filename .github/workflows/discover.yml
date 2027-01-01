@@ -1,0 +1,42 @@
+# Every Monday: look in the MCP Registry for African servers that are not listed, and keep them in one issue.
+# A person decides what to add.
+name: discover
+on:
+  schedule:
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Search
+        run: |
+          node src/cli.ts discover > found.md
+          { echo "These are in the MCP Registry and not in servers/. Add the ones that belong, and put the rest in considered.txt."; echo; cat found.md; } > body.md
+      - name: Update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          number=$(gh issue list --label discovery --state open --json number --jq '.[0].number // empty')
+          if ! grep -q '^- ' found.md; then
+            echo "Nothing new"
+          elif [ -n "$number" ]; then
+            gh issue edit "$number" --body-file body.md
+          else
+            gh issue create --title "Servers in the registry to look at" --label discovery --body-file body.md
+          fi

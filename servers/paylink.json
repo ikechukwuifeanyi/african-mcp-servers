@@ -1,0 +1,11 @@
+{
+  "name": "PayLink",
+  "summary": "Lets agents pay and get paid through several companies. M-Pesa is the African one that works today.",
+  "countries": [],
+  "purpose": "payments",
+  "maker": "PayLink",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "Can request an M-Pesa payment.",
+  "repo": "payelink/paylink"
+}

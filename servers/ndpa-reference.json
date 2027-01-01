@@ -1,0 +1,13 @@
+{
+  "name": "Nigeria data protection",
+  "summary": "Looks up the Nigeria Data Protection Act 2023 and its 2025 directive, including deadlines.",
+  "countries": [
+    "NG"
+  ],
+  "purpose": "law",
+  "maker": "Estreat Solutions",
+  "official": true,
+  "money": "none",
+  "repo": "NijTeck/estreat-ndpa-mcp",
+  "pypi": "estreat-ndpa-mcp"
+}

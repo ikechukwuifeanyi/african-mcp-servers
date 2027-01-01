@@ -1,0 +1,13 @@
+{
+  "name": "Kenya Law",
+  "summary": "Finds judgments, legislation, cause lists and Gazette notices from Kenya Law.",
+  "countries": [
+    "KE"
+  ],
+  "purpose": "law",
+  "maker": "Verantu Labs",
+  "official": false,
+  "money": "none",
+  "repo": "Verantu-Labs/kenya-law-mcp",
+  "endpoint": "https://kenya-law-mcp.robinskarani1.workers.dev/mcp"
+}

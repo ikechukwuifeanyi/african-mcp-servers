@@ -1,0 +1,13 @@
+{
+  "name": "South African Acts",
+  "summary": "Searches and opens the Acts published on South Africa's government website.",
+  "countries": [
+    "ZA"
+  ],
+  "purpose": "law",
+  "maker": "Pipeworx",
+  "official": false,
+  "money": "none",
+  "repo": "pipeworx-io/mcp-south-africa-law",
+  "endpoint": "https://gateway.pipeworx.io/south-africa-law/mcp"
+}

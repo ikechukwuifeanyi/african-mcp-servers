@@ -1,0 +1,13 @@
+{
+  "name": "Ozow",
+  "summary": "Creates and tracks Ozow bank payment requests.",
+  "countries": [
+    "ZA"
+  ],
+  "purpose": "payments",
+  "maker": "Zerotal",
+  "official": false,
+  "money": "moves",
+  "moneyNote": "Can request a payment. Locked to the test environment unless unlocked twice.",
+  "repo": "zerotaldev/ozow-mcp"
+}

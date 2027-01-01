@@ -1,0 +1,73 @@
+# Tests every change: the code, each server file, the website, and the action that other projects use.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        node: ["22.18", "24"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run types
+      - run: npm test
+      - run: npm run validate
+      - name: The files made from servers/ are up to date
+        run: |
+          npm run list
+          git diff --exit-code README.md .claude-plugin || { echo "::error::Run npm run list and commit what it changes"; exit 1; }
+      - name: The website builds without saved data
+        run: npm run site
+
+  action:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Start a small server and agree to its tools
+        run: |
+          node test/serve.ts modern 4455 &
+          timeout 20 bash -c 'until (echo > /dev/tcp/127.0.0.1/4455) 2> /dev/null; do sleep 0.2; done'
+          node src/cli.ts check http://127.0.0.1:4455/mcp --local --known known.json --save
+      - uses: ./
+        with:
+          url: http://127.0.0.1:4455/mcp
+          known: known.json
+          local: "true"
+      - name: Agree to something else
+        run: echo '[]' > known.json
+      - id: differs
+        continue-on-error: true
+        uses: ./
+        with:
+          url: http://127.0.0.1:4455/mcp
+          known: known.json
+          local: "true"
+      - name: The action fails when tools differ
+        env:
+          OUTCOME: ${{ steps.differs.outcome }}
+        run: test "$OUTCOME" = failure

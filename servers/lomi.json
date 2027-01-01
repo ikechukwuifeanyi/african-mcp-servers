@@ -1,0 +1,19 @@
+{
+  "name": "lomi.",
+  "summary": "Connects to lomi., a payment company for West Africa.",
+  "countries": [
+    "SN",
+    "CI",
+    "BJ",
+    "TG",
+    "BF",
+    "ML"
+  ],
+  "purpose": "payments",
+  "maker": "lomi.",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "A payment company's own server. Its tools are visible only after signing in.",
+  "endpoint": "https://mcp.lomi.africa/mcp",
+  "website": "https://lomi.africa"
+}

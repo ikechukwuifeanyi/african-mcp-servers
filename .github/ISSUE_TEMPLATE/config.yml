@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://github.com/ikechukwuifeanyi/african-mcp-servers/security/advisories/new
+    about: Report it privately. Please do not open an issue.

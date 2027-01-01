@@ -1,0 +1,13 @@
+{
+  "name": "BinaSmart",
+  "summary": "Books rides in Addis Ababa and finds places, jobs and tenders, in Amharic or English.",
+  "countries": [
+    "ET"
+  ],
+  "purpose": "transport",
+  "maker": "BinaSmart",
+  "official": true,
+  "money": "moves",
+  "moneyNote": "Can book a ride that costs money, after the person confirms.",
+  "repo": "akembalo-svg/binasmart-mcp"
+}
