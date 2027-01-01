@@ -1,0 +1,66 @@
+[
+ {
+  "name": "check_citator",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Checks whether an official judgment can be retrieved. Subsequent treatment is not checked; this cannot establish good-law status.",
+  "descriptionHash": "1451fc3377cae4a1",
+  "inputsHash": "9d5ac07a2a59e02c"
+ },
+ {
+  "name": "get_akn_document",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Retrieves official AKN XML, HTML, DOCX or text-layer PDF documents, or court directories, as Markdown. PDFs retain page boundaries; OCR is not provided. Citation metadata is included only when available, and directories are discovery…",
+  "descriptionHash": "3121f030302bbec6",
+  "inputsHash": "036cfd02c1cde91f"
+ },
+ {
+  "name": "get_cause_list",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Retrieves cause-list table entries for a station. Date filtering and hearing dates are not verified; confirm scheduling with the official source.",
+  "descriptionHash": "3f43186db579b72f",
+  "inputsHash": "50f7115a9a5c8d48"
+ },
+ {
+  "name": "get_documents_bulk",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Fetches up to 10 Akoma Ntoso (AKN) legal documents in parallel in a single API call to save context tokens and round-trips.",
+  "descriptionHash": "b90448a358ff9feb",
+  "inputsHash": "2f96fa6856571e83"
+ },
+ {
+  "name": "search_case_law",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Stateless real-time search across Kenyan Courts (Supreme Court KESC, Court of Appeal KECA, High Court KEHC, Environment & Land Court KEELC, Employment & Labour Relations Court KEELRC, Tribunals). Supports keyword search, citations, or…",
+  "descriptionHash": "0c76b75b4531419a",
+  "inputsHash": "5e5221e39ec6886e"
+ },
+ {
+  "name": "search_gazettes",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Stateless real-time search across official Kenya Gazette notices (land title notices, government appointments, probate notices, tribunal decisions).",
+  "descriptionHash": "d2b09eefbf9c2aa4",
+  "inputsHash": "e68bece942af50aa"
+ },
+ {
+  "name": "search_legislation",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Searches Kenya Law legislation records and returns source URLs and titles. Discovery does not establish whether a statute is currently in force or which revision applies.",
+  "descriptionHash": "dd166ebecbdb642f",
+  "inputsHash": "f0d2945ec3bbc66b"
+ },
+ {
+  "name": "verify_citation",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Retrieves an official record and checks available metadata against a citation. Existence does not establish current validity, a holding or judicial treatment. PDFs without identifying metadata cannot confirm a citation.",
+  "descriptionHash": "28b6d55c6ad62be4",
+  "inputsHash": "e62d47bd57725e34"
+ }
+]

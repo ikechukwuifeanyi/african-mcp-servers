@@ -1,0 +1,26 @@
+[
+ {
+  "name": "africa_scams.check_message",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone in Kenya or Nigeria shares a text, a WhatsApp message, an email or an account of a phone call about mobile money, a bank, a prize, a job, an investment, a loan or a request for money, and wants to know which known…",
+  "descriptionHash": "52550901078dbacc",
+  "inputsHash": "b5bfdc314480949d"
+ },
+ {
+  "name": "africa_scams.list_patterns",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone asks which frauds the banks, mobile networks and public bodies of Kenya or Nigeria have described, or how a named one works (for example a fake reversal instruction, a one-ring call from abroad, or a message about…",
+  "descriptionHash": "7c63a7c37bd8b241",
+  "inputsHash": "0b8d70eeff297812"
+ },
+ {
+  "name": "africa_scams.where_to_report",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone in Kenya or Nigeria asks where to report fraud on a phone, a bank account or mobile money, or what the banks and authorities say to do after money or details have gone to a fraudster. It gives the reporting channels…",
+  "descriptionHash": "db2e2793921bc7f6",
+  "inputsHash": "f244694b7d888eef"
+ }
+]

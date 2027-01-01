@@ -1,0 +1,58 @@
+[
+ {
+  "name": "about_mib_for_developers",
+  "label": "unlabelled",
+  "money": false,
+  "description": "What My Insure Bank is, what this MCP server can do, and how developers get their own MIB partner API key (sandbox instantly, live after business verification).",
+  "descriptionHash": "5b1d86aa7930d190",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "compare_insurance_quotes",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get real-time premiums across MIB's partner insurers (NSIA, Heirs, Tangerine, Cornerstone, NEM, WellaHealth, emPLE…) in NGN. Health/travel/gadget offers include a buy_url. MOTOR offers deliberately have no link: after presenting motor…",
+  "descriptionHash": "b8c9dcbec9837cdf",
+  "inputsHash": "96f347bcd1fd2841"
+ },
+ {
+  "name": "get_buy_link",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Build the MIB hosted-checkout link for a chosen offer (from compare_insurance_quotes). MOTOR REQUIRES the full details collected via get_purchase_requirements (vehicle + insured + next_of_kin) — without them this tool returns an error…",
+  "descriptionHash": "d4114859d051c989",
+  "inputsHash": "219222ba95e77363"
+ },
+ {
+  "name": "get_purchase_requirements",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Everything MIB's own purchase forms collect before payment, per line — for motor that is the full vehicle (make, model, year, body type, colour, usage, plate, chassis/VIN, engine number, seats), the insured's address details, and a next of…",
+  "descriptionHash": "78b2718da600494c",
+  "inputsHash": "87dce7561349b89b"
+ },
+ {
+  "name": "get_quote_requirements",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Returns the exact details to collect from the customer for a line of insurance — the same rating inputs MIB's own quote forms use. Call this FIRST, ask the customer the questions, then call compare_insurance_quotes with their answers. Omit…",
+  "descriptionHash": "3db0f83be9d58c6c",
+  "inputsHash": "cc4f192e16790b5a"
+ },
+ {
+  "name": "list_insurance_products",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Browse the live product catalogue MIB carries for one insurer. insurer: 'universal', 'nsia', 'heirs' or 'emple'. For emPLE you can filter line to 'general' or 'life'.",
+  "descriptionHash": "ed0abb31b1b5667d",
+  "inputsHash": "a51bcc1c85cfab6c"
+ },
+ {
+  "name": "policy_checkup",
+  "label": "unlabelled",
+  "money": false,
+  "description": "MIB's free second opinion on an insurance policy the customer already holds (with any insurer). Compares their current premium against live market rates and reports the estimated annual saving. Requires the customer's name and phone number…",
+  "descriptionHash": "2780dc31817fee0a",
+  "inputsHash": "dc35d7a826f8f3b6"
+ }
+]

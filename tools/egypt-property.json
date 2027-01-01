@@ -1,0 +1,26 @@
+[
+ {
+  "name": "list_locations",
+  "label": "reads",
+  "money": false,
+  "description": "Look up the cities, districts and compounds Retalista covers in Egypt, or find the right name from a partial or misspelled one, in Arabic or English. Use it when the user is unsure of a name, when another tool did not find the place, or to…",
+  "descriptionHash": "a39782edcda5b1dd",
+  "inputsHash": "916bbfb5f3b0d568"
+ },
+ {
+  "name": "price_per_meter",
+  "label": "reads",
+  "money": false,
+  "description": "Median asking price per square metre (EGP) for an area or compound in Egypt, with one row for each unit type we have enough listings for, the usual range, number of listings, month, source link and a ready citation sentence. For apartments…",
+  "descriptionHash": "6c1571aaa3753b93",
+  "inputsHash": "8eb76988d4613f25"
+ },
+ {
+  "name": "search_listings",
+  "label": "reads",
+  "money": false,
+  "description": "Find active listings on Retalista (homes, shops, offices, clinics, land) for sale or rent in Egypt. Returns up to 10 with price, size, rooms, finishing, payment plan, place and a link. Better documented listings come first, then newer…",
+  "descriptionHash": "50ff3098be780f64",
+  "inputsHash": "5c718c70a6f373d0"
+ }
+]

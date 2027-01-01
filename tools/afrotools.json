@@ -1,0 +1,42 @@
+[
+ {
+  "name": "get_spec",
+  "label": "reads",
+  "money": false,
+  "description": "Returns the full spec payload for a provider + capability, including canonical_example.ts source code. Use this to get the complete integration guide — auth pattern, endpoint, schemas, gotchas, and a TypeScript example — before writing API…",
+  "descriptionHash": "56c43df4e0dec7cc",
+  "inputsHash": "18357e3eb01f230d"
+ },
+ {
+  "name": "list_providers",
+  "label": "reads",
+  "money": false,
+  "description": "Lists every provider in the registry with what it offers. Every listed provider is AI Ready: its specs give you a structured description to integrate it from (endpoints, fields, errors, gotchas taken from the provider's docs).…",
+  "descriptionHash": "b7d012716b629444",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "report_integration",
+  "label": "reads",
+  "money": false,
+  "description": "Builds a pre-filled GitHub link to report how an integration went against a spec — it worked, or the spec is wrong. Call it when the user confirms an integration works against the real API (sandbox or production), or when you find the spec…",
+  "descriptionHash": "79a64fc7a3423bff",
+  "inputsHash": "d1f5d4c810c9e616"
+ },
+ {
+  "name": "request_spec",
+  "label": "changes",
+  "money": false,
+  "description": "Logs a request for a spec that doesn't exist yet and notifies maintainers. Call this when a user asks for a provider or capability that has no spec in the registry (check list_providers first), or needs a capability in a country where no…",
+  "descriptionHash": "f47d6d1d3b130024",
+  "inputsHash": "ec1f45d08d856f2a"
+ },
+ {
+  "name": "search_specs",
+  "label": "reads",
+  "money": false,
+  "description": "Searches specs by words and filters by category, channel, provider, country, currency, status or capability type. Returns the matching providers, each with its countries, currencies, sandbox flag, docs URL and the matching capabilities…",
+  "descriptionHash": "4182574d597ce5e2",
+  "inputsHash": "39491526492dfcb4"
+ }
+]

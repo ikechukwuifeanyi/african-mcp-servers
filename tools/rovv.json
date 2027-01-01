@@ -1,0 +1,74 @@
+[
+ {
+  "name": "book_ride",
+  "label": "unlabelled",
+  "money": true,
+  "description": "Book a Rovv ride. Requires pickup/dropoff coordinates, a vehicle_type ID (from get_fare_estimate), and payment method. Returns booking confirmation with ride number.",
+  "descriptionHash": "356b8bf5f2991451",
+  "inputsHash": "9342b1c4bda236e6"
+ },
+ {
+  "name": "cancel_ride",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Cancel an active ride. Optionally provide a reason.",
+  "descriptionHash": "3ad2222a16f03f04",
+  "inputsHash": "13fdc9b2d81c20b4"
+ },
+ {
+  "name": "get_current_ride",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get the status of the user's current active ride, including driver details, ETA, and ride status.",
+  "descriptionHash": "7375b830c682bf77",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_fare_estimate",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get available vehicle types and fare estimates for a trip. Returns a list of vehicle options with prices, ETAs, and vehicle type IDs needed for booking.",
+  "descriptionHash": "497d107ed7f83246",
+  "inputsHash": "223aa7d9946dde36"
+ },
+ {
+  "name": "get_place_details",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get the exact coordinates and full address for a place using its place_id (returned from search_places). Call this after search_places to get lat/lng needed for fare estimates and booking.",
+  "descriptionHash": "4fa24a96c7b7b5ff",
+  "inputsHash": "a92ffaf5d90a31e6"
+ },
+ {
+  "name": "get_ride_history",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get the user's past ride history. Returns recent completed and cancelled rides.",
+  "descriptionHash": "3d10199d7364700c",
+  "inputsHash": "0081642ce19ba483"
+ },
+ {
+  "name": "get_route_info",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get driving route information between two points including distance, duration, and polyline.",
+  "descriptionHash": "b5749f715579ed33",
+  "inputsHash": "478aaad5d4460861"
+ },
+ {
+  "name": "get_wallet_balance",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get the user's Rovv wallet balance, total added, total spent, and recent transactions.",
+  "descriptionHash": "b02e455c388fa245",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "search_places",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Search for a location by name. Returns a list of matching places with addresses. Use this to find the pickup or dropoff location before booking a ride.",
+  "descriptionHash": "a07465546f5240c9",
+  "inputsHash": "680de19a541fffa4"
+ }
+]

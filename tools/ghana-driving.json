@@ -1,0 +1,34 @@
+[
+ {
+  "name": "find_speed_cameras",
+  "label": "reads",
+  "money": false,
+  "description": "Counts the fixed speed cameras on record in Ghana near a place name or a latitude and longitude, with a rough nearest-distance band. The public connection returns no positions or names; for those, use the TraffiAlert Ghana app, or licensed…",
+  "descriptionHash": "76a808cc65b4d8f8",
+  "inputsHash": "53cd64124bbf0010"
+ },
+ {
+  "name": "get_app_info",
+  "label": "reads",
+  "money": false,
+  "description": "Describes the TraffiAlert Ghana app for Ghana drivers and returns where to download it: the website download page and the Google Play listing.",
+  "descriptionHash": "ab977d37bdefda73",
+  "inputsHash": "71fc596a20f27da3"
+ },
+ {
+  "name": "get_road_fines",
+  "label": "reads",
+  "money": false,
+  "description": "Returns fines for common road offences in Ghana under L.I. 2519, in penalty units and cedis, including the graduated schedule for speed-camera notices. Optionally filter by offence, for example speeding, red light, phone, seat belt, drink…",
+  "descriptionHash": "a216c7d39abf7717",
+  "inputsHash": "102736037e2966ef"
+ },
+ {
+  "name": "get_speed_limits",
+  "label": "reads",
+  "money": false,
+  "description": "Returns the general speed limits in Ghana under the Road Traffic Regulations, 2026 (L.I. 2519), by road type: school, market and worship zones, built-up areas, highways and motorways, plus lower limits for buses and heavy goods vehicles.",
+  "descriptionHash": "9f5b27b723ca4384",
+  "inputsHash": "c322fd661fbba417"
+ }
+]

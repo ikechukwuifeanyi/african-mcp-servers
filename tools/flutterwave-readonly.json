@@ -1,0 +1,122 @@
+[
+ {
+  "name": "flutterwave_get_settlement",
+  "label": "reads",
+  "money": false,
+  "description": "Get one settlement with its gross amount, fees, net amount and the transactions it covers.",
+  "descriptionHash": "826745dfdcdb114a",
+  "inputsHash": "7717dd85c2e5ff93"
+ },
+ {
+  "name": "flutterwave_get_transfer",
+  "label": "reads",
+  "money": false,
+  "description": "Get one payout by id with its status, amount, fee, recipient and failure reason.",
+  "descriptionHash": "f97aa0a19632600d",
+  "inputsHash": "7717dd85c2e5ff93"
+ },
+ {
+  "name": "flutterwave_get_wallet_balance",
+  "label": "reads",
+  "money": false,
+  "description": "Get the available and ledger balance of one currency wallet (for example NGN or USD).",
+  "descriptionHash": "455956eb4da535ac",
+  "inputsHash": "4ddd5c4affecb00d"
+ },
+ {
+  "name": "flutterwave_get_wallet_balances",
+  "label": "reads",
+  "money": false,
+  "description": "Get available and ledger balances for every currency wallet. Use when: the user asks how much money they have.",
+  "descriptionHash": "ef7020ae5a77efc5",
+  "inputsHash": "99334726611ccf58"
+ },
+ {
+  "name": "flutterwave_list_banks",
+  "label": "reads",
+  "money": false,
+  "description": "List supported banks and their codes for a country (NG, GH, KE, UG, ZA, TZ). Codes are needed to create transfers.",
+  "descriptionHash": "41847f286aa5c4e8",
+  "inputsHash": "2dc1ca82780e1112"
+ },
+ {
+  "name": "flutterwave_list_beneficiaries",
+  "label": "reads",
+  "money": false,
+  "description": "List saved payout beneficiaries (bank account, bank code, name).",
+  "descriptionHash": "cd1d9690f45914b4",
+  "inputsHash": "99334726611ccf58"
+ },
+ {
+  "name": "flutterwave_list_refunds",
+  "label": "reads",
+  "money": false,
+  "description": "List refunds with their status, amount and the transaction they belong to.",
+  "descriptionHash": "e46fc043dd57a039",
+  "inputsHash": "99334726611ccf58"
+ },
+ {
+  "name": "flutterwave_list_settlements",
+  "label": "reads",
+  "money": false,
+  "description": "List settlements (payouts of collected funds to your bank), by date range or subaccount.",
+  "descriptionHash": "2a9456d45f795f66",
+  "inputsHash": "81fb6beda8269f14"
+ },
+ {
+  "name": "flutterwave_list_subscriptions",
+  "label": "reads",
+  "money": false,
+  "description": "List card subscriptions (recurring charges), filterable by customer email, plan, status or due dates.",
+  "descriptionHash": "5058b1d84cdce4e9",
+  "inputsHash": "a5bbb8003c876e6a"
+ },
+ {
+  "name": "flutterwave_list_transaction_events",
+  "label": "reads",
+  "money": false,
+  "description": "Show the timeline of events for one transaction (initiated, OTP, charged, failed) to explain why a payment failed.",
+  "descriptionHash": "195c3b404f73cf48",
+  "inputsHash": "7717dd85c2e5ff93"
+ },
+ {
+  "name": "flutterwave_list_transactions",
+  "label": "reads",
+  "money": false,
+  "description": "List payments received, filtered by date range (from, to), merchant reference (tx_ref), currency or status. Use when: reporting on collections or finding a payment by reference; use flutterwave_verify_transaction to confirm one payment.",
+  "descriptionHash": "dab2ac48b644a5ae",
+  "inputsHash": "d63ae536a8c4d105"
+ },
+ {
+  "name": "flutterwave_list_transfers",
+  "label": "reads",
+  "money": false,
+  "description": "List payouts (transfers) filtered by status, reference or date range.",
+  "descriptionHash": "f4d5dbdc1a0c6de5",
+  "inputsHash": "c99a5ca57ff5d158"
+ },
+ {
+  "name": "flutterwave_resolve_bank_account",
+  "label": "reads",
+  "money": false,
+  "description": "Look up the account holder name for a bank account number and bank code before sending money.",
+  "descriptionHash": "a6c13cf1dff0ec70",
+  "inputsHash": "d4aff9df9902af00"
+ },
+ {
+  "name": "flutterwave_verify_transaction",
+  "label": "reads",
+  "money": false,
+  "description": "Verify a transaction by its numeric id and get its final status, amount, currency and customer. The source of truth before fulfilling an order.",
+  "descriptionHash": "f4fac5f480e57fd5",
+  "inputsHash": "7717dd85c2e5ff93"
+ },
+ {
+  "name": "flutterwave_verify_transaction_by_reference",
+  "label": "reads",
+  "money": false,
+  "description": "Verify a transaction by your own reference (tx_ref) and get its final status, amount and currency.",
+  "descriptionHash": "b5441f424be57d25",
+  "inputsHash": "69554e19004e6be6"
+ }
+]

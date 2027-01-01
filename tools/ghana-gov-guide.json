@@ -1,0 +1,26 @@
+[
+ {
+  "name": "ghana_gov.check_website",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone has a web address for a Ghana government service (a link in a message, a site that asks for payment, a \"portal\" for the Ghana Card, a licence, a passport, NHIS or a TIN) and asks whether it belongs to the agency. It…",
+  "descriptionHash": "318f8afd49daad8d",
+  "inputsHash": "f71920f22a845bb7"
+ },
+ {
+  "name": "ghana_gov.how_to",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone asks how to get, renew or replace a public document or registration in Ghana, what it costs, which documents to bring, or where to apply online (for example \"how do I get a Ghana Card\", \"how much is a passport\", \"how…",
+  "descriptionHash": "f25cb924197e5539",
+  "inputsHash": "5e2ae09030746543"
+ },
+ {
+  "name": "ghana_gov.list_services",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone asks which Ghana public services this tool can explain, or which agencies' web addresses it knows. It also names the services it looked for and could not read on the agency's own pages, with the reason. Do not use it…",
+  "descriptionHash": "b8cb011467622921",
+  "inputsHash": "99334726611ccf58"
+ }
+]

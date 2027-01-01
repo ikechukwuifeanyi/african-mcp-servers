@@ -1,0 +1,218 @@
+[
+ {
+  "name": "paystack_balance_ledger",
+  "label": "reads",
+  "money": false,
+  "description": "List balance ledger entries (credits and debits) in a date range. Paystack API: GET /balance/ledger.",
+  "descriptionHash": "82f50b8f2fa199c8",
+  "inputsHash": "bca288a2d72a435c"
+ },
+ {
+  "name": "paystack_create_customer",
+  "label": "changes",
+  "money": false,
+  "description": "Create a customer record with an email and optional name and phone. Writes a new record to the account. Paystack API: POST /customer.",
+  "descriptionHash": "72c8d861174b2f3b",
+  "inputsHash": "633b53f7084921a0"
+ },
+ {
+  "name": "paystack_create_payment_request",
+  "label": "changes",
+  "money": true,
+  "description": "Create an invoice or payment request for a customer with one amount and an optional due date. Creates a record; emails the customer only if send_notification is true. Paystack API: POST /paymentrequest.",
+  "descriptionHash": "d13d59f57ba41afd",
+  "inputsHash": "631efd0470ba8f2b"
+ },
+ {
+  "name": "paystack_disable_subscription",
+  "label": "changes",
+  "money": false,
+  "description": "Disable a subscription on the integration, so it stops billing. Needs the subscription code and its email token. Paystack API: POST /subscription/disable.",
+  "descriptionHash": "fec9428ad46796a4",
+  "inputsHash": "a159f1f09633474d"
+ },
+ {
+  "name": "paystack_fetch_balance",
+  "label": "reads",
+  "money": false,
+  "description": "Get the available and pending balance per currency. Also the cheapest authenticated call to confirm a key works. Paystack API: GET /balance.",
+  "descriptionHash": "10700f6478f6bf4c",
+  "inputsHash": "93ab7499dc3c616f"
+ },
+ {
+  "name": "paystack_fetch_customer",
+  "label": "reads",
+  "money": false,
+  "description": "Get one customer by email or customer code (CUS_...), including saved authorizations and risk action. Paystack API: GET /customer/{code}.",
+  "descriptionHash": "efa745b54394e041",
+  "inputsHash": "2d0a5f6e525d042d"
+ },
+ {
+  "name": "paystack_fetch_dispute",
+  "label": "reads",
+  "money": false,
+  "description": "Get one dispute by id, including reason, status, evidence and due date. Paystack API: GET /dispute/{id}.",
+  "descriptionHash": "6aa20afd369048b2",
+  "inputsHash": "7ee9e9cd2bbb45d8"
+ },
+ {
+  "name": "paystack_fetch_payment_request",
+  "label": "reads",
+  "money": false,
+  "description": "Get one payment request (invoice) by id or code, including line items, status and payment link. Paystack API: GET /paymentrequest/{id}.",
+  "descriptionHash": "99d4d1bc4895c7f1",
+  "inputsHash": "4ceaa59f0e10a34f"
+ },
+ {
+  "name": "paystack_fetch_plan",
+  "label": "reads",
+  "money": false,
+  "description": "Get one subscription plan by code (PLN_...), including amount, interval and invoice limit. Paystack API: GET /plan/{code}.",
+  "descriptionHash": "ea65c47545c9fc41",
+  "inputsHash": "fa271e1aa0c31aca"
+ },
+ {
+  "name": "paystack_fetch_refund",
+  "label": "reads",
+  "money": false,
+  "description": "Get one refund by id, including amount, status and the transaction it refunds. Paystack API: GET /refund/{id}.",
+  "descriptionHash": "7189fc76a6f88a50",
+  "inputsHash": "f1867cb261febed8"
+ },
+ {
+  "name": "paystack_fetch_subscription",
+  "label": "reads",
+  "money": false,
+  "description": "Get one subscription by code (SUB_...) or id, including its plan, customer and status. Paystack API: GET /subscription/{code}.",
+  "descriptionHash": "e217bbd8c0ccec97",
+  "inputsHash": "ff21c0ac182ebd2c"
+ },
+ {
+  "name": "paystack_fetch_transaction",
+  "label": "reads",
+  "money": false,
+  "description": "Get one transaction by its numeric id, including customer, authorization, fees and log. Paystack API: GET /transaction/{id}.",
+  "descriptionHash": "e75bb04ed9a08e73",
+  "inputsHash": "b15b386aa4988538"
+ },
+ {
+  "name": "paystack_initialize_transaction",
+  "label": "changes",
+  "money": true,
+  "description": "Start a checkout for a customer and return the authorization_url the customer pays at. Creates a pending transaction; no money moves until the customer pays. Paystack API: POST /transaction/initialize.",
+  "descriptionHash": "16b38dac610a67ba",
+  "inputsHash": "8dabed2386924d47"
+ },
+ {
+  "name": "paystack_list_banks",
+  "label": "reads",
+  "money": false,
+  "description": "List banks and bank codes for a country and currency. Use the code when you need a bank id. Paystack API: GET /bank.",
+  "descriptionHash": "f69f80a77f5a6b4e",
+  "inputsHash": "3ec002ab7a80db97"
+ },
+ {
+  "name": "paystack_list_customers",
+  "label": "reads",
+  "money": false,
+  "description": "List customers of the account with their email, name, phone and customer code. Paystack API: GET /customer.",
+  "descriptionHash": "dfeb1bf3855c6409",
+  "inputsHash": "bca288a2d72a435c"
+ },
+ {
+  "name": "paystack_list_disputes",
+  "label": "reads",
+  "money": false,
+  "description": "List chargeback disputes with status, amount, reason and due date for evidence. Paystack API: GET /dispute.",
+  "descriptionHash": "36513218817de13e",
+  "inputsHash": "34eac05933211cb2"
+ },
+ {
+  "name": "paystack_list_payment_requests",
+  "label": "reads",
+  "money": false,
+  "description": "List invoices and payment requests with status, amount, customer and due date. Paystack API: GET /paymentrequest.",
+  "descriptionHash": "56f20ba320772224",
+  "inputsHash": "7518e6993561aed8"
+ },
+ {
+  "name": "paystack_list_plans",
+  "label": "reads",
+  "money": false,
+  "description": "List subscription plans with name, amount, interval and currency. Paystack API: GET /plan.",
+  "descriptionHash": "4b94823a986403ab",
+  "inputsHash": "e7d4eaa773a18282"
+ },
+ {
+  "name": "paystack_list_products",
+  "label": "reads",
+  "money": false,
+  "description": "List products on the account with name, price, currency, stock and active state. Paystack API: GET /product.",
+  "descriptionHash": "b7a6adaa8ce17b72",
+  "inputsHash": "bfa5aa8c8d2a00f1"
+ },
+ {
+  "name": "paystack_list_refunds",
+  "label": "reads",
+  "money": false,
+  "description": "List refunds with amount, status, transaction and creation date. Paystack API: GET /refund.",
+  "descriptionHash": "26df03a4a96b9023",
+  "inputsHash": "bca288a2d72a435c"
+ },
+ {
+  "name": "paystack_list_settlement_transactions",
+  "label": "reads",
+  "money": false,
+  "description": "List the transactions that make up one settlement. Paystack API: GET /settlement/{id}/transactions.",
+  "descriptionHash": "af00a2c07c2b533e",
+  "inputsHash": "fe4b9a7b30682d5a"
+ },
+ {
+  "name": "paystack_list_settlements",
+  "label": "reads",
+  "money": false,
+  "description": "List settlements (payouts of collected funds to the bank) with amount, status and date. Paystack API: GET /settlement.",
+  "descriptionHash": "423299ff0aa5626f",
+  "inputsHash": "0524c77ba9b4fcad"
+ },
+ {
+  "name": "paystack_list_subscriptions",
+  "label": "reads",
+  "money": false,
+  "description": "List subscriptions with status, plan, customer and next payment date. Paystack API: GET /subscription.",
+  "descriptionHash": "38d1395d3dd6d1f9",
+  "inputsHash": "c538823bcbc8b88f"
+ },
+ {
+  "name": "paystack_list_transactions",
+  "label": "reads",
+  "money": false,
+  "description": "List payment transactions with status, amount, currency, channel, customer and timestamps. Filter by date range, status or customer code. Paystack API: GET /transaction.",
+  "descriptionHash": "81f43692a1ef4c17",
+  "inputsHash": "056f51902672d1e7"
+ },
+ {
+  "name": "paystack_transaction_timeline",
+  "label": "reads",
+  "money": false,
+  "description": "Get the event timeline of one transaction: each step the customer took and the result. Paystack API: GET /transaction/timeline/{id}.",
+  "descriptionHash": "b99fecd241f49e66",
+  "inputsHash": "a77d5f7c40aa67a7"
+ },
+ {
+  "name": "paystack_transaction_totals",
+  "label": "reads",
+  "money": false,
+  "description": "Get the total count and volume of transactions in a date range. Good first call for revenue overviews. Paystack API: GET /transaction/totals.",
+  "descriptionHash": "19723683ee4170fe",
+  "inputsHash": "6f46b64e491698a9"
+ },
+ {
+  "name": "paystack_verify_transaction",
+  "label": "reads",
+  "money": false,
+  "description": "Check the status of a transaction by its merchant reference, the way a checkout confirms payment. Paystack API: GET /transaction/verify/{reference}.",
+  "descriptionHash": "f351654929ab4a43",
+  "inputsHash": "47d34d4b031e8441"
+ }
+]

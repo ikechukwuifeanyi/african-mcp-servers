@@ -1,0 +1,42 @@
+[
+ {
+  "name": "ghana.take_home",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone gives a monthly basic salary in Ghana cedis and asks what they take home, how much PAYE or SSNIT comes off it, or what the job costs the employer. It works the tax out band by band; do not estimate it first. Do not…",
+  "descriptionHash": "f2e89b4ff6d4d178",
+  "inputsHash": "0e647bcf6656590f"
+ },
+ {
+  "name": "kenya.take_home",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone gives a monthly gross salary in Kenya shillings and asks what they take home, how much PAYE, NSSF, SHIF or Housing Levy comes off it, or what the job costs the employer. It applies NSSF, SHIF and the Housing Levy…",
+  "descriptionHash": "a0a16a0eebdb4f7a",
+  "inputsHash": "07e8d8dba11d2837"
+ },
+ {
+  "name": "nigeria.take_home",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone gives a monthly salary in naira and asks what they take home, how much PAYE or pension comes off it, or what rent relief saves them, under the Nigeria Tax Act 2025 bands in force from January 2026. It works the tax…",
+  "descriptionHash": "6617a47d133898c4",
+  "inputsHash": "a446a468a1b7333d"
+ },
+ {
+  "name": "pay.country_rates",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone asks what the income tax bands, reliefs or payroll contributions are in Ghana, Kenya, Nigeria or South Africa, without a salary to work out. Do not use it to work out a figure: use the country's take_home tool, which…",
+  "descriptionHash": "33d5310e24a11f71",
+  "inputsHash": "097f28fc9b28a369"
+ },
+ {
+  "name": "south_africa.take_home",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone gives a monthly salary in rand and asks what they take home, how much PAYE or UIF comes off it, or how age or medical aid changes it, for the tax year from 1 March 2026. It works out the year's tax on twelve months of…",
+  "descriptionHash": "f6872f6f82dc411c",
+  "inputsHash": "ebda8abe30f45c89"
+ }
+]

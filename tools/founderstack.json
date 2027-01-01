@@ -1,0 +1,42 @@
+[
+ {
+  "name": "get_startup",
+  "label": "reads",
+  "money": false,
+  "description": "Everything the directory records about one African company: founders, funding stage, disclosed raise, named investors, valuation, headquarters and current status.",
+  "descriptionHash": "8a4dd32977fa7212",
+  "inputsHash": "263a17faab248fd1"
+ },
+ {
+  "name": "get_tool",
+  "label": "reads",
+  "money": false,
+  "description": "Everything the directory records about one tool or funding programme: pricing, countries, setup time, use-when, skip-when, the local note and the verification date. Use after search_tools, with the slug from a result.",
+  "descriptionHash": "97cf56186b99b836",
+  "inputsHash": "510996ae79556aa4"
+ },
+ {
+  "name": "list_categories",
+  "label": "reads",
+  "money": false,
+  "description": "Every category with its slug, the phase it belongs to and how many entries it holds. Call this first when you need a valid 'category' value for search_tools, or to see what the directory covers before answering that it does not cover…",
+  "descriptionHash": "1f3a99e60bf9cffb",
+  "inputsHash": "99334726611ccf58"
+ },
+ {
+  "name": "search_startups",
+  "label": "reads",
+  "money": false,
+  "description": "Search African companies by sector, country, funding stage, founder or investor. Returns founders, disclosed funding, named investors and headquarters. Where a company has shut down or been acquired, the description says so.",
+  "descriptionHash": "06f5f7a54cf7c563",
+  "inputsHash": "ca448f0fa7adc639"
+ },
+ {
+  "name": "search_tools",
+  "label": "reads",
+  "money": false,
+  "description": "Search tools, services and funding programmes for African founders. Filter by country, category, funding phase or free tier. Each result says which countries it works in, when to use it, when to skip it, and the local catch.",
+  "descriptionHash": "612854472392a1d8",
+  "inputsHash": "8d6dd668d64e4fad"
+ }
+]

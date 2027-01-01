@@ -1,0 +1,314 @@
+[
+ {
+  "name": "explore_corpus",
+  "label": "reads",
+  "money": false,
+  "description": "Selection workbench: items, concordance, coverage, compare (requires comparison), attention, aliases, or paginated manifest/CSL-JSON/BibTeX exports. Exact filters intersect. limit/offset also page compare/coverage/attention cells. Coverage…",
+  "descriptionHash": "ae3794c5937bbf23",
+  "inputsHash": "6f30a4323402e628"
+ },
+ {
+  "name": "fetch",
+  "label": "reads",
+  "money": false,
+  "description": "Read one IWAC item by an id returned from `search` ('<category>:<number>', e.g. 'articles:28576'), an IWAC identifier or an item URL. Returns {id, title, text, url, metadata}: `text` is the full text, transcription, abstract or…",
+  "descriptionHash": "faa9d2b3cb84bd7f",
+  "inputsHash": "ba30329880103045"
+ },
+ {
+  "name": "get_article",
+  "label": "reads",
+  "money": false,
+  "description": "Get one article (by id): full metadata, the AI abstract (description_ai), AI sentiment, and OCR text, in 25k-char parts (follow `next_offset`). Pass a `keyword` to get ~2000-char excerpts around each match instead.",
+  "descriptionHash": "b04ad81c46a57b1d",
+  "inputsHash": "7cbea1c751fed314"
+ },
+ {
+  "name": "get_audiovisual",
+  "label": "reads",
+  "money": false,
+  "description": "Get one audiovisual record by id: full description and transcription (where one exists), creator/publishing channel, duration, medium, subjects, places, language, rights, source, and its links: `url` (the IWAC page, the one to cite),…",
+  "descriptionHash": "4a50c73720a65ef0",
+  "inputsHash": "286dc6b27e84b639"
+ },
+ {
+  "name": "get_collection_stats",
+  "label": "reads",
+  "money": false,
+  "description": "Overall statistics for every IWAC subset, including `fulltext_coverage`: how many items carry searchable full text, and for articles the share by country and decade. A keyword count is a full-text census only within that coverage.",
+  "descriptionHash": "8f2e5b67f2406fce",
+  "inputsHash": "71fc596a20f27da3"
+ },
+ {
+  "name": "get_cooccurrence",
+  "label": "reads",
+  "money": false,
+  "description": "Count pairs of metadata values co-tagged on the same items. Matrix/network views show descriptive associations, not causal links. Filters apply before pair counting; top_n caps the vocabulary.",
+  "descriptionHash": "8b76c730250d5752",
+  "inputsHash": "698d3cfa0b7c9ece"
+ },
+ {
+  "name": "get_country_comparison",
+  "label": "reads",
+  "money": false,
+  "description": "Compare article counts, share with full text, newspaper counts, date ranges, and claude-haiku-5-5 polarity across countries.",
+  "descriptionHash": "15f13153fbe65afd",
+  "inputsHash": "71fc596a20f27da3"
+ },
+ {
+  "name": "get_document",
+  "label": "reads",
+  "money": false,
+  "description": "Get one document (by id): full metadata, AI description, and OCR text, in 25k-char parts (follow `next_offset`). Pass a `keyword` to get ~2000-char excerpts around each match instead, useful for long documents.",
+  "descriptionHash": "af5f6ec2adc1bed4",
+  "inputsHash": "bab08e86dee6a68c"
+ },
+ {
+  "name": "get_field_distribution",
+  "label": "reads",
+  "money": false,
+  "description": "Rank exact metadata values, splitting pipe-separated tags. Reports missing metadata and optional coverage over time. Choose spatial for mentioned places, country for stored country tags, or subject/author/language.",
+  "descriptionHash": "25a87018843fac3c",
+  "inputsHash": "ee68b5de3468f919"
+ },
+ {
+  "name": "get_image",
+  "label": "reads",
+  "money": false,
+  "description": "Get one photograph by id: title, photographer, capture date, place and coordinates, subjects, rights, the IIIF manifest, and the full-resolution `image_url`. The server returns URLs, not image bytes.",
+  "descriptionHash": "ca90dab30c214629",
+  "inputsHash": "17a117a6e65a53d0"
+ },
+ {
+  "name": "get_index_entry",
+  "label": "reads",
+  "money": false,
+  "description": "Get full details of an authority index record (person, place, organisation, event, subject) by id (raw dataset columns with French names: Titre, Prénom, Coordonnées…), plus `url` and `same_as`: its Wikidata, ORCID and OpenAlex URLs where…",
+  "descriptionHash": "6f35277b97b46e92",
+  "inputsHash": "189d7a5d4e1c413c"
+ },
+ {
+  "name": "get_lexical_metrics",
+  "label": "reads",
+  "money": false,
+  "description": "Text length, lexical richness and readability by country/newspaper/year. Metrics are precomputed; readability is French-specific and excludes other languages. Missing values are disclosed. Distributions are descriptive evidence.",
+  "descriptionHash": "044f3f21cd8283ca",
+  "inputsHash": "18201e305e6403e6"
+ },
+ {
+  "name": "get_newspaper_stats",
+  "label": "reads",
+  "money": false,
+  "description": "Per-newspaper press outlet article counts, share with full text and publication date ranges, filterable by country (journaux / media titles).",
+  "descriptionHash": "66e8178962f4292b",
+  "inputsHash": "ed6e9485fa70ce2e"
+ },
+ {
+  "name": "get_place_distribution",
+  "label": "reads",
+  "money": false,
+  "description": "Place tags joined to authority coordinates. Separates publication countries from mentioned places; missing geocodes are counted explicitly.",
+  "descriptionHash": "7a1f969bfe4b0296",
+  "inputsHash": "eb16a3778593a301"
+ },
+ {
+  "name": "get_publication_fulltext",
+  "label": "reads",
+  "money": false,
+  "description": "Full OCR text of a publication in 25k-char parts (follow `next_offset`), or ~2000-char excerpts around keyword matches (accent-insensitive; capped: see match_count vs excerpts_returned).",
+  "descriptionHash": "4ab6d02a56f50f38",
+  "inputsHash": "c02ee52e2da71fa4"
+ },
+ {
+  "name": "get_reference",
+  "label": "reads",
+  "money": false,
+  "description": "Full bibliographic record for one academic reference (by id), including the complete abstract (~59% of references), subjects, DOI/URL, `same_as` (Wikidata and OpenAlex work URLs), and host-work details (book, volume, issue, pages).",
+  "descriptionHash": "445cd4b3ffb4f0a1",
+  "inputsHash": "558c5f2ed3a0a2e3"
+ },
+ {
+  "name": "get_semantic_map",
+  "label": "reads",
+  "money": false,
+  "description": "Stable-hash sample of matching stored embeddings, projected with PCA. Reports eligible, invalid, missing and capped counts, seed and explained variance. Group counts describe the sample. Coordinates are chart-only; this is not the…",
+  "descriptionHash": "beac59410fdd5dad",
+  "inputsHash": "390aa1f4dbcbcee9"
+ },
+ {
+  "name": "get_sentiment_distribution",
+  "label": "reads",
+  "money": false,
+  "description": "Aggregate AI labels over a shared selection. model:\"all\" compares independent annotators and their coverage; model:\"consensus\" reads the stored panel majority. compare_models and agreement_field give pairwise Cohen's kappa and quadratic…",
+  "descriptionHash": "f1c5789693a4a777",
+  "inputsHash": "00e07d0e3af1f87b"
+ },
+ {
+  "name": "get_similar_items",
+  "label": "reads",
+  "money": false,
+  "description": "Nearest stored embeddings by cosine similarity. Articles and documents lead with the dataset's published top 10. Scores run high (unrelated ~0.7) and rank reading candidates; >= 0.97 suggests a near-duplicate, but no threshold proves a…",
+  "descriptionHash": "57960f184731b08b",
+  "inputsHash": "604aff234653372b"
+ },
+ {
+  "name": "get_temporal_distribution",
+  "label": "reads",
+  "money": false,
+  "description": "Counts by Gregorian or Hijri year/month, or pooled lunar month. Group by country/newspaper. Partial dates and missing lunar dates are disclosed. normalize_by adds denominators and share_percent per bucket. Shares describe IWAC holdings.…",
+  "descriptionHash": "f4fe91fc3d67c270",
+  "inputsHash": "32f2f2819ae6a521"
+ },
+ {
+  "name": "get_topic_distribution",
+  "label": "reads",
+  "money": false,
+  "description": "Counts of offline LDA topic assignments, optionally over time. Topic labels are interpretive model outputs; exact topic_id filters select assignments rather than keyword matches. Reports unclassified coverage.",
+  "descriptionHash": "d8851a7ba7a8180f",
+  "inputsHash": "6525192696113580"
+ },
+ {
+  "name": "list_audiovisual",
+  "label": "reads",
+  "money": false,
+  "description": "List audiovisual materials, newest first (francophone web video from Burkina Faso, Togo and Benin; deposited Nigerian Hausa/Arabic recordings). Filter by country, publishing channel or `source_type`.",
+  "descriptionHash": "1a195a4d3ee548b8",
+  "inputsHash": "94f23bee9c78f49b"
+ },
+ {
+  "name": "list_locations",
+  "label": "reads",
+  "money": false,
+  "description": "List geographic locations and places (lieux) from the IWAC index, most frequent first. 'country' selects entries MENTIONED IN records from that country, not located there, so foreign ones can appear; 'frequency' is collection-wide. Nigeria…",
+  "descriptionHash": "4831c4b1217630c3",
+  "inputsHash": "4f7e6e3fe2233922"
+ },
+ {
+  "name": "list_periodicals",
+  "label": "reads",
+  "money": false,
+  "description": "List the Islamic periodical/series titles in the publications subset, with issue counts and year ranges. Use the returned newspaper value as the `newspaper` filter on search_publications.",
+  "descriptionHash": "c9fe23906a818a66",
+  "inputsHash": "ed6e9485fa70ce2e"
+ },
+ {
+  "name": "list_persons",
+  "label": "reads",
+  "money": false,
+  "description": "List persons and public figures (personnes) from the IWAC index, most frequent first. 'country' selects entries MENTIONED IN records from that country, not located there, so foreign ones can appear; 'frequency' is collection-wide. Nigeria…",
+  "descriptionHash": "f32c2050de6efb15",
+  "inputsHash": "4f7e6e3fe2233922"
+ },
+ {
+  "name": "list_subjects",
+  "label": "reads",
+  "money": false,
+  "description": "List the curated subject tags (themes, and events such as Tabaski) from the IWAC index, most frequent first.",
+  "descriptionHash": "eb3d008296ef9a54",
+  "inputsHash": "b4e70db334376820"
+ },
+ {
+  "name": "search",
+  "label": "reads",
+  "money": false,
+  "description": "Search the Islam West Africa Collection across newspaper articles, Islamic publications, documents, academic references, audiovisual recordings, photographs and the authority index (persons, places, organisations, events, subjects). Pass…",
+  "descriptionHash": "9a26f6fcad2cc00c",
+  "inputsHash": "1738b8e595d90253"
+ },
+ {
+  "name": "search_articles",
+  "label": "reads",
+  "money": false,
+  "description": "Search IWAC newspaper articles. `subject` takes a curated tag under any usual name (Tabaski, voile, COSIM): the surest way to a theme, person or association. `keyword` matches title, tags, AI abstracts (French and English) and the full…",
+  "descriptionHash": "3ec8121d604fd118",
+  "inputsHash": "6811869939f1471d"
+ },
+ {
+  "name": "search_audiovisual",
+  "label": "reads",
+  "money": false,
+  "description": "Search audiovisual materials: francophone web video from Burkina Faso, Togo and Benin (TV reports, association and campus recordings), plus deposited Nigerian Hausa/Arabic recordings. `keyword` matches title, creator, publisher, places,…",
+  "descriptionHash": "fc3987c06bb4daa9",
+  "inputsHash": "48bd9345dabd2efa"
+ },
+ {
+  "name": "search_by_sentiment",
+  "label": "reads",
+  "money": false,
+  "description": "Filter articles by claude-haiku-5-5 sentiment labels (accent/case-insensitive exact match). One model's reading, not a consensus: 5 others scored most of the same articles and often disagree; get_sentiment_distribution with model:\"all\"…",
+  "descriptionHash": "eedb69b3edb4b520",
+  "inputsHash": "411b8d9cf0f72c88"
+ },
+ {
+  "name": "search_documents",
+  "label": "reads",
+  "money": false,
+  "description": "Search the small documents subset (under 50: reports, minutes and flyers of Islamic associations, decrees, project papers; mostly Burkina Faso). Documents are French; English terms match only the English AI description. `limit: 50` alone…",
+  "descriptionHash": "3f59b5ca7b0abde5",
+  "inputsHash": "8131e3ddc3d0e113"
+ },
+ {
+  "name": "search_images",
+  "label": "reads",
+  "money": false,
+  "description": "Search the IWAC photographs (30 items: mosques, radio stations, schools, signage and street scenes documented during fieldwork). Keyword matches title, creator, subject, place and the rare caption. Each result carries `image_url` (the…",
+  "descriptionHash": "9791e9983d39b034",
+  "inputsHash": "4f41381f45b495b2"
+ },
+ {
+  "name": "search_index",
+  "label": "reads",
+  "money": false,
+  "description": "Search the IWAC authority index (persons, places, organisations, events, subjects) by name, or look one up by its Wikidata QID, ORCID iD or OpenAlex author id (bare or as a URL). Accent/case-insensitive. Rows carry `same_as`: the entry's…",
+  "descriptionHash": "ae770683be3b864c",
+  "inputsHash": "82197dcb83fbd082"
+ },
+ {
+  "name": "search_publications",
+  "label": "reads",
+  "money": false,
+  "description": "Search Islamic publications (nearly all whole periodical issues, in French). `keyword` matches title, tags, table of contents (matching lines come back as matching_toc_entries) and full text. Filter by series, subject tag, country and…",
+  "descriptionHash": "936e3f4305139297",
+  "inputsHash": "ec2421f36f318cea"
+ },
+ {
+  "name": "search_references",
+  "label": "reads",
+  "money": false,
+  "description": "Search academic references (journal articles, book chapters, theses, books, reports). `keyword` matches title, abstract and tags: try French and English. `reference_type` and `language` use French labels. A `keyword` that is a DOI,…",
+  "descriptionHash": "c88f4f8cf1099faf",
+  "inputsHash": "c7956561dc4c547a"
+ },
+ {
+  "name": "semantic_search_articles",
+  "label": "reads",
+  "money": false,
+  "description": "Semantic search over article title + full text, including articles whose OCR is not public. Query in any language. Runs the corpus model, EmbeddingGemma 2, locally with no API key (first use downloads ~350 MB). similarity_score only ranks…",
+  "descriptionHash": "52c83670b984c33c",
+  "inputsHash": "ce1ca0e2d9b3a623"
+ },
+ {
+  "name": "semantic_search_images",
+  "label": "reads",
+  "money": false,
+  "description": "Find photographs by describing what they SHOW, in any language ('mosquée en construction', 'street signage in Arabic'). This is cross-modal: the ranking runs against a multimodal embedding of the photograph itself, not against a caption,…",
+  "descriptionHash": "ce5841be054ca4cd",
+  "inputsHash": "48663213899fb2a5"
+ },
+ {
+  "name": "semantic_search_publications",
+  "label": "reads",
+  "money": false,
+  "description": "Semantic search over publication tables of contents (~79% of issues; none for An-Nasr Vendredi: use search_publications). Rows show the first 600 characters of each table. Query in any language. Runs the corpus model, EmbeddingGemma 2,…",
+  "descriptionHash": "c62124cd9473187f",
+  "inputsHash": "b3916249f5810ca2"
+ },
+ {
+  "name": "semantic_search_references",
+  "label": "reads",
+  "money": false,
+  "description": "Semantic search over academic references by title + abstract, across languages. Only references with an abstract (~59%) are covered; use search_references for the rest. Runs the corpus model, EmbeddingGemma 2, locally with no API key…",
+  "descriptionHash": "3cebc212a3c6f957",
+  "inputsHash": "2d4f068868bee138"
+ }
+]

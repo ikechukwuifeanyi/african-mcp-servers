@@ -1,0 +1,3727 @@
+{
+ "date": "2027-01-01",
+ "servers": {
+  "africa-api": {
+   "downloads": {
+    "month": 289,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      54,
+      56,
+      40,
+      82,
+      71,
+      62,
+      50,
+      29,
+      45,
+      42,
+      36,
+      40,
+      33,
+      46,
+      43,
+      41,
+      44,
+      45,
+      49,
+      52,
+      49,
+      80,
+      55,
+      85
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-08-02T17:32:33Z",
+    "commitsInYear": 9,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-03-22",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "africa-compliance": {
+   "check": {
+    "state": "answered",
+    "ms": 350,
+    "protocol": "2025-06-18",
+    "version": "1.0.0",
+    "tools": 19,
+    "labelled": 19,
+    "findings": []
+   }
+  },
+  "africa-pay": {
+   "check": {
+    "state": "answered",
+    "ms": 5850,
+    "protocol": "2026-07-28",
+    "version": "1.0.0",
+    "tools": 5,
+    "labelled": 5,
+    "findings": []
+   }
+  },
+  "africa-payments": {
+   "downloads": {
+    "month": 157,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      13,
+      18,
+      12,
+      12,
+      14,
+      15,
+      11,
+      9,
+      7,
+      7,
+      8,
+      9,
+      10,
+      5,
+      4,
+      5,
+      17,
+      14,
+      24,
+      21,
+      30,
+      26,
+      42,
+      48
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 2,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-03-10T02:10:01Z",
+    "commitsInYear": 23,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-02-15",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "africa-scam-check": {
+   "check": {
+    "state": "answered",
+    "ms": 5846,
+    "protocol": "2026-07-28",
+    "version": "1.0.0",
+    "tools": 3,
+    "labelled": 3,
+    "findings": []
+   }
+  },
+  "african-charter": {
+   "check": {
+    "state": "answered",
+    "ms": 408,
+    "protocol": "2025-11-25",
+    "version": "1.0.0",
+    "tools": 5,
+    "labelled": 5,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-29T21:22:23Z",
+    "commitsInYear": 29,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-11-15",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "african-court": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-24T20:12:28Z",
+    "commitsInYear": 1,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-20",
+     "counts": [
+      0
+     ]
+    }
+   },
+   "check": {
+    "state": "answered",
+    "ms": 3230,
+    "protocol": "2026-07-28",
+    "version": "0.1.0",
+    "tools": 8,
+    "labelled": 8,
+    "findings": []
+   }
+  },
+  "african-money": {
+   "check": {
+    "state": "answered",
+    "ms": 354,
+    "protocol": "2025-11-25",
+    "version": "1.1.0",
+    "tools": 9,
+    "labelled": 9,
+    "findings": []
+   }
+  },
+  "african-mutual-funds": {
+   "check": {
+    "state": "answered",
+    "ms": 353,
+    "protocol": "2025-06-18",
+    "version": "1.0.0",
+    "tools": 8,
+    "labelled": 8,
+    "findings": []
+   }
+  },
+  "african-speech": {
+   "downloads": {
+    "month": 197,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      116,
+      36,
+      12,
+      18,
+      12,
+      23,
+      13,
+      40,
+      27,
+      22,
+      32,
+      38,
+      34,
+      73,
+      72,
+      60,
+      29,
+      47,
+      39
+     ]
+    }
+   },
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": "Apache-2.0",
+    "pushed": "2026-08-27T09:10:23Z",
+    "commitsInYear": 8,
+    "release": {
+     "name": "v2.0.0",
+     "date": "2026-08-27T08:03:49Z"
+    },
+    "starWeeks": {
+     "first": "2026-08-23",
+     "counts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "africas-talking": {
+   "check": {
+    "state": "answered",
+    "ms": 5778,
+    "protocol": "2026-07-28",
+    "version": "1.21.2",
+    "tools": 10,
+    "labelled": 10,
+    "findings": []
+   },
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2027-01-01T12:35:42Z",
+    "commitsInYear": 1499,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-07-12",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "africas-talking-airtime": {
+   "github": {
+    "stars": 2,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-03-08T08:58:52Z",
+    "commitsInYear": 0,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "afrotools": {
+   "check": {
+    "state": "answered",
+    "ms": 927,
+    "protocol": "2025-11-25",
+    "version": "1.0.0",
+    "tools": 5,
+    "labelled": 5,
+    "findings": []
+   },
+   "github": {
+    "stars": 32,
+    "forks": 11,
+    "archived": false,
+    "licence": "Apache-2.0",
+    "pushed": "2026-12-31T22:21:09Z",
+    "commitsInYear": 208,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-03-29",
+     "counts": [
+      0,
+      0,
+      2,
+      2,
+      9,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      4,
+      3,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "aloc": {
+   "check": {
+    "state": "answered",
+    "ms": 1064,
+    "protocol": "2024-11-05",
+    "version": "1.0.0",
+    "tools": 12,
+    "labelled": 12,
+    "findings": []
+   },
+   "downloads": {
+    "month": 460,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      314,
+      911,
+      118,
+      77,
+      27,
+      64,
+      48,
+      27,
+      11,
+      20,
+      271,
+      69,
+      729,
+      238,
+      78,
+      67,
+      212,
+      79,
+      91
+     ]
+    }
+   },
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-11-21T18:23:06Z",
+    "commitsInYear": 2,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-11-15",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "binasmart": {
+   "github": {
+    "stars": 1,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-05T19:45:58Z",
+    "commitsInYear": 20,
+    "release": {
+     "name": "v1.3.2",
+     "date": "2026-10-11T17:21:00Z"
+    },
+    "starWeeks": {
+     "first": "2026-10-04",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "cape-town-open-data": {
+   "github": {
+    "stars": 7,
+    "forks": 2,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-27T18:35:58Z",
+    "commitsInYear": 59,
+    "release": {
+     "name": "v0.10.0",
+     "date": "2026-11-10T10:38:56Z"
+    },
+    "starWeeks": {
+     "first": "2026-06-14",
+     "counts": [
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "cbn": {
+   "github": {
+    "stars": 19,
+    "forks": 3,
+    "archived": false,
+    "licence": null,
+    "pushed": "2025-09-22T10:31:11Z",
+    "commitsInYear": 0,
+    "release": {
+     "name": "v1.0.1",
+     "date": "2025-09-22T10:31:33Z"
+    },
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "chowdeck": {
+   "github": {
+    "stars": 6,
+    "forks": 4,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-06-22T06:42:50Z",
+    "commitsInYear": 12,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-06-07",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "cv-chap-chap": {
+   "check": {
+    "state": "answered",
+    "ms": 5836,
+    "protocol": "2026-07-28",
+    "version": "1.0.2",
+    "tools": 4,
+    "labelled": 4,
+    "findings": []
+   }
+  },
+  "daraja-docs": {
+   "github": {
+    "stars": 17,
+    "forks": 2,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2025-12-28T18:45:18Z",
+    "commitsInYear": 0,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      12,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "daraja-php": {
+   "github": {
+    "stars": 9,
+    "forks": 3,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-11-24T09:31:15Z",
+    "commitsInYear": 3,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "divisi": {
+   "check": {
+    "state": "answered",
+    "ms": 4341,
+    "protocol": "2026-07-28",
+    "version": "27.1.1",
+    "tools": 34,
+    "labelled": 34,
+    "findings": []
+   }
+  },
+  "edacap": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-04-09T07:25:39Z",
+    "commitsInYear": 5,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "egypt-parts": {
+   "github": {
+    "stars": 6,
+    "forks": 0,
+    "archived": false,
+    "licence": "AGPL-3.0",
+    "pushed": "2026-10-14T17:39:38Z",
+    "commitsInYear": 114,
+    "release": {
+     "name": "v2.0.5",
+     "date": "2026-10-03T20:40:15Z"
+    },
+    "starWeeks": {
+     "first": "2026-09-13",
+     "counts": [
+      1,
+      0,
+      3,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "egypt-property": {
+   "check": {
+    "state": "answered",
+    "ms": 4781,
+    "protocol": "2026-07-28",
+    "version": "1.2.0",
+    "tools": 3,
+    "labelled": 3,
+    "findings": []
+   }
+  },
+  "egyptian-id-ocr": {
+   "downloads": {
+    "month": 65,
+    "until": "2026-12-30",
+    "weeks": {
+     "first": "2026-07-16",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      168,
+      23,
+      10,
+      20,
+      18,
+      17,
+      4,
+      4,
+      13,
+      6,
+      11,
+      16,
+      19,
+      19
+     ]
+    }
+   },
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-09-28T09:09:31Z",
+    "commitsInYear": 24,
+    "release": {
+     "name": "v0.4.0",
+     "date": "2026-09-28T09:09:31Z"
+    },
+    "starWeeks": {
+     "first": "2026-09-06",
+     "counts": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "egyptian-law": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-11T08:42:07Z",
+    "commitsInYear": 3,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-06",
+     "counts": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "eskomsepush": {
+   "github": {
+    "stars": 5,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-04-18T02:52:00Z",
+    "commitsInYear": 2,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-04-12",
+     "counts": [
+      4,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ethiomcp": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-11-16T13:32:27Z",
+    "commitsInYear": 3,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-11-08",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "fayda": {
+   "github": {
+    "stars": 33,
+    "forks": 1,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-10-19T08:06:38Z",
+    "commitsInYear": 114,
+    "release": {
+     "name": "v0.1.2",
+     "date": "2026-10-12T14:38:27Z"
+    },
+    "starWeeks": {
+     "first": "2026-10-04",
+     "counts": [
+      24,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   }
+  },
+  "feexpay-docs": {
+   "github": {
+    "stars": 5,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-25T12:14:59Z",
+    "commitsInYear": 25,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-10-04",
+     "counts": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "flutterwave": {
+   "downloads": {
+    "month": 1209,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      58,
+      65,
+      47,
+      86,
+      107,
+      78,
+      72,
+      67,
+      64,
+      139,
+      302,
+      780,
+      69,
+      68,
+      56,
+      78,
+      79,
+      93,
+      97,
+      302,
+      213,
+      258,
+      258,
+      243
+     ]
+    }
+   },
+   "github": {
+    "stars": 6,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-03T14:56:03Z",
+    "commitsInYear": 36,
+    "release": {
+     "name": "1.5.0",
+     "date": "2026-12-03T14:56:03Z"
+    },
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "flutterwave-readonly": {
+   "check": {
+    "state": "answered",
+    "ms": 3945,
+    "protocol": "2025-11-25",
+    "version": "0.1.0",
+    "tools": 15,
+    "labelled": 15,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-21T21:44:29Z",
+    "commitsInYear": 8,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-13",
+     "counts": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "founderstack": {
+   "check": {
+    "state": "answered",
+    "ms": 4283,
+    "protocol": "2025-06-18",
+    "version": "1.0.0",
+    "tools": 5,
+    "labelled": 5,
+    "findings": []
+   }
+  },
+  "ghana-data": {
+   "github": {
+    "stars": 3,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-07T07:00:42Z",
+    "commitsInYear": 52,
+    "release": {
+     "name": "v0.1.3",
+     "date": "2026-09-24T21:07:45Z"
+    },
+    "starWeeks": {
+     "first": "2026-07-19",
+     "counts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ghana-driving": {
+   "check": {
+    "state": "answered",
+    "ms": 595,
+    "protocol": "2025-11-25",
+    "version": "1.0.1",
+    "tools": 4,
+    "labelled": 4,
+    "findings": []
+   }
+  },
+  "ghana-gov-guide": {
+   "check": {
+    "state": "answered",
+    "ms": 2458,
+    "protocol": "2026-07-28",
+    "version": "1.0.0",
+    "tools": 3,
+    "labelled": 3,
+    "findings": []
+   }
+  },
+  "ghana-health-access": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-18T21:11:49Z",
+    "commitsInYear": 6,
+    "release": {
+     "name": "v0.1.0",
+     "date": "2026-12-16T12:48:20Z"
+    },
+    "starWeeks": {
+     "first": "2026-12-13",
+     "counts": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ghana-numbers": {
+   "check": {
+    "state": "answered",
+    "ms": 2452,
+    "protocol": "2026-07-28",
+    "version": "1.0.0",
+    "tools": 3,
+    "labelled": 3,
+    "findings": []
+   }
+  },
+  "ghana-search": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-08T09:48:38Z",
+    "commitsInYear": 81,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-10-18",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ghana-translate": {
+   "check": {
+    "state": "answered",
+    "ms": 939,
+    "protocol": "2025-11-25",
+    "version": "1.0.0",
+    "tools": 2,
+    "labelled": 2,
+    "findings": []
+   }
+  },
+  "ghanapost-gps": {
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2025-08-13T14:24:24Z",
+    "commitsInYear": 0,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "harmattan": {
+   "github": {
+    "stars": 2,
+    "forks": 4,
+    "archived": false,
+    "licence": "Apache-2.0",
+    "pushed": "2026-12-31T21:35:25Z",
+    "commitsInYear": 19,
+    "release": {
+     "name": "v1.1.0",
+     "date": "2026-12-30T19:07:11Z"
+    }
+   }
+  },
+  "iwac": {
+   "check": {
+    "state": "answered",
+    "ms": 8607,
+    "protocol": "2025-11-25",
+    "version": "7.1.0",
+    "tools": 39,
+    "labelled": 39,
+    "findings": []
+   },
+   "github": {
+    "stars": 2,
+    "forks": 2,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-29T07:23:32Z",
+    "commitsInYear": 257,
+    "release": {
+     "name": "v7.1.0",
+     "date": "2026-12-28T12:01:41Z"
+    },
+    "starWeeks": {
+     "first": "2026-01-18",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "kenya-health": {
+   "downloads": {
+    "month": 340,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      137,
+      21,
+      28,
+      27,
+      27,
+      16,
+      16,
+      19,
+      30,
+      23,
+      23,
+      590,
+      297,
+      413,
+      219,
+      274,
+      327,
+      99,
+      79,
+      82,
+      59,
+      96,
+      71,
+      95
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-30T00:55:56Z",
+    "commitsInYear": 69,
+    "release": {
+     "name": "v0.1.3",
+     "date": "2026-07-18T23:29:56Z"
+    },
+    "starWeeks": {
+     "first": "2026-04-26",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "kenya-law": {
+   "check": {
+    "state": "answered",
+    "ms": 5288,
+    "protocol": "2026-07-28",
+    "version": "0.1.0",
+    "tools": 8,
+    "labelled": 0,
+    "findings": []
+   },
+   "github": {
+    "stars": 1,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-10-16T20:46:07Z",
+    "commitsInYear": 33,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-08-02",
+     "counts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "kenya-licence-check": {
+   "check": {
+    "state": "answered",
+    "ms": 1535,
+    "protocol": "2025-06-18",
+    "version": "1.0.0",
+    "tools": 2,
+    "labelled": 2,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-06T21:13:11Z",
+    "commitsInYear": 509,
+    "release": {
+     "name": "amos-consumer-ai-authority-layer-v2026.06.03",
+     "date": "2026-06-04T10:11:02Z"
+    },
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "kenya-public-data": {
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-10-14T06:01:46Z",
+    "commitsInYear": 3,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-10-11",
+     "counts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "kra-etims": {
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-10-22T10:16:05Z",
+    "commitsInYear": 5,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-10-18",
+     "counts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "lomi": {
+   "check": {
+    "state": "sign-in"
+   }
+  },
+  "mansa-identity": {
+   "check": {
+    "state": "answered",
+    "ms": 5711,
+    "protocol": "2025-06-18",
+    "version": "1.1.0",
+    "tools": 9,
+    "labelled": 0,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-08-01T03:35:03Z",
+    "commitsInYear": 1,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-07-26",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "mansa-markets": {
+   "check": {
+    "state": "answered",
+    "ms": 887,
+    "protocol": "2025-11-25",
+    "version": "1.1.0",
+    "tools": 21,
+    "labelled": 21,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-11-25T17:38:36Z",
+    "commitsInYear": 15,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-03-29",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "mobility-africa": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-02-28T00:32:37Z",
+    "commitsInYear": 2,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-02-22",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "monnify": {
+   "downloads": {
+    "month": 362,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      28,
+      29,
+      15,
+      29,
+      33,
+      21,
+      16,
+      14,
+      18,
+      16,
+      14,
+      13,
+      17,
+      11,
+      15,
+      15,
+      42,
+      51,
+      49,
+      74,
+      54,
+      74,
+      86,
+      112
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-11-06T09:18:05Z",
+    "commitsInYear": 12,
+    "release": {
+     "name": "v1.0.1",
+     "date": "2026-07-08T20:48:03Z"
+    },
+    "starWeeks": {
+     "first": "2026-05-24",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "mono-banking": {
+   "check": {
+    "state": "sign-in"
+   },
+   "github": {
+    "stars": 59,
+    "forks": 12,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2025-09-08T10:18:21Z",
+    "commitsInYear": 0,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "morocco-communes": {
+   "check": {
+    "state": "answered",
+    "ms": 1323,
+    "protocol": "2025-11-25",
+    "version": "1.10.0",
+    "tools": 13,
+    "labelled": 13,
+    "findings": []
+   },
+   "github": {
+    "stars": 57,
+    "forks": 8,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-24T06:30:38Z",
+    "commitsInYear": 546,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-09-20",
+     "counts": [
+      42,
+      5,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      2
+     ]
+    }
+   }
+  },
+  "morocco-companies": {
+   "check": {
+    "state": "answered",
+    "ms": 413,
+    "protocol": "2025-03-26",
+    "version": "2026-12-11",
+    "tools": 3,
+    "labelled": 3,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-26T09:51:53Z",
+    "commitsInYear": 1,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-20",
+     "counts": [
+      0
+     ]
+    }
+   }
+  },
+  "morocco-jobs": {
+   "check": {
+    "state": "answered",
+    "ms": 437,
+    "protocol": "2025-11-25",
+    "version": "1.0.0",
+    "tools": 8,
+    "labelled": 8,
+    "findings": []
+   }
+  },
+  "morocco-statistics": {
+   "check": {
+    "state": "answered",
+    "ms": 4951,
+    "protocol": "2026-07-28",
+    "version": "0.1.0",
+    "tools": 8,
+    "labelled": 8,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-11-09T14:21:08Z",
+    "commitsInYear": 2,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-10-25",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "mpesa": {
+   "downloads": {
+    "month": 541,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      172,
+      46,
+      37,
+      34,
+      102,
+      59,
+      417,
+      586,
+      189,
+      28,
+      34,
+      130,
+      429,
+      397,
+      501,
+      257,
+      921,
+      176,
+      148,
+      191,
+      100,
+      131,
+      59,
+      223
+     ]
+    }
+   },
+   "github": {
+    "stars": 10,
+    "forks": 4,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-30T00:40:57Z",
+    "commitsInYear": 175,
+    "release": {
+     "name": "v0.7.5",
+     "date": "2026-12-30T00:40:58Z"
+    },
+    "starWeeks": {
+     "first": "2026-03-08",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "mpesa-agent-kit": {
+   "downloads": {
+    "month": 445,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      448,
+      450,
+      108,
+      64,
+      44,
+      69,
+      67,
+      30,
+      38,
+      272,
+      85
+     ]
+    }
+   },
+   "github": {
+    "stars": 3,
+    "forks": 3,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-29T19:55:08Z",
+    "commitsInYear": 173,
+    "release": {
+     "name": "v0.1.7",
+     "date": "2026-12-21T01:30:59Z"
+    },
+    "starWeeks": {
+     "first": "2026-10-18",
+     "counts": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "msingi": {
+   "github": {
+    "stars": 4,
+    "forks": 1,
+    "archived": false,
+    "licence": "GPL-3.0",
+    "pushed": "2026-12-20T06:42:07Z",
+    "commitsInYear": 246,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-02-15",
+     "counts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "my-insure-bank": {
+   "check": {
+    "state": "answered",
+    "ms": 418,
+    "protocol": "2025-06-18",
+    "version": "1.0.0",
+    "tools": 7,
+    "labelled": 0,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-08-21T06:23:11Z",
+    "commitsInYear": 5,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-08-16",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "naija-faker": {
+   "downloads": {
+    "month": 222,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      22,
+      21,
+      14,
+      20,
+      12,
+      17,
+      21,
+      18,
+      320,
+      269,
+      50,
+      40,
+      32,
+      30,
+      21,
+      8,
+      25,
+      17,
+      31,
+      12,
+      28,
+      80,
+      40,
+      72
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-09-21T17:40:58Z",
+    "commitsInYear": 38,
+    "release": {
+     "name": "v2.1.0",
+     "date": "2026-09-21T17:38:56Z"
+    },
+    "starWeeks": {
+     "first": "2026-03-01",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ndpa-reference": {
+   "downloads": {
+    "month": 216,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      131,
+      34,
+      25,
+      26
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-30T15:04:16Z",
+    "commitsInYear": 13,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-06",
+     "counts": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ng-flood": {
+   "downloads": {
+    "month": 243,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      188,
+      57,
+      22,
+      12,
+      14,
+      7,
+      199
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-27T02:12:31Z",
+    "commitsInYear": 116,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-09-27",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ng-postcode": {
+   "downloads": {
+    "month": 1050,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8249,
+      1084,
+      527,
+      196,
+      130,
+      182,
+      126,
+      99,
+      146,
+      457,
+      226,
+      147,
+      183
+     ]
+    }
+   },
+   "github": {
+    "stars": 6,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-26T23:02:08Z",
+    "commitsInYear": 454,
+    "release": {
+     "name": "mcp-v0.7.0",
+     "date": "2026-12-07T23:02:32Z"
+    },
+    "starWeeks": {
+     "first": "2026-09-27",
+     "counts": [
+      3,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "nigeria-data": {
+   "github": {
+    "stars": 2,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-10-21T19:40:58Z",
+    "commitsInYear": 9,
+    "release": {
+     "name": "v2026.10.21",
+     "date": "2026-10-21T19:40:59Z"
+    },
+    "starWeeks": {
+     "first": "2026-07-12",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "nomba": {
+   "downloads": {
+    "month": 292,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      637,
+      133,
+      51,
+      74,
+      46,
+      59,
+      108,
+      51,
+      58
+     ]
+    }
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-23T04:47:01Z",
+    "commitsInYear": 38,
+    "release": {
+     "name": "v2.1.0",
+     "date": "2026-11-03T22:25:12Z"
+    },
+    "starWeeks": {
+     "first": "2026-02-15",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ozow": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-10-27T11:47:06Z",
+    "commitsInYear": 2,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-10-18",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "payfast": {
+   "downloads": {
+    "month": 309,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      40,
+      38,
+      32,
+      45,
+      60,
+      43,
+      46,
+      41,
+      37,
+      34,
+      37,
+      38,
+      32,
+      30,
+      40,
+      47,
+      54,
+      51,
+      47,
+      54,
+      52,
+      73,
+      77,
+      91
+     ]
+    }
+   },
+   "github": {
+    "stars": 2,
+    "forks": 1,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-02-02T07:12:40Z",
+    "commitsInYear": 6,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-01-25",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "paylink": {
+   "github": {
+    "stars": 10,
+    "forks": 5,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2025-11-30T14:48:11Z",
+    "commitsInYear": 0,
+    "release": null,
+    "starWeeks": {
+     "first": "2025-12-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "paystack": {
+   "downloads": {
+    "month": 668,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      51,
+      50,
+      33,
+      37,
+      56,
+      42,
+      30,
+      39,
+      29,
+      42,
+      38,
+      43,
+      61,
+      312,
+      86,
+      129,
+      116,
+      73,
+      184,
+      139,
+      122,
+      113,
+      186,
+      204
+     ]
+    }
+   },
+   "github": {
+    "stars": 56,
+    "forks": 15,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-06-29T01:35:00Z",
+    "commitsInYear": 65,
+    "release": {
+     "name": "0.0.5",
+     "date": "2026-04-20T10:05:46Z"
+    },
+    "starWeeks": {
+     "first": "2026-01-11",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      21,
+      4,
+      7,
+      4,
+      3,
+      0,
+      0,
+      0,
+      2,
+      0,
+      5,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "paystack-readonly": {
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-03T20:09:10Z",
+    "commitsInYear": 3,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-11-22",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "paystack-usefulapi": {
+   "check": {
+    "state": "answered",
+    "ms": 3805,
+    "protocol": "2026-07-28",
+    "version": "1.3.0",
+    "tools": 27,
+    "labelled": 27,
+    "findings": []
+   },
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2027-01-01T12:35:42Z",
+    "commitsInYear": 1499,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-07-12",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "plotweaver": {
+   "check": {
+    "state": "sign-in"
+   },
+   "github": {
+    "stars": 1,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-19T08:34:05Z",
+    "commitsInYear": 6,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-13",
+     "counts": [
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "rovv": {
+   "check": {
+    "state": "answered",
+    "ms": 849,
+    "protocol": "2025-03-26",
+    "version": "1.0.0",
+    "tools": 9,
+    "labelled": 0,
+    "findings": [
+     {
+      "rule": "money-unlabelled",
+      "tool": "book_ride"
+     }
+    ]
+   }
+  },
+  "south-africa-law": {
+   "check": {
+    "state": "answered",
+    "ms": 4193,
+    "protocol": "2026-07-28",
+    "version": "0.1.0",
+    "tools": 7,
+    "labelled": 7,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-11-21T01:11:44Z",
+    "commitsInYear": 1,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-11-15",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "south-africa-tenders": {
+   "check": {
+    "state": "answered",
+    "ms": 5239,
+    "protocol": "2026-07-28",
+    "version": "0.1.0",
+    "tools": 7,
+    "labelled": 7,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-11-09T14:43:05Z",
+    "commitsInYear": 10,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-06-28",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "thndr": {
+   "check": {
+    "state": "sign-in"
+   }
+  },
+  "thndr-community": {
+   "github": {
+    "stars": 17,
+    "forks": 5,
+    "archived": false,
+    "licence": "Apache-2.0",
+    "pushed": "2026-12-29T11:24:04Z",
+    "commitsInYear": 172,
+    "release": {
+     "name": "v0.4.0",
+     "date": "2026-12-28T11:41:09Z"
+    },
+    "starWeeks": {
+     "first": "2026-10-04",
+     "counts": [
+      1,
+      0,
+      1,
+      1,
+      2,
+      0,
+      5,
+      2,
+      0,
+      2,
+      1,
+      2
+     ]
+    }
+   }
+  },
+  "trotro-guide": {
+   "check": {
+    "state": "answered",
+    "ms": 6499,
+    "protocol": "2026-07-28",
+    "version": "1.4.0",
+    "tools": 16,
+    "labelled": 16,
+    "findings": []
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": null,
+    "pushed": "2026-12-31T16:46:06Z",
+    "commitsInYear": 6,
+    "release": null,
+    "starWeeks": {
+     "first": "2026-12-13",
+     "counts": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "ufriends": {
+   "downloads": {
+    "month": 1105,
+    "until": "2026-12-31",
+    "weeks": {
+     "first": "2026-07-17",
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1105
+     ]
+    }
+   },
+   "check": {
+    "state": "answered",
+    "ms": 570,
+    "protocol": "2025-11-25",
+    "version": "1.0.0",
+    "tools": 18,
+    "labelled": 0,
+    "findings": [
+     {
+      "rule": "money-unlabelled",
+      "tool": "ufriends_purchase_service"
+     },
+     {
+      "rule": "money-unlabelled",
+      "tool": "ufriends_purchase_pins"
+     }
+    ]
+   },
+   "github": {
+    "stars": 0,
+    "forks": 0,
+    "archived": false,
+    "licence": "MIT",
+    "pushed": "2026-12-29T22:10:52Z",
+    "commitsInYear": 9,
+    "release": {
+     "name": "v1.0.1",
+     "date": "2026-12-29T20:14:54Z"
+    }
+   }
+  }
+ }
+}

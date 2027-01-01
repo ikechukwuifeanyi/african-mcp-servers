@@ -1,0 +1,146 @@
+[
+ {
+  "name": "ufriends_create_bulk_job",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Create a Bulk VTU batch job. Sandbox-only by default.",
+  "descriptionHash": "0816ac685fb099ca",
+  "inputsHash": "0688e6b643781dcb"
+ },
+ {
+  "name": "ufriends_generate_webhook_verifier",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Generate constant-time HMAC-SHA256 webhook verifier for Express, Next.js, FastAPI, or Laravel (no API key required).",
+  "descriptionHash": "0690631d9092e080",
+  "inputsHash": "3003bf872764f8cd"
+ },
+ {
+  "name": "ufriends_get_endpoint",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Get full OpenAPI 3.1 schema, parameters, requestBody, responses, and SDK usage for any Ufriends endpoint (no API key required).",
+  "descriptionHash": "81eb02c8587dae85",
+  "inputsHash": "4bcc3d82ea2d4306"
+ },
+ {
+  "name": "ufriends_get_identity_pricing",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Fetch wholesale pricing for NIN and BVN verification & slips.",
+  "descriptionHash": "6cea205cbb185039",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "ufriends_get_manual_services_pricing",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Fetch pricing for manual NIN/BVN modification and retrieval services.",
+  "descriptionHash": "7efb5e5efafa0fe3",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "ufriends_get_sandbox_fixtures",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Return deterministic Sandbox (sk_test_) test phone numbers, meter numbers, smartcards, NINs, and BVNs (no API key required).",
+  "descriptionHash": "ee397b6acc389658",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "ufriends_get_transaction",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Look up a single transaction status by reference.",
+  "descriptionHash": "679b60754cf8b331",
+  "inputsHash": "4f8cc20e382713eb"
+ },
+ {
+  "name": "ufriends_get_wallet_balance",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Fetch authenticated vendor wallet balance in NGN.",
+  "descriptionHash": "268f4cae7a08e690",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "ufriends_list_endpoints",
+  "label": "unlabelled",
+  "money": false,
+  "description": "List all 33 Ufriends Developer API v1 endpoints grouped by category (no API key required).",
+  "descriptionHash": "2cd8892ea19bd6b1",
+  "inputsHash": "63dc5b8b8107d909"
+ },
+ {
+  "name": "ufriends_list_services",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Fetch live wholesale plans and serviceIds for a category.",
+  "descriptionHash": "b8b581f04e841f0d",
+  "inputsHash": "900ff7a6f6d33945"
+ },
+ {
+  "name": "ufriends_list_transactions",
+  "label": "unlabelled",
+  "money": false,
+  "description": "List recent developer API wallet transactions with pagination.",
+  "descriptionHash": "c78b0327f7d13d50",
+  "inputsHash": "77c6e7a10ced5cda"
+ },
+ {
+  "name": "ufriends_lookup_error_code",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Explain any Ufriends API v1 errorCode (4001-5000, including 4034 scoped key & 4035 daily spend cap) with remediation steps (no API key required).",
+  "descriptionHash": "3fde90b0728145ca",
+  "inputsHash": "5ba34ea787eaa014"
+ },
+ {
+  "name": "ufriends_purchase_pins",
+  "label": "unlabelled",
+  "money": true,
+  "description": "Purchase WAEC/NECO/NABTEB/JAMB exam PINs. Sandbox-only by default.",
+  "descriptionHash": "eb7248a7d62b00d6",
+  "inputsHash": "c33db0ba2220f52b"
+ },
+ {
+  "name": "ufriends_purchase_service",
+  "label": "unlabelled",
+  "money": true,
+  "description": "Purchase data, airtime, electricity, cable TV, or exam PIN. Sandbox-only (sk_test_) by default.",
+  "descriptionHash": "8ff033cdcea088cd",
+  "inputsHash": "5e5d0e1ed04f39d4"
+ },
+ {
+  "name": "ufriends_search_docs",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Search Ufriends Developer API v1 endpoints and documentation by keyword or tag (no API key required).",
+  "descriptionHash": "a34fdfa2e8db2acf",
+  "inputsHash": "6f0d695601d85b32"
+ },
+ {
+  "name": "ufriends_verify_bvn",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Verify Nigerian 11-digit BVN and generate official BVN slip. Sandbox-only by default.",
+  "descriptionHash": "f9a7420c54f7630e",
+  "inputsHash": "9ef88945826d8460"
+ },
+ {
+  "name": "ufriends_verify_customer",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Validate Nigerian electricity meter or Cable TV smartcard/IUC number.",
+  "descriptionHash": "c813a1ae47e17a55",
+  "inputsHash": "3cecfe295fcc3ea9"
+ },
+ {
+  "name": "ufriends_verify_nin",
+  "label": "unlabelled",
+  "money": false,
+  "description": "Verify Nigerian NIN or generate official NIN slip. Sandbox-only by default.",
+  "descriptionHash": "57c0ca6a2816c683",
+  "inputsHash": "34eba4eab3564a76"
+ }
+]

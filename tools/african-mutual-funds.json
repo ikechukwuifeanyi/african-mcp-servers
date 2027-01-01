@@ -1,0 +1,66 @@
+[
+ {
+  "name": "compare_pension_vs_mutual_funds",
+  "label": "reads",
+  "money": false,
+  "description": "Pension funds beside Nigerian mutual funds, month by month, for one of: \"equity\" (pension holdings of Nigerian equities against equity funds), \"money_market\" (local money market against money market funds), \"mutual_funds\" (pension holdings…",
+  "descriptionHash": "e1417677ad37385b",
+  "inputsHash": "8a3d30afd0431a72"
+ },
+ {
+  "name": "get_mutual_fund",
+  "label": "reads",
+  "money": false,
+  "description": "One Nigerian mutual fund by name (current or former, or its page slug): its manager, category, currency, returns, when it started filing, and its page. If the name matches several funds, they are listed.",
+  "descriptionHash": "f678c21004831201",
+  "inputsHash": "40a66235d32b2320"
+ },
+ {
+  "name": "get_mutual_fund_league_table",
+  "label": "reads",
+  "money": false,
+  "description": "The AfricanMutualFunds board: funds ranked on a return (default this year to date, which the board ranks on), across all funds or within one category. Funds without a figure for the period are left out, with how many and why.",
+  "descriptionHash": "21283ca312f316a7",
+  "inputsHash": "1c4dea7493faf7c2"
+ },
+ {
+  "name": "get_mutual_fund_market_summary",
+  "label": "reads",
+  "money": false,
+  "description": "The week the data runs to, how many funds there are by category, the best return this year, and the money that moved in and out of all Nigerian mutual funds together over three months (totals only, as on the front page; which funds is not…",
+  "descriptionHash": "de052ab01bc6c961",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "get_mutual_funds",
+  "label": "reads",
+  "money": false,
+  "description": "Nigerian mutual funds from the SEC weekly return, filtered and sorted: by name (query), category, manager or currency, best first on the chosen return. Each fund comes with its returns (last month, year to date, 2025, one year, three…",
+  "descriptionHash": "485e59abc50c58b9",
+  "inputsHash": "f364bd8f0b8d2df6"
+ },
+ {
+  "name": "get_pension_allocation",
+  "label": "reads",
+  "money": false,
+  "description": "How Nigerian pension assets were invested, month by month: value (naira) and share of total assets. Without asset_class, the total and the seven asset groups. With it, that one line (a group such as \"Equities\", or a class such as…",
+  "descriptionHash": "8f9560c71b6eca12",
+  "inputsHash": "2ebac7695ebf4a97"
+ },
+ {
+  "name": "get_pension_coverage",
+  "label": "reads",
+  "money": false,
+  "description": "Which PenCom report periods are held and which are missing, by frequency, and the audit status of each monthly period (all unaudited), with any figure held for review.",
+  "descriptionHash": "ae5f2bbd5560494b",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "get_pension_rotation",
+  "label": "reads",
+  "money": false,
+  "description": "One month: the holdings change (naira, market value) and share change (percentage points) by asset class against the month before, ranked from the largest rise to the largest fall. A holdings change mixes new money with price moves; it is…",
+  "descriptionHash": "f97d8cb7f133153b",
+  "inputsHash": "27d5a9a9e1c51d66"
+ }
+]

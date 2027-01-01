@@ -1,0 +1,74 @@
+[
+ {
+  "name": "get_calculator_rules",
+  "label": "reads",
+  "money": false,
+  "description": "Use when the user wants the rules themselves rather than a calculation: the tax bands, deductions, reliefs, fee tables, or loan and savings parameters behind one calculator, with official sources, caveats, the inputs it takes and when it…",
+  "descriptionHash": "bcbb9ab8c186a6f6",
+  "inputsHash": "991b17dea9bf3cc0"
+ },
+ {
+  "name": "get_central_bank_rates",
+  "label": "reads",
+  "money": false,
+  "description": "Use for interest rate and inflation questions, especially comparing countries: latest central bank policy rates, inflation and Treasury bill yields, for one country or all of them, each with its date, official source, the previous reading…",
+  "descriptionHash": "94eae33f43c0c85e",
+  "inputsHash": "fe2f7c90c73b2d15"
+ },
+ {
+  "name": "get_country_overview",
+  "label": "reads",
+  "money": false,
+  "description": "Use when the user asks about a country in general or you need context before answering: one call returns the country's central bank rate and inflation, how PAYE works (bands, deductions, a worked example at a typical salary), mobile money…",
+  "descriptionHash": "f1ada6563d3c03a8",
+  "inputsHash": "3f3d784b531ffbbc"
+ },
+ {
+  "name": "get_mobile_money_fees",
+  "label": "reads",
+  "money": false,
+  "description": "Use for \"how much does it cost to send/withdraw/pay\" questions: mobile money charges (M-Pesa, MTN MoMo, Airtel Money, EcoCash, Orange Money, Mixx by Yas and others) for one amount in one country. Returns every transaction type's fee for…",
+  "descriptionHash": "00ceaa5681a65a3a",
+  "inputsHash": "c3fb3d45090105ef"
+ },
+ {
+  "name": "get_take_home_pay",
+  "label": "reads",
+  "money": false,
+  "description": "Use for any salary question: net (take-home) pay after income tax (PAYE) and payroll deductions (pension, social security, health, housing levies) for a gross salary in one African country. Picks the country's main PAYE calculator for you,…",
+  "descriptionHash": "307443cacd56c5e8",
+  "inputsHash": "106d634c2766f4f5"
+ },
+ {
+  "name": "list_calculators",
+  "label": "reads",
+  "money": false,
+  "description": "Use to find a calculator's slug before get_calculator_rules or run_calculator: lists calculators with open rules (PAYE, mobile money tariffs, bank fees, loans, savings, SACCO dividends), optionally filtered by country and type. To see…",
+  "descriptionHash": "20c817d20765eeac",
+  "inputsHash": "623b8d32793f6d34"
+ },
+ {
+  "name": "list_countries",
+  "label": "reads",
+  "money": false,
+  "description": "Use first if you're unsure whether a country is covered: lists every country with data, its currency, which kinds of calculator it has (income tax/PAYE, mobile money, bank fees, loans, savings, SACCO dividends) and which central bank…",
+  "descriptionHash": "849d00ebda3a8f36",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "run_calculator",
+  "label": "reads",
+  "money": false,
+  "description": "Use for calculations that have no dedicated tool: loan repayments {principal, rate, months}, savings and money market growth {principal, monthly, years, rate}, PesaLink bank fees {amount, bank}, SACCO dividends {shares, deposits}, or a…",
+  "descriptionHash": "200c8c19a7edefdf",
+  "inputsHash": "67b3ab5f6ae49048"
+ },
+ {
+  "name": "search_kenya_car_crsp",
+  "label": "reads",
+  "money": false,
+  "description": "Use for Kenyan car import and valuation questions: looks up KRA's Current Retail Selling Price (CRSP), the value Kenya's import duty is calculated from, by make and/or model, e.g. \"toyota vitz\", \"prado\", \"nissan note\". Kenya only: other…",
+  "descriptionHash": "eb511799fd803b2e",
+  "inputsHash": "e5615583d545cd4f"
+ }
+]

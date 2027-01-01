@@ -1,0 +1,42 @@
+[
+ {
+  "name": "banjul_ask",
+  "label": "reads",
+  "money": false,
+  "description": "Corpus: decisions of the African Commission on Human and Peoples' Rights (from its library) and English judgments, rulings, orders, advisory opinions and separate opinions of the African Court on Human and Peoples' Rights (from AJUDATA),…",
+  "descriptionHash": "e48b9659b02d5402",
+  "inputsHash": "c5443c397d6c7e19"
+ },
+ {
+  "name": "banjul_check",
+  "label": "reads",
+  "money": false,
+  "description": "Corpus: decisions of the African Commission on Human and Peoples' Rights (from its library) and English judgments, rulings, orders, advisory opinions and separate opinions of the African Court on Human and Peoples' Rights (from AJUDATA),…",
+  "descriptionHash": "d113b39524ebb6a8",
+  "inputsHash": "aaf4cca6674d0728"
+ },
+ {
+  "name": "banjul_facets",
+  "label": "reads",
+  "money": false,
+  "description": "Corpus: decisions of the African Commission on Human and Peoples' Rights (from its library) and English judgments, rulings, orders, advisory opinions and separate opinions of the African Court on Human and Peoples' Rights (from AJUDATA),…",
+  "descriptionHash": "4db9881a949664c9",
+  "inputsHash": "7a014b717a77aac9"
+ },
+ {
+  "name": "banjul_get_decision",
+  "label": "reads",
+  "money": false,
+  "description": "Corpus: decisions of the African Commission on Human and Peoples' Rights (from its library) and English judgments, rulings, orders, advisory opinions and separate opinions of the African Court on Human and Peoples' Rights (from AJUDATA),…",
+  "descriptionHash": "0805d5ccc89abd8b",
+  "inputsHash": "027dee3c0065b634"
+ },
+ {
+  "name": "banjul_search",
+  "label": "reads",
+  "money": false,
+  "description": "Corpus: decisions of the African Commission on Human and Peoples' Rights (from its library) and English judgments, rulings, orders, advisory opinions and separate opinions of the African Court on Human and Peoples' Rights (from AJUDATA),…",
+  "descriptionHash": "283b104970e12dde",
+  "inputsHash": "9cb58fa468b0c49a"
+ }
+]

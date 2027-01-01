@@ -1,0 +1,106 @@
+[
+ {
+  "name": "commune_at",
+  "label": "reads",
+  "money": false,
+  "description": "The commune whose boundary contains a point, with its names, type, parents and population, and in Casablanca, Rabat, Fès, Marrakech, Salé and Tanger the arrondissement too. Use it to turn coordinates, from a map or a device, into a…",
+  "descriptionHash": "c3e0c0b01b982bda",
+  "inputsHash": "862213454cbe8778"
+ },
+ {
+  "name": "communes_near",
+  "label": "reads",
+  "money": false,
+  "description": "Communes within a radius of a point, nearest first. Distance is measured to each commune's centroid, so the nearest commune isn't always the one that contains the point: commune_at gives that one.",
+  "descriptionHash": "53acde27dd9277e4",
+  "inputsHash": "8f4156bd55bd2e7a"
+ },
+ {
+  "name": "get_commune",
+  "label": "reads",
+  "money": false,
+  "description": "One commune's names, type, région, province and cercle, 2024 and 2014 population, the change between them, a point inside it, the communes it borders and how much boundary it shares with each, and in the 6 cities divided into them, its…",
+  "descriptionHash": "a40e6ccd67282d99",
+  "inputsHash": "2577ef13ee29aed7"
+ },
+ {
+  "name": "get_douars",
+  "label": "reads",
+  "money": false,
+  "description": "The douars of a rural commune from HCP's 2024 census, the villages and hamlets it's made of, grouped in its fractions (mashyakha), named in Arabic only. Each has its kind (grouped, split into sub-douars, or dispersed), its households and…",
+  "descriptionHash": "79e61d1126215c7a",
+  "inputsHash": "4bff37fe76aead3f"
+ },
+ {
+  "name": "get_economy",
+  "label": "reads",
+  "money": false,
+  "description": "HCP's 2024 count of economic establishments for Morocco or any région, province or préfecture, cercle, commune or arrondissement: how many establishments were mapped, how many are public services, how many are associations in premises of…",
+  "descriptionHash": "f513f832049374d0",
+  "inputsHash": "b53e9d222da53b19"
+ },
+ {
+  "name": "get_housing",
+  "label": "reads",
+  "money": false,
+  "description": "HCP's 2024 count of urban dwellings for Morocco or any unit that has an urban area: how many there are, how many are occupied, vacant or second homes, what kind they are (villa, apartment, traditional or modern Moroccan house, slum,…",
+  "descriptionHash": "7f5474dc8a77ab70",
+  "inputsHash": "3946d7ac2984b2af"
+ },
+ {
+  "name": "get_indicators",
+  "label": "reads",
+  "money": false,
+  "description": "HCP's census figures for Morocco or any région, province or préfecture, cercle, commune or arrondissement: age, marital status, fertility, disability, schooling, illiteracy, the languages people read and write and the local languages they…",
+  "descriptionHash": "e55669caf8e8584b",
+  "inputsHash": "1ddff1424360c0f4"
+ },
+ {
+  "name": "get_insights",
+  "label": "reads",
+  "money": false,
+  "description": "For a commune, up to 3 of its 2024 census figures that stand out: among the highest or lowest communes, moved far more or less than other communes since 2014, or far from its province's figure. Each comes with its context as numbers,…",
+  "descriptionHash": "9441391ba695f0af",
+  "inputsHash": "15405e47f43482d5"
+ },
+ {
+  "name": "get_neighbourhoods",
+  "label": "reads",
+  "money": false,
+  "description": "The neighbourhoods OpenStreetMap and Poste Maroc name in a commune, a city's arrondissements included, with the arrondissement each was placed in where it has a point, where its name comes from, and the postcodes Poste Maroc lists under…",
+  "descriptionHash": "8a80421ea6b01d11",
+  "inputsHash": "cc5c3c4ceb223fec"
+ },
+ {
+  "name": "get_unit",
+  "label": "reads",
+  "money": false,
+  "description": "One région, province, préfecture or cercle: its name in French and Arabic, its 2024 population and households, the units above it, how many units it holds, and the ones directly under it, named: a région's provinces, a province's cercles.…",
+  "descriptionHash": "4e9f0c51b59b490b",
+  "inputsHash": "27c9a820b56f8ced"
+ },
+ {
+  "name": "list_communes",
+  "label": "reads",
+  "money": false,
+  "description": "Which commune has the most or the least of something is one call here: sort by that figure, and every commune in the filter comes back in order with its value, with no need to look them up one by one. Communes filtered by région, province…",
+  "descriptionHash": "d356deb992efa6bd",
+  "inputsHash": "e249094e1d1366df"
+ },
+ {
+  "name": "search",
+  "label": "reads",
+  "money": false,
+  "description": "Find régions, provinces and préfectures, cercles, communes and arrondissements of Morocco by name. Takes French or Arabic, a slug, or another name a place is known by: Fez finds Fès, Mogador finds Essaouira. A neighbourhood's name finds…",
+  "descriptionHash": "d9ef60fce8aa7c8f",
+  "inputsHash": "91110a6582895315"
+ },
+ {
+  "name": "search_douars",
+  "label": "reads",
+  "money": false,
+  "description": "Find douars, the villages and hamlets of Morocco's rural communes as HCP's 2024 census lists them, by name, in Arabic or in Latin letters: تشديرت and Tachdirt both find the douar of Asni. HCP names douars in Arabic only; the Latin name…",
+  "descriptionHash": "5af4dd1c6dea856d",
+  "inputsHash": "6375d376d69fe42f"
+ }
+]

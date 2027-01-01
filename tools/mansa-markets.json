@@ -1,0 +1,170 @@
+[
+ {
+  "name": "get_african_banks",
+  "label": "reads",
+  "money": false,
+  "description": "Look up African banks and mobile-money institutions by country (NIBSS sort codes, SWIFT/BIC, USSD) or a single bank code (e.g. 058 = GTBank).",
+  "descriptionHash": "ffdfd182549e6442",
+  "inputsHash": "f36700b94cba9b01"
+ },
+ {
+  "name": "get_african_exchange",
+  "label": "reads",
+  "money": false,
+  "description": "Get detailed data for one specific African exchange by ID — index value, change, trading hours, currency, and status.",
+  "descriptionHash": "5ddaaac61bfd90b3",
+  "inputsHash": "ec2faac016630a0d"
+ },
+ {
+  "name": "get_african_exchange_movers",
+  "label": "reads",
+  "money": false,
+  "description": "Get the top gainers and/or losers on a specific African exchange today.",
+  "descriptionHash": "bbe0b3e2d101c7c5",
+  "inputsHash": "d8bcb6a419d5d693"
+ },
+ {
+  "name": "get_african_exchange_stocks",
+  "label": "reads",
+  "money": false,
+  "description": "Get stocks on a specific African exchange with prices, change percent, volume, market cap, and sector. Supports filtering and sorting.",
+  "descriptionHash": "824292c62281e8ab",
+  "inputsHash": "4992a945cfd8ac87"
+ },
+ {
+  "name": "get_african_exchanges",
+  "label": "reads",
+  "money": false,
+  "description": "Get a list of all African stock exchanges — NGX, GSE, NSE, JSE, BRVM, DSE, LuSE, EGX, CSE, BSE, SEM, ZSE, USE — with index levels, daily change, stocks count, and status.",
+  "descriptionHash": "c064967b541b7d4f",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_african_fx_rates",
+  "label": "reads",
+  "money": false,
+  "description": "Current USD rates for ~40 African currencies, each with as-of timestamp and source.",
+  "descriptionHash": "a448527f7024efb4",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_african_indices",
+  "label": "reads",
+  "money": false,
+  "description": "Get all major African market indices in one call — NGX ASI, GSE-CI, NASI, J203, BRVM-CI, LASI and more. Includes index values, daily change, and YTD performance.",
+  "descriptionHash": "9f1d72977ca5855a",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_african_policy_rates",
+  "label": "reads",
+  "money": false,
+  "description": "Get current central bank policy rates and latest inflation for 18 African economies — Nigeria live from CBN — with source institution and URL per value.",
+  "descriptionHash": "09b30c43aa3bf5b2",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_african_yield_curve",
+  "label": "reads",
+  "money": false,
+  "description": "Current government yield curve for an African country — latest T-bill/bond auction per tenor with stop rates and yields. 13 countries covered.",
+  "descriptionHash": "52bb75ce86a12829",
+  "inputsHash": "820a4d15de0d8eb2"
+ },
+ {
+  "name": "get_country_macro_indicators",
+  "label": "reads",
+  "money": false,
+  "description": "Get all macro indicators for one African country (ISO-2 code). Nigeria returns the live CBN set: MPR, T-bill, interbank, lending rates, and headline/food/core inflation.",
+  "descriptionHash": "b72381c7e7c25830",
+  "inputsHash": "5d32198ac08670f3"
+ },
+ {
+  "name": "get_macro_history",
+  "label": "reads",
+  "money": false,
+  "description": "Monthly history for an African macro indicator. Nigeria reaches back to January 2006 (policy_rate, inflation, inflation_food, inflation_core, treasury_bill_rate and more).",
+  "descriptionHash": "49a6f44934de24ce",
+  "inputsHash": "433a90db8c325dfc"
+ },
+ {
+  "name": "get_market_open_status",
+  "label": "reads",
+  "money": false,
+  "description": "Is an African exchange open right now? Returns reason (hours/weekend/public holiday with name), local time, session, and next open/close. Handles Sun–Thu markets and holidays.",
+  "descriptionHash": "061938384d78fec4",
+  "inputsHash": "678146b9e10d9677"
+ },
+ {
+  "name": "get_nasd_stocks",
+  "label": "reads",
+  "money": false,
+  "description": "Get all 45 equities on Nigeria's NASD OTC Securities Exchange — the over-the-counter market for unlisted and growth-stage companies.",
+  "descriptionHash": "09b59a326b2ea96d",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_ngx_all_stocks",
+  "label": "reads",
+  "money": false,
+  "description": "Get the full list of all 148+ equities listed on the NGX with current prices, daily change percent, volume, market cap, and sector.",
+  "descriptionHash": "89e703618518747f",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_ngx_disclosures",
+  "label": "reads",
+  "money": false,
+  "description": "Get the latest 200 corporate disclosures and regulatory announcements from NGX-listed companies — earnings, dividends, board changes, and filings.",
+  "descriptionHash": "4d82ab46176f813f",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_ngx_market_overview",
+  "label": "reads",
+  "money": false,
+  "description": "Get a real-time overview of the Nigerian Stock Exchange (NGX). Returns the All Share Index (ASI), market capitalisation, trading volume, deals, advancers, and decliners. Use this when the user asks about the Nigerian stock market at a high…",
+  "descriptionHash": "00a14bd7f90ccea8",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_ngx_market_status",
+  "label": "reads",
+  "money": false,
+  "description": "Check whether the Nigerian Stock Exchange (NGX) is currently open or closed. Returns OPEN, CLOSED, or ENDOFDAY.",
+  "descriptionHash": "f76cd9f18acdb712",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "get_ngx_stock_price",
+  "label": "reads",
+  "money": false,
+  "description": "Get the latest price and trading history for a specific NGX-listed stock by ticker symbol (e.g. DANGCEM, GTCO, MTNN, ZENITHBANK, ACCESSCORP). Use this when the user asks about the price of a particular Nigerian stock.",
+  "descriptionHash": "39b36afabc1e028c",
+  "inputsHash": "1cab4fd51bd37c34"
+ },
+ {
+  "name": "get_ngx_top_gainers",
+  "label": "reads",
+  "money": false,
+  "description": "Get the top gaining stocks on the NGX today, ranked by percentage price increase. Use this when the user asks which Nigerian stocks are up the most today.",
+  "descriptionHash": "9c8adeea683c13c6",
+  "inputsHash": "36b6996b233c0277"
+ },
+ {
+  "name": "get_ngx_top_losers",
+  "label": "reads",
+  "money": false,
+  "description": "Get the top losing stocks on the NGX today, ranked by percentage price decline. Use this when the user asks which Nigerian stocks are down the most today.",
+  "descriptionHash": "ec689b4221a8c8a5",
+  "inputsHash": "62d001a69fe5461d"
+ },
+ {
+  "name": "get_pan_african_movers",
+  "label": "reads",
+  "money": false,
+  "description": "Get the biggest stock movers across ALL African exchanges combined — top gainers and losers by % change from every covered market today.",
+  "descriptionHash": "db614c5da1db1124",
+  "inputsHash": "20e7fb6ad88acfcc"
+ }
+]

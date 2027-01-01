@@ -1,0 +1,154 @@
+[
+ {
+  "name": "add_business_days",
+  "label": "reads",
+  "money": false,
+  "description": "Date that is N working days after (or before, if negative) a start date in a country.",
+  "descriptionHash": "5b7187953ee35f1c",
+  "inputsHash": "f755fba4f924f77b"
+ },
+ {
+  "name": "calculate_withholding_tax",
+  "label": "reads",
+  "money": false,
+  "description": "The tax to withhold on one payment from a country to a recipient resident in another country (or the same one): applies the domestic rate and, for a non-resident, the tax-treaty maximum (the lower one), and returns the rate, the amount…",
+  "descriptionHash": "10c1f7639027587d",
+  "inputsHash": "0ed8313ba40a7ceb"
+ },
+ {
+  "name": "count_business_days",
+  "label": "reads",
+  "money": false,
+  "description": "Number of working days between two dates (inclusive) in a country, and the holidays skipped.",
+  "descriptionHash": "3eeed754512ff11a",
+  "inputsHash": "18710d8a803286af"
+ },
+ {
+  "name": "get_changes",
+  "label": "reads",
+  "money": false,
+  "description": "The change log: one entry per changed value, oldest first, with the old and new value, kind (law_change, correction, new_source, coverage), the date a law change applies from, and its source. Optional: since (YYYY-MM-DD) and one country.…",
+  "descriptionHash": "3f7f7640dd7bd307",
+  "inputsHash": "d38ecfdb8eff5e44"
+ },
+ {
+  "name": "get_country_profile",
+  "label": "reads",
+  "money": false,
+  "description": "All compliance reference data for one country: holiday rules, announcement authority, VAT, withholding tax, tax ID format, filing deadlines and sources (tax parts on the Compliance plan, and on Essentials and Pro for the countries of their…",
+  "descriptionHash": "f31c4c16352f8373",
+  "inputsHash": "7e7ca9d517b70aa9"
+ },
+ {
+  "name": "get_einvoicing",
+  "label": "reads",
+  "money": false,
+  "description": "A country's e-invoicing or fiscalisation requirement: system (e.g. eTIMS, EFRIS, MBS), tax authority, status (mandatory, phased, voluntary, pilot, planned, unclear, none_found), model (clearance, real-time reporting, fiscal device), dated…",
+  "descriptionHash": "54ef4e1b76db0e75",
+  "inputsHash": "7e7ca9d517b70aa9"
+ },
+ {
+  "name": "get_filing_deadlines",
+  "label": "reads",
+  "money": false,
+  "description": "Tax filing and payment due dates falling in a given month (VAT, PAYE, withholding, corporate tax), adjusted for weekends and holidays where the country's rule (weekend_adjust) or the item's own rule is known; otherwise the statutory date…",
+  "descriptionHash": "29e2ff207b62a106",
+  "inputsHash": "65a24af75e81b8b2"
+ },
+ {
+  "name": "get_finance_law_changes",
+  "label": "reads",
+  "money": false,
+  "description": "Plain-English digest of a country's latest finance law: business-relevant tax changes (VAT, withholding, corporate, payroll, procedure) with effective dates and article references. Unofficial summary; the cited law prevails (Compliance…",
+  "descriptionHash": "219c1be02bf5702c",
+  "inputsHash": "7e7ca9d517b70aa9"
+ },
+ {
+  "name": "get_holiday_watch",
+  "label": "reads",
+  "money": false,
+  "description": "Across countries: holidays whose date depends on an announcement (Eid, Mawlid and other moon-sighted holidays, ad-hoc days off) from a week ago to N days ahead, with status estimated (not announced or not yet verified) or confirmed (with…",
+  "descriptionHash": "14dfdb6ce1a3067f",
+  "inputsHash": "3b880d79cf35d45f"
+ },
+ {
+  "name": "get_payroll_tax",
+  "label": "reads",
+  "money": false,
+  "description": "Income tax bands on employment income for resident employees (PAYE / ITS / IRPP...): the bands, tax-free threshold and reliefs in force on a date (default today), and every dated period with its legal basis, source and confidence.…",
+  "descriptionHash": "4fe761f003381464",
+  "inputsHash": "b7e5c863c6923bf9"
+ },
+ {
+  "name": "get_public_holidays",
+  "label": "reads",
+  "money": false,
+  "description": "Public holidays for a country and year, with status (rule / confirmed / estimated / observed / bridge) and sources. Islamic holidays are estimated until a reviewer has verified the announcement (delays are possible).",
+  "descriptionHash": "b94c1729403d869b",
+  "inputsHash": "f97a85fb9beb3962"
+ },
+ {
+  "name": "get_social_security",
+  "label": "reads",
+  "money": false,
+  "description": "Statutory contributions on pay (pension, social security, health, housing, work injury, training and other payroll levies): employee and employer rates, base, floor and ceiling in force on a date (default today), and every dated period…",
+  "descriptionHash": "acb7b9b7a79df80a",
+  "inputsHash": "0f2f0083981e0368"
+ },
+ {
+  "name": "get_tax_treaties",
+  "label": "reads",
+  "money": false,
+  "description": "Double tax treaties of a country (as the paying country): maximum withholding rates on dividends, interest, royalties and technical fees for each treaty partner, with conditions, dates in force and the official text.",
+  "descriptionHash": "23ab2d63f6225d65",
+  "inputsHash": "7b05de69f51f2c5f"
+ },
+ {
+  "name": "get_vat",
+  "label": "reads",
+  "money": false,
+  "description": "VAT/GST/TVA/IVA standard and other rates, registration threshold and legal basis for a country. With 'date', also the standard rate in force on that date (dated history with the law that set it).",
+  "descriptionHash": "fd50a96e98460951",
+  "inputsHash": "77b2608d1bf28f4b"
+ },
+ {
+  "name": "get_vat_history",
+  "label": "reads",
+  "money": false,
+  "description": "Every standard VAT rate period for a country (from, to, rate) with the law that set it, for audits, refunds and re-invoicing.",
+  "descriptionHash": "e487563d8117f9e6",
+  "inputsHash": "7e7ca9d517b70aa9"
+ },
+ {
+  "name": "get_withholding_tax",
+  "label": "reads",
+  "money": false,
+  "description": "Withholding tax rates (resident / non-resident) by payment type: dividends, interest, royalties, rent, services, fees... With 'recipient_country', also the tax-treaty maximum rates for a payment to that country.",
+  "descriptionHash": "ee6d295e979bcc7f",
+  "inputsHash": "cabeacbecacf95ea"
+ },
+ {
+  "name": "is_business_day",
+  "label": "reads",
+  "money": false,
+  "description": "Whether a date is a working day in a country (weekend and national public holidays).",
+  "descriptionHash": "36817cab0dc86f64",
+  "inputsHash": "006ca0aa3c31ecbb"
+ },
+ {
+  "name": "list_countries",
+  "label": "reads",
+  "money": false,
+  "description": "List the 54 African countries covered, with currency and per-feature coverage (ready / partial / gap).",
+  "descriptionHash": "37b29e7eab7e7efb",
+  "inputsHash": "99334726611ccf58"
+ },
+ {
+  "name": "validate_tax_id_format",
+  "label": "reads",
+  "money": false,
+  "description": "Check whether a taxpayer identification number matches the country's known format. Format check only: it does not confirm registration (format_check 'partial' means a weak check on characters and length only). The number is not stored.",
+  "descriptionHash": "381109e790203e23",
+  "inputsHash": "af8834164a068220"
+ }
+]

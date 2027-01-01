@@ -1,0 +1,66 @@
+[
+ {
+  "name": "civil_service_salaries",
+  "label": "reads",
+  "money": false,
+  "description": "Indicative net monthly pay (MAD) at the first step of about 370 Moroccan civil-service grades (official simulator basis), with a link to the salary page of each grade.",
+  "descriptionHash": "ae4b6eff20ee57b4",
+  "inputsHash": "447acb8f6c95682a"
+ },
+ {
+  "name": "get_concours",
+  "label": "reads",
+  "money": false,
+  "description": "Full details of one recruitment exam by id: dates, posts, diplomas, how to apply, official documents, past exam papers for the same grade and similar open exams.",
+  "descriptionHash": "7b32d98b005f6d81",
+  "inputsHash": "00aba2b01e756f3b"
+ },
+ {
+  "name": "get_exam_paper",
+  "label": "reads",
+  "money": false,
+  "description": "One past exam paper by id: description, page images, PDF and the editorial correction when there is one.",
+  "descriptionHash": "7c8ab79c34e6b725",
+  "inputsHash": "f194c774fff1c14f"
+ },
+ {
+  "name": "list_filters",
+  "label": "reads",
+  "money": false,
+  "description": "The exact diploma and region values accepted by search_concours, with French and Arabic labels.",
+  "descriptionHash": "b0f1db3d55af3e9e",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "public_holidays",
+  "label": "reads",
+  "money": false,
+  "description": "Moroccan public holidays for this year and next. Islamic holidays carry approximate=true until the Ministry of Habous confirms the moon sighting.",
+  "descriptionHash": "6da2f5399dc93706",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "school_holidays",
+  "label": "reads",
+  "money": false,
+  "description": "School breaks of the current Moroccan school year (ministerial decision), end dates inclusive.",
+  "descriptionHash": "6a7b44abbc2702de",
+  "inputsHash": "c8a1ac469a826ea3"
+ },
+ {
+  "name": "search_concours",
+  "label": "reads",
+  "money": false,
+  "description": "Search Moroccan public-sector recruitment exams (concours) with the website's own filters. Open exams only unless include_closed is true. Returns grade, employer, posts, deadline, salary, the Wadifa Info page url and the official notice…",
+  "descriptionHash": "e424ea1ca1c1d8c2",
+  "inputsHash": "244d0bf2b18e5976"
+ },
+ {
+  "name": "search_exam_papers",
+  "label": "reads",
+  "money": false,
+  "description": "Search the library of past Moroccan public recruitment exam papers (sujets / نماذج مباريات), many with a correction.",
+  "descriptionHash": "3b0378b3d6c56f20",
+  "inputsHash": "d5367fddf19169dc"
+ }
+]

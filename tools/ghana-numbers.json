@@ -1,0 +1,26 @@
+[
+ {
+  "name": "ghana.count_people",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone wants to know how many people live in Ghana, one of its regions or one of its districts, optionally narrowed by age band, sex or schooling: for example to size a market, an audience or a programme. Counts come from…",
+  "descriptionHash": "bc9e5c7b37504bf2",
+  "inputsHash": "b87014a169e2694b"
+ },
+ {
+  "name": "ghana.list_places",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when you need the exact name of a Ghana region or district before counting people there, or when someone asks which districts are in a region. Do not use it for towns, villages or addresses: the list holds regions and districts…",
+  "descriptionHash": "ccf018c96dff07df",
+  "inputsHash": "fc5edc84d4a75ae7"
+ },
+ {
+  "name": "ghana.mobile_money_reach",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone asks what share of people in Ghana, one of its regions or one of its districts use mobile money, or wants to compare mobile-money use between two regions. The figure is the share of people aged 6 and over who used a…",
+  "descriptionHash": "51c2e847467e82c7",
+  "inputsHash": "f34a4d8e1a5a5461"
+ }
+]

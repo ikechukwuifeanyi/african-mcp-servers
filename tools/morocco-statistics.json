@@ -1,0 +1,66 @@
+[
+ {
+  "name": "ask_pipeworx",
+  "label": "reads",
+  "money": false,
+  "description": "The first call for any question whose answer needs an authoritative source: official statistics (FRED, BLS, national statistics offices), SEC and other company filings, company and property registers, regulatory and government records, FDA…",
+  "descriptionHash": "c438ac6557805f2c",
+  "inputsHash": "4c4325e0b63336b5"
+ },
+ {
+  "name": "ask_pipeworx_grounded",
+  "label": "reads",
+  "money": false,
+  "description": "Hallucination-resistant answer mode for high-stakes reads. Same routing as ask_pipeworx, picks the right tool from 24,480 across 6457 sources, fills arguments, fetches the data, then EXTRACTS the answer using ONLY what the tool result…",
+  "descriptionHash": "35181b5a1653c3a2",
+  "inputsHash": "7af605f339dbe9a8"
+ },
+ {
+  "name": "company_facts",
+  "label": "reads",
+  "money": false,
+  "description": "TYPED, DETERMINISTIC financial facts for a US public company for a NAMED reporting period, \"Apple revenue for fiscal 2023\", \"Walmart net income FY2026 Q3\", \"Microsoft cash at the end of fiscal 2024\", or for the MOST RECENT reported period…",
+  "descriptionHash": "f532c038842d3ea2",
+  "inputsHash": "d95074be5c6fa189"
+ },
+ {
+  "name": "company_register_search",
+  "label": "reads",
+  "money": false,
+  "description": "Search the NATIONAL BUSINESS REGISTERS by company name and get the register's own id back, a Companies House number, a Norwegian organisasjonsnummer, a Finnish business id, a SIREN, a Japanese corporate number, an Estonian registry code, a…",
+  "descriptionHash": "aeb2165c5dc84d19",
+  "inputsHash": "028425a447ea361f"
+ },
+ {
+  "name": "discover_tools",
+  "label": "reads",
+  "money": false,
+  "description": "Find tools by describing the data or task. Use when you need to browse, search, look up, or discover what tools exist for: SEC filings, financials, revenue, profit, FDA drugs, adverse events, FRED economic data, Census demographics, BLS…",
+  "descriptionHash": "fb89b4f0a7943fac",
+  "inputsHash": "a867e1929da766f8"
+ },
+ {
+  "name": "ma_bulletins",
+  "label": "reads",
+  "money": false,
+  "description": "List the Moroccan Haut-Commissariat au Plan (HCP) quarterly statistical bulletins covered: title, quarter, publication date, how many indicator series parsed from each, plus the topic areas (prices, tourism, trade, labour, public finance,…",
+  "descriptionHash": "a432da2a8eae84e9",
+  "inputsHash": "778439a11331c162"
+ },
+ {
+  "name": "ma_indicator_series",
+  "label": "reads",
+  "money": false,
+  "description": "Time series for one Moroccan HCP indicator by id (from ma_indicators): every period with its value, latest value, and the change vs the previous period and vs a year earlier. Optional from/to as YYYY-MM, YYYY-Qn or a bare year. A miss…",
+  "descriptionHash": "ac29d9400444b7f9",
+  "inputsHash": "6c441613bb4369f4"
+ },
+ {
+  "name": "ma_indicators",
+  "label": "reads",
+  "money": false,
+  "description": "Search Morocco's national economic and social indicators from the HCP quarterly bulletin (monthly and quarterly series: consumer and producer price indexes by city, industrial/mining/energy output, tourism nights, external trade, exchange…",
+  "descriptionHash": "ada2ec59ce4e3c10",
+  "inputsHash": "f3983ab94e2a2b03"
+ }
+]

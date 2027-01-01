@@ -1,0 +1,26 @@
+[
+ {
+  "name": "get_moroccan_company",
+  "label": "reads",
+  "money": false,
+  "description": "Get a Moroccan company's structured Official Journal profile (RC, commercial court, legal form, published status, managers, events, and notice timeline) by public_id (for example jl_co_...).",
+  "descriptionHash": "6b14090de3e54c1d",
+  "inputsHash": "9e62f527ff0b5924"
+ },
+ {
+  "name": "get_moroccan_person",
+  "label": "reads",
+  "money": false,
+  "description": "Reverse lookup of a Moroccan director or shareholder profile by public_id (jl_pe_...), with published company count and linked Official Journal citations.",
+  "descriptionHash": "347d95633ea8a229",
+  "inputsHash": "33b0426c8ed55390"
+ },
+ {
+  "name": "search_moroccan_boal",
+  "label": "reads",
+  "money": false,
+  "description": "Search Moroccan companies (by name or Trade Register RC number) and directors or shareholders (in Latin or Arabic script) from the Official Journal of Legal Notices (BOAL).",
+  "descriptionHash": "81209a5802f98f80",
+  "inputsHash": "e78cda2c2c7d845b"
+ }
+]

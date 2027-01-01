@@ -1,0 +1,18 @@
+[
+ {
+  "name": "kenya_licence_check",
+  "label": "reads",
+  "money": false,
+  "description": "Check whether a company, loan app, payment provider or SACCO appears in Kenya's official regulator lists: the Central Bank of Kenya's Directory of Digital Credit Providers (digital lenders and loan apps), its Directory of Authorized…",
+  "descriptionHash": "0f4466212dde704a",
+  "inputsHash": "71cd2a55cedcf72d"
+ },
+ {
+  "name": "kenya_registers_info",
+  "label": "reads",
+  "money": false,
+  "description": "Lists the three Kenyan regulator registers AMOS keeps dated copies of: the regulator, the date of the latest edition, the number of entries, the source file and its SHA-256, and links to the register page, the data file, every edition and…",
+  "descriptionHash": "62ca3190516e1271",
+  "inputsHash": "99334726611ccf58"
+ }
+]

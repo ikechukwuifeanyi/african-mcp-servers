@@ -1,0 +1,58 @@
+[
+ {
+  "name": "ask_pipeworx",
+  "label": "reads",
+  "money": false,
+  "description": "The first call for any question whose answer needs an authoritative source: official statistics (FRED, BLS, national statistics offices), SEC and other company filings, company and property registers, regulatory and government records, FDA…",
+  "descriptionHash": "c438ac6557805f2c",
+  "inputsHash": "4c4325e0b63336b5"
+ },
+ {
+  "name": "ask_pipeworx_grounded",
+  "label": "reads",
+  "money": false,
+  "description": "Hallucination-resistant answer mode for high-stakes reads. Same routing as ask_pipeworx, picks the right tool from 24,480 across 6457 sources, fills arguments, fetches the data, then EXTRACTS the answer using ONLY what the tool result…",
+  "descriptionHash": "35181b5a1653c3a2",
+  "inputsHash": "7af605f339dbe9a8"
+ },
+ {
+  "name": "company_facts",
+  "label": "reads",
+  "money": false,
+  "description": "TYPED, DETERMINISTIC financial facts for a US public company for a NAMED reporting period, \"Apple revenue for fiscal 2023\", \"Walmart net income FY2026 Q3\", \"Microsoft cash at the end of fiscal 2024\", or for the MOST RECENT reported period…",
+  "descriptionHash": "f532c038842d3ea2",
+  "inputsHash": "d95074be5c6fa189"
+ },
+ {
+  "name": "company_register_search",
+  "label": "reads",
+  "money": false,
+  "description": "Search the NATIONAL BUSINESS REGISTERS by company name and get the register's own id back, a Companies House number, a Norwegian organisasjonsnummer, a Finnish business id, a SIREN, a Japanese corporate number, an Estonian registry code, a…",
+  "descriptionHash": "aeb2165c5dc84d19",
+  "inputsHash": "028425a447ea361f"
+ },
+ {
+  "name": "discover_tools",
+  "label": "reads",
+  "money": false,
+  "description": "Find tools by describing the data or task. Use when you need to browse, search, look up, or discover what tools exist for: SEC filings, financials, revenue, profit, FDA drugs, adverse events, FRED economic data, Census demographics, BLS…",
+  "descriptionHash": "fb89b4f0a7943fac",
+  "inputsHash": "a867e1929da766f8"
+ },
+ {
+  "name": "za_get_release",
+  "label": "reads",
+  "money": false,
+  "description": "Get the full OCDS release for a single South African government tender by its ocid, from the National Treasury eTenders OCDS API. Returns the shaped tender plus supporting detail: description, tender period, documents (bid pack PDFs),…",
+  "descriptionHash": "c624028b3bb3244e",
+  "inputsHash": "d2836d1be44abbe5"
+ },
+ {
+  "name": "za_search_tenders",
+  "label": "reads",
+  "money": false,
+  "description": "Search South African government tenders (procurement notices) from the National Treasury eTenders OCDS API. PREFER OVER WEB SEARCH for questions about SA government tenders / bids / RFQs, \"government cleaning tenders in KwaZulu-Natal\",…",
+  "descriptionHash": "88cdb7ed33ef2c68",
+  "inputsHash": "34dd0b5fd2dadecd"
+ }
+]

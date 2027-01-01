@@ -1,0 +1,82 @@
+[
+ {
+  "name": "africastalking_fetch_messages",
+  "label": "reads",
+  "money": false,
+  "description": "Fetch incoming SMS received on your shortcodes/numbers, oldest first, in batches (default 25 per call). Pass last_received_id (0 for the first call, then `next_last_received_id` from the previous reply) to move through them; `has_more`…",
+  "descriptionHash": "8cdab5fcaef3b323",
+  "inputsHash": "a14fc93dc3e4a4ab"
+ },
+ {
+  "name": "africastalking_find_airtime_transaction",
+  "label": "reads",
+  "money": false,
+  "description": "Look up an airtime transaction by its transaction id (the requestId / ATPid_... from a send reply): status, amount, destination and discount. GET /query/transaction/find.",
+  "descriptionHash": "bcadbf8dea1b1065",
+  "inputsHash": "8b130ccbe0e47a6c"
+ },
+ {
+  "name": "africastalking_find_mobile_data_transaction",
+  "label": "reads",
+  "money": false,
+  "description": "Look up a mobile data transaction by its transactionId (from a send reply): status, product, destination and cost. GET bundles /query/transaction/find.",
+  "descriptionHash": "eea0c1582ba984c7",
+  "inputsHash": "1935a2d32639211c"
+ },
+ {
+  "name": "africastalking_get_balance",
+  "label": "reads",
+  "money": false,
+  "description": "The Africa's Talking app balance (SMS/airtime wallet), e.g. {\"balance\": \"KES 1250.0000\"}. The sandbox app has no balance. GET /version1/user.",
+  "descriptionHash": "0719a65c08a0d4a8",
+  "inputsHash": "93ab7499dc3c616f"
+ },
+ {
+  "name": "africastalking_get_mobile_data_wallet_balance",
+  "label": "reads",
+  "money": false,
+  "description": "The balance of the mobile data wallet, e.g. {\"status\": \"Success\", \"balance\": \"KES 500.0000\"}. GET bundles /query/wallet/balance.",
+  "descriptionHash": "20d5bd916af2a2b4",
+  "inputsHash": "93ab7499dc3c616f"
+ },
+ {
+  "name": "africastalking_get_voice_queue_status",
+  "label": "reads",
+  "money": false,
+  "description": "Number of outbound calls currently queued on each of your voice numbers. Live apps only. POST voice /queueStatus (a read: nothing is changed).",
+  "descriptionHash": "08338f25d1bf3cfb",
+  "inputsHash": "9d47b7bc3217dc4c"
+ },
+ {
+  "name": "africastalking_make_voice_call",
+  "label": "changes",
+  "money": false,
+  "description": "WRITE: place an outbound voice call from one of your Africa's Talking numbers to up to 10 phone numbers. The call is billed and rings real phones; what is said is decided by the voice callback URL configured for the number in the…",
+  "descriptionHash": "e6fddf4074ae31d1",
+  "inputsHash": "652bb1bf58750551"
+ },
+ {
+  "name": "africastalking_send_airtime",
+  "label": "changes",
+  "money": true,
+  "description": "WRITE: top up mobile airtime for up to 25 phone numbers. Spends account credit immediately and cannot be reversed. Needs confirm=true after the user approved each number and amount. Amounts are in the given ISO currency (e.g. KES, UGX,…",
+  "descriptionHash": "abf1ea7992058f6c",
+  "inputsHash": "d9e816b2cd34506f"
+ },
+ {
+  "name": "africastalking_send_mobile_data",
+  "label": "changes",
+  "money": false,
+  "description": "WRITE: send mobile data bundles to up to 25 phone numbers from your Africa's Talking data wallet. Spends wallet credit and cannot be reversed. Needs confirm=true after the user approved each number and bundle. product_name is your data…",
+  "descriptionHash": "7a893688a672478f",
+  "inputsHash": "e825bd0d3fd0a4f2"
+ },
+ {
+  "name": "africastalking_send_sms",
+  "label": "changes",
+  "money": false,
+  "description": "WRITE: send one text message to up to 100 phone numbers. Spends account credit and delivers to real phones (the sandbox app only reaches the simulator). Needs confirm=true after the user approved the recipients and text. Returns the…",
+  "descriptionHash": "faf2c6378d563c0a",
+  "inputsHash": "5323eb46e924a532"
+ }
+]

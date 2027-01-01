@@ -1,0 +1,98 @@
+[
+ {
+  "name": "aloc_check_credit_balance",
+  "label": "reads",
+  "money": false,
+  "description": "Check the authenticated developer's remaining ALOC API credit balance, active subscription plan, and tier limits. Free (0 credits).",
+  "descriptionHash": "c0aaab0a039468d6",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "aloc_create_assessment_session",
+  "label": "changes",
+  "money": false,
+  "description": "Create a time-bounded candidate examination sitting session (2-hour lifecycle) with server-managed state. Consumes 5 credits.",
+  "descriptionHash": "adaf2cc563253c4e",
+  "inputsHash": "2b999f73fb9dab8f"
+ },
+ {
+  "name": "aloc_find_similar_questions",
+  "label": "reads",
+  "money": false,
+  "description": "Find related questions targeting the same concept, Bloom cognitive level, and difficulty rating. Consumes 10 ALOC credits.",
+  "descriptionHash": "3dd83ab9840121e0",
+  "inputsHash": "4fd0c64af8bf424a"
+ },
+ {
+  "name": "aloc_generate_assessment",
+  "label": "changes",
+  "money": false,
+  "description": "Generate a balanced examination paper with Bloom taxonomy pacing, deterministic seeding, and anti-cheating option shuffling. Consumes 5 credits per assessment.",
+  "descriptionHash": "6a517a17bb0c14b0",
+  "inputsHash": "e75450f17ffd0971"
+ },
+ {
+  "name": "aloc_get_curriculum_taxonomy",
+  "label": "reads",
+  "money": false,
+  "description": "Retrieve official African examination curriculum structure, subject breakdown, and topic hierarchy. Free (0 credits).",
+  "descriptionHash": "ea26d99fea19cb3e",
+  "inputsHash": "c443bb9946b6c0d6"
+ },
+ {
+  "name": "aloc_get_data_quality_summary",
+  "label": "reads",
+  "money": false,
+  "description": "Inspect live platform trust telemetry: syllabus coverage rates (100%), verified question volumes, and 24h error resolution SLAs. Free (0 credits).",
+  "descriptionHash": "5be3b75a7f5d7a7a",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "aloc_get_platform_overview",
+  "label": "reads",
+  "money": false,
+  "description": "Discover ALOC assessment infrastructure overview, supported African exam bodies (WAEC, JAMB, NECO, Post-UTME), subject coverage, and API layers (L1-L4). Free (0 credits).",
+  "descriptionHash": "ea570cde233401e6",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "aloc_get_question_explanation",
+  "label": "reads",
+  "money": false,
+  "description": "Retrieve step-by-step worked solutions, misconception diagnosis, and remedial hints for a specific examination question. Consumes 10 ALOC credits.",
+  "descriptionHash": "c8aa8afa455336f1",
+  "inputsHash": "b14797b6b673703f"
+ },
+ {
+  "name": "aloc_get_sitemap",
+  "label": "reads",
+  "money": false,
+  "description": "Get complete navigation sitemap and direct links to ALOC developer portal, documentation, migration guides, and data quality telemetry. Free (0 credits).",
+  "descriptionHash": "78cb1b2283292db3",
+  "inputsHash": "efddc7bd8bbcef73"
+ },
+ {
+  "name": "aloc_get_subject_years",
+  "label": "reads",
+  "money": false,
+  "description": "List all available examination years for a specific subject and examination body. Free (0 credits).",
+  "descriptionHash": "afff0ecbfe84e926",
+  "inputsHash": "529bbdf4df2d726e"
+ },
+ {
+  "name": "aloc_report_question_error",
+  "label": "changes",
+  "money": false,
+  "description": "Submit a quality review or moderation ticket for a controversial answer key or typo. Free (0 credits).",
+  "descriptionHash": "c2935f45a2cc14d9",
+  "inputsHash": "b00a2fbf6107fb08"
+ },
+ {
+  "name": "aloc_search_questions",
+  "label": "reads",
+  "money": false,
+  "description": "Search and retrieve curriculum-aligned examination questions (WAEC, JAMB, NECO) with options, topics, and difficulty levels. Consumes 1-3 ALOC credits.",
+  "descriptionHash": "70fe220a3fbbe9df",
+  "inputsHash": "0bbc4f0a955d9cd3"
+ }
+]

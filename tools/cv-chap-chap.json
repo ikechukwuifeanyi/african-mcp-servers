@@ -1,0 +1,34 @@
+[
+ {
+  "name": "check_cv",
+  "label": "reads",
+  "money": false,
+  "description": "For a person who wants feedback on their CV. Checks it against the same rules the CV Chap Chap builder uses: complete contact details, a summary, at least two duties and dates for every job, education, at least five skills and nothing left…",
+  "descriptionHash": "70bde8de15b7db16",
+  "inputsHash": "e9a1817cd51b5d89"
+ },
+ {
+  "name": "find_cv_templates",
+  "label": "reads",
+  "money": false,
+  "description": "For a person choosing how their CV should look. Lists CV Chap Chap designs by style (professional, modern, creative, minimal) and with or without a photo, with a name, short description, id and thumbnail for each. Returns up to 12 designs.",
+  "descriptionHash": "ee332a10e27c8b60",
+  "inputsHash": "939462e7d0d95bcc"
+ },
+ {
+  "name": "get_cv_format_guide",
+  "label": "reads",
+  "money": false,
+  "description": "For a person preparing a CV for a job in a particular African country. Returns how CVs are usually written for employers there: length, photo, personal details, education, referees, file format, how people apply and the main job sites.…",
+  "descriptionHash": "29d624b051b2fa06",
+  "inputsHash": "f0817ce83267877d"
+ },
+ {
+  "name": "save_cv_draft",
+  "label": "changes",
+  "money": false,
+  "description": "For a person who wants to see or keep the CV they wrote in the conversation. Saves it as a new private draft on CV Chap Chap and returns a private link that opens it in the chosen CV Chap Chap design, where it can be previewed and edited.…",
+  "descriptionHash": "aae542dc8f75c8b7",
+  "inputsHash": "7d36f8b8638005a2"
+ }
+]

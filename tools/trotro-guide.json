@@ -1,0 +1,130 @@
+[
+ {
+  "name": "about_the_guide",
+  "label": "reads",
+  "money": false,
+  "description": "How the Trotro Guide rates restaurants: the Arch (Africa's equivalent of the Michelin star), the five measures and the scoring rule, designations, coverage, and the Michelin situation.",
+  "descriptionHash": "624b15fcbdf53e71",
+  "inputsHash": "7faab4017b573713"
+ },
+ {
+  "name": "get_chocolate_producer",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one chocolate maker or cacao grower: Pods and the six scores in tenths (origin, craft, flavour, fairness, consistency, house) as recalibrated this week, the cacao, how it is made, competition results, where to buy or…",
+  "descriptionHash": "b9ef5b630ccaf773",
+  "inputsHash": "55889d43992ada98"
+ },
+ {
+  "name": "get_coffee_house",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one coffee house: Beans and the six scores in tenths (origin, roast, cup, bar, consistency, house) as recalibrated this week, the coffee and who roasts it, the bar, competition results and rankings, what to order, and…",
+  "descriptionHash": "01f4b71693901ae0",
+  "inputsHash": "29228ca0f9e83712"
+ },
+ {
+  "name": "get_listening_room",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one listening room: Needles and the six scores in tenths (source, chain, room, crate, ritual, house) as recalibrated this week, the sound system, the records and genres, the proof that vinyl is played, the pulse status…",
+  "descriptionHash": "8f8b35ad0e79bfa9",
+  "inputsHash": "a85c2071df993613"
+ },
+ {
+  "name": "get_pulse_history",
+  "label": "reads",
+  "money": false,
+  "description": "Has this listening room, chocolate producer, coffee house or wine bar held its mark? The weekly pulse record: each week's scores in tenths, the adjustments and the dated evidence behind them (Google Maps status and review signals, the…",
+  "descriptionHash": "6584ce9271f1049b",
+  "inputsHash": "939c0bc98d88fa00"
+ },
+ {
+  "name": "get_restaurant",
+  "label": "reads",
+  "money": false,
+  "description": "The full Trotro Guide record for one restaurant: Arches and the five scores with reasons, the editorial (ambiance, the cooking, why it is or is not coined), what to order, images, chefs, hours, booking, public reviews, magazine articles…",
+  "descriptionHash": "480485836b890e36",
+  "inputsHash": "0dae76ec053e0a41"
+ },
+ {
+  "name": "get_restaurant_history",
+  "label": "reads",
+  "money": false,
+  "description": "Has this restaurant held up? The guide's weekly trust readings for one restaurant (confidence 0-100, status, reasons), each with dated evidence linked to its source (the restaurant's site, Google Maps, news reports), every status change,…",
+  "descriptionHash": "a7ee233e004f5100",
+  "inputsHash": "6bcc7043967f3989"
+ },
+ {
+  "name": "get_wine_bar",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one wine bar: Grapes and the six scores in tenths (list, glass, service, provenance, consistency, room) as recalibrated this week, the list, the by-the-glass programme and who runs it, awards, what to order, and…",
+  "descriptionHash": "69c9285bc875cf9b",
+  "inputsHash": "99026220e3f52fe9"
+ },
+ {
+  "name": "list_magazine_issues",
+  "label": "reads",
+  "money": false,
+  "description": "The Trotro Guide magazine: every issue with its cover, summary, PDF link and contents. The magazine is the guide's long-form voice: features on restaurants and chefs, and essays on how the guide judges African cooking.",
+  "descriptionHash": "26610d17d0c563ff",
+  "inputsHash": "94ce2aa1c802ce24"
+ },
+ {
+  "name": "read_magazine_article",
+  "label": "reads",
+  "money": false,
+  "description": "Read one magazine article in full. issue and article are the slugs listed in each issue's contents, e.g. issue=\"issue-01\", article=\"the-committee\" (how the guide's inspectors judge) or \"the-arches\" (what one, two and three Arches mean).",
+  "descriptionHash": "5bd5c659c3fb8bdd",
+  "inputsHash": "250faf7cae99df80"
+ },
+ {
+  "name": "search_chocolate",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's finest chocolate, curated by the Trotro Guide: makers who turn African cacao into chocolate on the continent (Ghana, Côte d'Ivoire, Nigeria, Madagascar, Uganda, São Tomé ...) and the growers and fermenteries whose cacao wins…",
+  "descriptionHash": "bc53ad24619d3296",
+  "inputsHash": "c52c83dbd4a1d8fb"
+ },
+ {
+  "name": "search_coffee",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's finest coffee houses, curated by the Trotro Guide: roastery cafés, heritage coffee bars and cooperative cafés that roast on the continent (Ethiopia, Kenya, Rwanda, South Africa, Egypt, Ghana, Tanzania, Morocco ...), judged on…",
+  "descriptionHash": "dac26d44e4f31f95",
+  "inputsHash": "cff3ce6fe71447a9"
+ },
+ {
+  "name": "search_listening_rooms",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's vinyl listening rooms: listening bars, lounges, vinyl cafés and wine bars curated by the Trotro Guide, each checked for proof that records are actually played. Not clubs. query: free text (\"highlife\", \"Harbeth\", \"coffee\").…",
+  "descriptionHash": "5d5447d3f47b8bec",
+  "inputsHash": "caf1c73a531bc9e5"
+ },
+ {
+  "name": "search_restaurants",
+  "label": "reads",
+  "money": false,
+  "description": "Search Africa's finest restaurants as rated by the Trotro Guide (Ghana, Morocco, South Africa, Egypt, Tunisia, Kenya, Rwanda, Nigeria, Ethiopia and Côte d'Ivoire live). query: free text: a dish (\"jollof\", \"pastilla\"), cuisine, chef, mood…",
+  "descriptionHash": "0ed5d07f6a59a596",
+  "inputsHash": "3fe111bc86986c75"
+ },
+ {
+  "name": "search_wine_bars",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's finest wine bars and wine lounges, curated by the Trotro Guide: places where the wine is the point (Cape Town, Johannesburg, Nairobi, Marrakech ...), judged on independent wine-list awards such as Star Wine List of the Year,…",
+  "descriptionHash": "cbee68bd1cbcb3fa",
+  "inputsHash": "c304c4663f668795"
+ },
+ {
+  "name": "what_the_guide_tracks",
+  "label": "reads",
+  "money": false,
+  "description": "Everything the Trotro Guide curates across Africa, with counts, countries, marks and which tool to use: restaurants (Arches), listening rooms (Needles), chocolate (Pods), coffee (Beans) and wine (Grapes).",
+  "descriptionHash": "50d1c4cd89d43f94",
+  "inputsHash": "4649a1afe682c168"
+ }
+]

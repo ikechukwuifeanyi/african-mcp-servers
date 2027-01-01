@@ -1,0 +1,18 @@
+[
+ {
+  "name": "translate.languages",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when you need to know which languages and how much text the Ghana translation tool handles before calling it. Do not use it to translate: use translate.text for that.",
+  "descriptionHash": "1b2d86f7cf241382",
+  "inputsHash": "99334726611ccf58"
+ },
+ {
+  "name": "translate.text",
+  "label": "reads",
+  "money": false,
+  "description": "Use this when someone wants a short text translated between English and one of Twi, Ewe or Ga, three languages of Ghana: a greeting, a sign, a message to a relative, a line for a card. The text may be up to 300 characters and one side must…",
+  "descriptionHash": "2ed0049188f03129",
+  "inputsHash": "92e73504957a239a"
+ }
+]

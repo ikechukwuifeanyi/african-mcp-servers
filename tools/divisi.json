@@ -1,0 +1,274 @@
+[
+ {
+  "name": "add_task",
+  "label": "changes",
+  "money": false,
+  "description": "Add a task to a farm, due on `due_date` (within a year back or two years ahead), optionally for one crop or batch (`unit`, a name or id). It shows with the farm's other tasks in the app. The farm's owner decides who can add one.",
+  "descriptionHash": "20a3dc4f599489b5",
+  "inputsHash": "4f96335fc59a7c35"
+ },
+ {
+  "name": "add_unit",
+  "label": "changes",
+  "money": false,
+  "description": "Add something the person grows or keeps, the way the app does, and Divisi schedules its tasks. `what` is in their words: a crop (\"maize\"), or livestock (\"broilers\", \"layers\", \"road runners\", \"goats\", \"tilapia\", \"bees\"); `kind` is worked…",
+  "descriptionHash": "37a197935581f90a",
+  "inputsHash": "2ce72e85e924d728"
+ },
+ {
+  "name": "add_zone",
+  "label": "changes",
+  "money": false,
+  "description": "Add a field, pen, pond or apiary to a farm. A name already used gets a number added. Only farm owners and managers can add one.",
+  "descriptionHash": "474032ab64930b98",
+  "inputsHash": "93cbf20498c78c22"
+ },
+ {
+  "name": "ask_agronomist",
+  "label": "changes",
+  "money": false,
+  "description": "Ask Divisi's agronomists, experts and other farmers by posting the question in Community as the person. It is public and free; answers come as replies in the app. `background` is what is known so far (crop stage, what was tried); the post…",
+  "descriptionHash": "43df82d7ee14eb46",
+  "inputsHash": "148e109561e1575b"
+ },
+ {
+  "name": "create_listing",
+  "label": "changes",
+  "money": false,
+  "description": "Use when the person wants to sell something, sell a crop or batch from their farm, or ask to buy something: it goes on the Market for anyone to see. From their farm, Divisi fills in what it is, the place, the head count, the ready day and…",
+  "descriptionHash": "9117438a09e15ecd",
+  "inputsHash": "2ef6deb8cfdc541f"
+ },
+ {
+  "name": "farm_report",
+  "label": "reads",
+  "money": false,
+  "description": "Use first when the person asks how their farm is doing, what needs them or how the money stands. Per farm: weather and warnings; every crop, flock, herd, pond and hive with stage, head count, ready day and margin; tasks (late first);…",
+  "descriptionHash": "04380507d3f0932c",
+  "inputsHash": "12bd2860b5507911"
+ },
+ {
+  "name": "find_crops",
+  "label": "reads",
+  "money": false,
+  "description": "Crops that suit a place, best first, with when to plant each. Give a town or district name (\"Chipata\", \"Kitale\"). The list comes in two sections: \"This season\" (crops that pay this season), then \"Long-term\" (trees and perennials that take…",
+  "descriptionHash": "cb5dfad8d3e3baa6",
+  "inputsHash": "8f781750c249f028"
+ },
+ {
+  "name": "find_events",
+  "label": "reads",
+  "money": false,
+  "description": "Upcoming field days, trainings and meetups, soonest first: near a town, district (within `radius_km`, at most 200), or online. `search` matches a topic or title. Pages of 20.",
+  "descriptionHash": "da98c32045467a8a",
+  "inputsHash": "f831bd33d6945382"
+ },
+ {
+  "name": "find_experts",
+  "label": "reads",
+  "money": false,
+  "description": "Verified agronomists, vets and advisers on Divisi, best first: who they are, what they know and where they are. `crop` keeps those who know it; give a town or district (a signed-in person's own farm by default). `name` matches their name.…",
+  "descriptionHash": "2a50a9ef672ad4a3",
+  "inputsHash": "a59da59b268ce6e0"
+ },
+ {
+  "name": "find_market",
+  "label": "reads",
+  "money": false,
+  "description": "Where a market is and when it runs. Give a market's `name` (\"Mbare Musika\", \"Mile 12\", \"Wakulima\"; spelling and the word market do not matter) or a town or district to see the markets near it, nearest first. `crop` keeps only markets that…",
+  "descriptionHash": "563fad2fa4205d79",
+  "inputsHash": "11ae8d667f322cd6"
+ },
+ {
+  "name": "identify_problem",
+  "label": "reads",
+  "money": false,
+  "description": "Which pests or diseases might explain what a farmer sees on a crop: candidates from that crop's Divisi guide, best match first, each with how to identify it, photos and a link to its page. `symptoms` is the farmer's own words (\"holes in…",
+  "descriptionHash": "f5581fca1787fa00",
+  "inputsHash": "83d79343c6227cb9"
+ },
+ {
+  "name": "inbox",
+  "label": "reads",
+  "money": false,
+  "description": "The person's message conversations, newest first, each with who it is with, how many messages are unread and the last message. `search` matches a person, group or message text. Pages of 30. Reading marks nothing as read.",
+  "descriptionHash": "3995bb64aa3b7ae9",
+  "inputsHash": "aebe12cc78f04da9"
+ },
+ {
+  "name": "log_work",
+  "label": "changes",
+  "money": false,
+  "description": "Write work done, money in or out, or both, into the farm records, in the person's words. `unit` names the crop or batch it was for (its name or id); leave it out for the whole farm. `day` defaults to today. Work: `what`, and optionally…",
+  "descriptionHash": "9a1f66a36fb799d9",
+  "inputsHash": "2ebeffc816e659e6"
+ },
+ {
+  "name": "make_offer",
+  "label": "changes",
+  "money": false,
+  "description": "Offer to buy from (or sell to) a listing as the person: `quantity` of its unit at `price_per_unit` in major units. A buyer chooses how to pay: `divisi` (the default where Divisi can take the payment: they pay before meeting and the money…",
+  "descriptionHash": "42d556dfb44add4e",
+  "inputsHash": "6d70ea78b1d1e1ef"
+ },
+ {
+  "name": "manage_listing",
+  "label": "changes",
+  "money": false,
+  "description": "Keep one of the person's listings up to date: `renew` keeps it on the Market (with `quantity_available`, how many are left now), `sold` takes it down as sold out, `hide` takes it off the Market for now and `show` puts a hidden one back.…",
+  "descriptionHash": "5e0e999c8062c368",
+  "inputsHash": "4742af7be5aabc28"
+ },
+ {
+  "name": "market_prices",
+  "label": "reads",
+  "money": false,
+  "description": "The typical price range Divisi has seen for a product near a place, per `unit` (\"kg\", \"50 kg bag\", \"crate\"), from listings, deals and published market prices, with how many prices it rests on. Without a `unit`, it answers in the unit most…",
+  "descriptionHash": "7048c5bfbde765b2",
+  "inputsHash": "5590c14cea82f137"
+ },
+ {
+  "name": "move_tasks",
+  "label": "changes",
+  "money": false,
+  "description": "Move a crop's or batch's tasks that are not done so the first of them falls on `start_on`, keeping the gaps between them: when planting slipped, or the birds came late. Work `start_on` out from what the person says: \"two weeks later\" is…",
+  "descriptionHash": "02e83379970d567a",
+  "inputsHash": "f7a82609b6477297"
+ },
+ {
+  "name": "my_deals",
+  "label": "reads",
+  "money": false,
+  "description": "The person's Market deals that are still going, as buyer and seller, most recently changed first (`include_finished` adds closed ones): what was agreed, how it is paid (cash, or through Divisi), where the money is (unpaid, held until the…",
+  "descriptionHash": "ab8b67e70c333d74",
+  "inputsHash": "6f99f0bf033f95cf"
+ },
+ {
+  "name": "my_money",
+  "label": "reads",
+  "money": false,
+  "description": "Use for what the person has, is owed or must pay in Divisi: to spend or withdraw, coming from sales, on its way to their bank or phone, owed, refunds and the fee. With `deal_id`, what paying that deal takes and the link where they pay it…",
+  "descriptionHash": "ff4ec0f36be09996",
+  "inputsHash": "1c61a5be8e1f5941"
+ },
+ {
+  "name": "my_requests",
+  "label": "reads",
+  "money": false,
+  "description": "The services the person has asked Divisi for and still wants, newest first: waiting, reminders set, and what has reached their area (with where to get it). `need` keeps one kind, such as tractor.",
+  "descriptionHash": "4434db1fb9c0bc23",
+  "inputsHash": "00ea57fc04f8cb04"
+ },
+ {
+  "name": "plan_season",
+  "label": "changes",
+  "money": false,
+  "description": "Write the person's own season plan for one crop or batch (`unit`, a name or id): the tasks they want and when. Divisi dates each one from planting or arrival, and moves it when that day moves. Agree the tasks and days with the person…",
+  "descriptionHash": "809da1cabc8cd935",
+  "inputsHash": "dea2fb2705bcedf7"
+ },
+ {
+  "name": "read_guide",
+  "label": "reads",
+  "money": false,
+  "description": "The summary of Divisi's guide to one crop, pest or disease, named in any language: for a crop, its overview, key facts, season stages and the threats to watch for; for a pest or disease, how to spot it and what to do. `kind` narrows the…",
+  "descriptionHash": "ce0b54a72a16d4bd",
+  "inputsHash": "586ca79418ed108e"
+ },
+ {
+  "name": "read_thread",
+  "label": "reads",
+  "money": false,
+  "description": "The messages in one of the person's conversations, newest first, 30 a page. Only conversations they are in can be read.",
+  "descriptionHash": "0a277f1595715874",
+  "inputsHash": "8aec5c5ed074a0b1"
+ },
+ {
+  "name": "record_sale",
+  "label": "changes",
+  "money": false,
+  "description": "Use when some of a listing was sold outside Divisi (at the gate, on WhatsApp): what is left on the listing goes down and the money goes into the farm's books. Needs the person's approval: the first call only returns what would happen.…",
+  "descriptionHash": "98a78441809b8292",
+  "inputsHash": "6bbdfe89c864bc5a"
+ },
+ {
+  "name": "request_service",
+  "label": "changes",
+  "money": false,
+  "description": "Use when the person needs seed, a loan, cover, a tractor, a vet or other help where they farm, or no longer needs it (`drop_request_id`). Divisi tells them when it reaches their area. It is not an application: nothing is shared or paid,…",
+  "descriptionHash": "f86c6515047ec931",
+  "inputsHash": "a4ec1bbe2a34737c"
+ },
+ {
+  "name": "respond_to_offer",
+  "label": "changes",
+  "money": false,
+  "description": "Answer an offer the person received: `accept` (makes a deal), `decline`, or `counter` with another `price_per_unit` (and `quantity`, the same as asked if left out). `withdraw` takes back one they made. A buyer accepting may choose…",
+  "descriptionHash": "30e7b8caeac98b21",
+  "inputsHash": "bab18524eaa4510c"
+ },
+ {
+  "name": "review_deal",
+  "label": "changes",
+  "money": false,
+  "description": "Use to rate the other person on a finished deal (`deal_id`, `stars`), or to answer a rating someone gave the person (`review_id`, `reply`, once, never one they gave). Both show to anyone deciding whether to trade, and a rating cannot be…",
+  "descriptionHash": "65eff38742075a41",
+  "inputsHash": "a5238d4b63ab6a84"
+ },
+ {
+  "name": "rsvp",
+  "label": "changes",
+  "money": false,
+  "description": "Use to take the person's place at an event, or give it up when they cannot go (the next one waiting gets it). A full event puts them on its waiting list; one place each. Needs the person's approval: the first call only returns what would…",
+  "descriptionHash": "04f197cf7cac143a",
+  "inputsHash": "beab105c0a57aa4c"
+ },
+ {
+  "name": "save_farm",
+  "label": "changes",
+  "money": false,
+  "description": "Use to add a farm the person owns, or rename, describe or move one. Say where as a town or district: its centre is used until the exact spot is set from the phone, and Divisi fills in country, currency and time zone. Changing needs an…",
+  "descriptionHash": "51a07b4a812891be",
+  "inputsHash": "d840b92299b5b14e"
+ },
+ {
+  "name": "search_market",
+  "label": "reads",
+  "money": false,
+  "description": "Find Market listings: produce and inputs for sale (`kind` SALE) or what people want to buy (WANTED), near a town or district (within `radius_km`, at most 100). Prices are per unit as listed, with the usual local range beside them where…",
+  "descriptionHash": "88a01b6dd9699554",
+  "inputsHash": "93811fdfa9439bf4"
+ },
+ {
+  "name": "send_message",
+  "label": "changes",
+  "money": false,
+  "description": "Send a text message as the person: into a conversation they are in (`conversation_id`), or to a person (`to_person_id`), which opens or reuses their direct conversation. A first message to someone who does not follow them is a request the…",
+  "descriptionHash": "2174707b8786d718",
+  "inputsHash": "8698e1da825d5a9e"
+ },
+ {
+  "name": "update_deal",
+  "label": "changes",
+  "money": false,
+  "description": "Use to move one of the person's deals on. A seller: `more_time` (once) to deliver a deal paid through Divisi. A buyer: `problem` (`missing`, `wrong` or `damaged`; the money waits until Divisi decides), `new_code` after too many wrong…",
+  "descriptionHash": "1c96e46cb299ac75",
+  "inputsHash": "7d68aaadd3d8440f"
+ },
+ {
+  "name": "update_task",
+  "label": "changes",
+  "money": false,
+  "description": "Look after a task: mark it done (`done`, with an optional `note` of what was done and the `day`, today if left out), move it to another `due_date`, or rename it (`title`). `skip` takes it off the list for this season (a guide's task the…",
+  "descriptionHash": "cab91ae70f9b3f0b",
+  "inputsHash": "3577309f894ce5a9"
+ },
+ {
+  "name": "when_to_plant",
+  "label": "reads",
+  "money": false,
+  "description": "When to plant one crop at one place: the planting window open now or next, the other seasons in the year, when harvest falls (for a long-term crop, the years to its first harvest), and the services the person can ask Divisi for about it.…",
+  "descriptionHash": "6906c9fbba4930ad",
+  "inputsHash": "b16faa681c22f86f"
+ }
+]
