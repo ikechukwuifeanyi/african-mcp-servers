@@ -5,12 +5,12 @@
  },
  "africa-compliance": {
   "s": "answered",
-  "ms": 350,
+  "ms": 33,
   "t": 19
  },
  "africa-pay": {
   "s": "answered",
-  "ms": 5850,
+  "ms": 896,
   "t": 5
  },
  "africa-payments": {
@@ -19,29 +19,29 @@
  },
  "africa-scam-check": {
   "s": "answered",
-  "ms": 5846,
+  "ms": 904,
   "t": 3
  },
  "african-charter": {
   "s": "answered",
-  "ms": 408,
+  "ms": 139,
   "t": 5,
   "stars": 0
  },
  "african-court": {
   "s": "answered",
-  "ms": 3230,
+  "ms": 1249,
   "t": 8,
   "stars": 0
  },
  "african-money": {
   "s": "answered",
-  "ms": 354,
+  "ms": 171,
   "t": 9
  },
  "african-mutual-funds": {
   "s": "answered",
-  "ms": 353,
+  "ms": 81,
   "t": 8
  },
  "african-speech": {
@@ -50,7 +50,7 @@
  },
  "africas-talking": {
   "s": "answered",
-  "ms": 5778,
+  "ms": 5425,
   "t": 10,
   "stars": 1
  },
@@ -59,13 +59,13 @@
  },
  "afrotools": {
   "s": "answered",
-  "ms": 927,
+  "ms": 116,
   "t": 5,
   "stars": 32
  },
  "aloc": {
   "s": "answered",
-  "ms": 1064,
+  "ms": 202,
   "t": 12,
   "stars": 1,
   "dl": 460
@@ -84,7 +84,7 @@
  },
  "cv-chap-chap": {
   "s": "answered",
-  "ms": 5836,
+  "ms": 1780,
   "t": 4
  },
  "daraja-docs": {
@@ -95,7 +95,7 @@
  },
  "divisi": {
   "s": "answered",
-  "ms": 4341,
+  "ms": 1834,
   "t": 34
  },
  "edacap": {
@@ -106,7 +106,7 @@
  },
  "egypt-property": {
   "s": "answered",
-  "ms": 4781,
+  "ms": 1523,
   "t": 3
  },
  "egyptian-id-ocr": {
@@ -134,13 +134,13 @@
  },
  "flutterwave-readonly": {
   "s": "answered",
-  "ms": 3945,
+  "ms": 15,
   "t": 15,
   "stars": 0
  },
  "founderstack": {
   "s": "answered",
-  "ms": 4283,
+  "ms": 141,
   "t": 5
  },
  "ghana-data": {
@@ -148,12 +148,12 @@
  },
  "ghana-driving": {
   "s": "answered",
-  "ms": 595,
+  "ms": 226,
   "t": 4
  },
  "ghana-gov-guide": {
   "s": "answered",
-  "ms": 2458,
+  "ms": 1042,
   "t": 3
  },
  "ghana-health-access": {
@@ -161,7 +161,7 @@
  },
  "ghana-numbers": {
   "s": "answered",
-  "ms": 2452,
+  "ms": 272,
   "t": 3
  },
  "ghana-search": {
@@ -169,7 +169,7 @@
  },
  "ghana-translate": {
   "s": "answered",
-  "ms": 939,
+  "ms": 336,
   "t": 2
  },
  "ghanapost-gps": {
@@ -180,7 +180,7 @@
  },
  "iwac": {
   "s": "answered",
-  "ms": 8607,
+  "ms": 981,
   "t": 39,
   "stars": 2
  },
@@ -190,13 +190,13 @@
  },
  "kenya-law": {
   "s": "answered",
-  "ms": 5288,
+  "ms": 781,
   "t": 8,
   "stars": 1
  },
  "kenya-licence-check": {
   "s": "answered",
-  "ms": 1535,
+  "ms": 187,
   "t": 2,
   "stars": 0
  },
@@ -211,13 +211,13 @@
  },
  "mansa-identity": {
   "s": "answered",
-  "ms": 5711,
+  "ms": 518,
   "t": 9,
   "stars": 0
  },
  "mansa-markets": {
   "s": "answered",
-  "ms": 887,
+  "ms": 44,
   "t": 21,
   "stars": 0
  },
@@ -234,24 +234,24 @@
  },
  "morocco-communes": {
   "s": "answered",
-  "ms": 1323,
+  "ms": 23,
   "t": 13,
   "stars": 57
  },
  "morocco-companies": {
   "s": "answered",
-  "ms": 413,
+  "ms": 170,
   "t": 3,
   "stars": 0
  },
  "morocco-jobs": {
   "s": "answered",
-  "ms": 437,
+  "ms": 171,
   "t": 8
  },
  "morocco-statistics": {
   "s": "answered",
-  "ms": 4951,
+  "ms": 251,
   "t": 8,
   "stars": 0
  },
@@ -268,7 +268,7 @@
  },
  "my-insure-bank": {
   "s": "answered",
-  "ms": 418,
+  "ms": 26,
   "t": 7,
   "stars": 0
  },
@@ -314,7 +314,7 @@
  },
  "paystack-usefulapi": {
   "s": "answered",
-  "ms": 3805,
+  "ms": 195,
   "t": 27,
   "stars": 1
  },
@@ -324,18 +324,18 @@
  },
  "rovv": {
   "s": "answered",
-  "ms": 849,
+  "ms": 191,
   "t": 9
  },
  "south-africa-law": {
   "s": "answered",
-  "ms": 4193,
+  "ms": 207,
   "t": 7,
   "stars": 0
  },
  "south-africa-tenders": {
   "s": "answered",
-  "ms": 5239,
+  "ms": 83,
   "t": 7,
   "stars": 0
  },
@@ -347,13 +347,13 @@
  },
  "trotro-guide": {
   "s": "answered",
-  "ms": 6499,
+  "ms": 331,
   "t": 16,
   "stars": 0
  },
  "ufriends": {
   "s": "answered",
-  "ms": 570,
+  "ms": 98,
   "t": 18,
   "stars": 0,
   "dl": 1105
