@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "servers": {
   "africa-api": {
    "downloads": {
@@ -93,7 +93,7 @@
   "africa-compliance": {
    "check": {
     "state": "answered",
-    "ms": 33,
+    "ms": 31,
     "protocol": "2025-06-18",
     "version": "1.0.0",
     "tools": 19,
@@ -104,7 +104,7 @@
   "africa-pay": {
    "check": {
     "state": "answered",
-    "ms": 896,
+    "ms": 811,
     "protocol": "2026-07-28",
     "version": "1.0.0",
     "tools": 5,
@@ -209,7 +209,7 @@
   "africa-scam-check": {
    "check": {
     "state": "answered",
-    "ms": 904,
+    "ms": 874,
     "protocol": "2026-07-28",
     "version": "1.0.0",
     "tools": 3,
@@ -220,7 +220,7 @@
   "african-charter": {
    "check": {
     "state": "answered",
-    "ms": 139,
+    "ms": 113,
     "protocol": "2025-11-25",
     "version": "1.0.0",
     "tools": 5,
@@ -251,7 +251,7 @@
   "african-court": {
    "check": {
     "state": "answered",
-    "ms": 1249,
+    "ms": 2370,
     "protocol": "2026-07-28",
     "version": "0.1.0",
     "tools": 8,
@@ -277,7 +277,7 @@
   "african-money": {
    "check": {
     "state": "answered",
-    "ms": 171,
+    "ms": 121,
     "protocol": "2025-11-25",
     "version": "1.1.0",
     "tools": 9,
@@ -288,7 +288,7 @@
   "african-mutual-funds": {
    "check": {
     "state": "answered",
-    "ms": 81,
+    "ms": 60,
     "protocol": "2025-06-18",
     "version": "1.0.0",
     "tools": 8,
@@ -298,34 +298,34 @@
   },
   "african-speech": {
    "downloads": {
-    "month": 197,
-    "until": "2026-12-31",
+    "month": 188,
+    "until": "2027-01-01",
     "weeks": {
-     "first": "2026-07-17",
+     "first": "2026-07-18",
      "counts": [
       0,
       0,
       0,
       0,
       0,
-      116,
-      36,
+      125,
+      29,
       12,
       18,
-      12,
-      23,
-      13,
-      40,
-      27,
-      22,
-      32,
+      14,
+      21,
+      15,
       38,
-      34,
-      73,
-      72,
-      60,
-      29,
-      47,
+      28,
+      24,
+      33,
+      35,
+      35,
+      91,
+      62,
+      51,
+      30,
+      48,
       39
      ]
     }
@@ -369,9 +369,9 @@
   "africas-talking": {
    "check": {
     "state": "answered",
-    "ms": 5425,
+    "ms": 163,
     "protocol": "2026-07-28",
-    "version": "1.21.2",
+    "version": "1.21.3",
     "tools": 10,
     "labelled": 10,
     "findings": []
@@ -381,8 +381,8 @@
     "forks": 0,
     "archived": false,
     "licence": "MIT",
-    "pushed": "2027-01-01T12:35:42Z",
-    "commitsInYear": 1499,
+    "pushed": "2027-01-01T21:16:24Z",
+    "commitsInYear": 1502,
     "release": null,
     "starWeeks": {
      "first": "2026-07-12",
@@ -484,15 +484,6 @@
    }
   },
   "afrotools": {
-   "check": {
-    "state": "answered",
-    "ms": 116,
-    "protocol": "2025-11-25",
-    "version": "1.0.0",
-    "tools": 5,
-    "labelled": 5,
-    "findings": []
-   },
    "github": {
     "stars": 32,
     "forks": 11,
@@ -545,6 +536,10 @@
       0
      ]
     }
+   },
+   "check": {
+    "state": "no-answer",
+    "reason": "no answer in time"
    }
   },
   "aloc": {
@@ -583,7 +578,7 @@
    },
    "check": {
     "state": "answered",
-    "ms": 202,
+    "ms": 166,
     "protocol": "2024-11-05",
     "version": "1.0.0",
     "tools": 12,
@@ -648,7 +643,7 @@
     "forks": 2,
     "archived": false,
     "licence": "MIT",
-    "pushed": "2026-12-27T18:35:58Z",
+    "pushed": "2027-01-01T18:52:49Z",
     "commitsInYear": 59,
     "release": {
      "name": "v0.10.0",
@@ -808,7 +803,7 @@
   "cv-chap-chap": {
    "check": {
     "state": "answered",
-    "ms": 1780,
+    "ms": 241,
     "protocol": "2026-07-28",
     "version": "1.0.2",
     "tools": 4,
@@ -955,7 +950,7 @@
   "divisi": {
    "check": {
     "state": "answered",
-    "ms": 1834,
+    "ms": 380,
     "protocol": "2026-07-28",
     "version": "27.1.1",
     "tools": 34,
@@ -1068,7 +1063,7 @@
   "egypt-property": {
    "check": {
     "state": "answered",
-    "ms": 1523,
+    "ms": 45,
     "protocol": "2026-07-28",
     "version": "1.2.0",
     "tools": 3,
@@ -1405,7 +1400,7 @@
   "flutterwave-readonly": {
    "check": {
     "state": "answered",
-    "ms": 15,
+    "ms": 21,
     "protocol": "2025-11-25",
     "version": "0.1.0",
     "tools": 15,
@@ -1432,7 +1427,7 @@
   "founderstack": {
    "check": {
     "state": "answered",
-    "ms": 141,
+    "ms": 121,
     "protocol": "2025-06-18",
     "version": "1.0.0",
     "tools": 5,
@@ -1484,19 +1479,14 @@
   },
   "ghana-driving": {
    "check": {
-    "state": "answered",
-    "ms": 226,
-    "protocol": "2025-11-25",
-    "version": "1.0.1",
-    "tools": 4,
-    "labelled": 4,
-    "findings": []
+    "state": "no-answer",
+    "reason": ""
    }
   },
   "ghana-gov-guide": {
    "check": {
     "state": "answered",
-    "ms": 1042,
+    "ms": 645,
     "protocol": "2026-07-28",
     "version": "1.0.0",
     "tools": 3,
@@ -1528,7 +1518,7 @@
   "ghana-numbers": {
    "check": {
     "state": "answered",
-    "ms": 272,
+    "ms": 645,
     "protocol": "2026-07-28",
     "version": "1.0.0",
     "tools": 3,
@@ -1565,7 +1555,7 @@
   "ghana-translate": {
    "check": {
     "state": "answered",
-    "ms": 336,
+    "ms": 516,
     "protocol": "2026-07-28",
     "version": "1.0.0",
     "tools": 2,
@@ -1647,8 +1637,8 @@
     "forks": 4,
     "archived": false,
     "licence": "Apache-2.0",
-    "pushed": "2026-12-31T21:35:25Z",
-    "commitsInYear": 19,
+    "pushed": "2027-01-01T16:46:43Z",
+    "commitsInYear": 21,
     "release": {
      "name": "v1.1.0",
      "date": "2026-12-30T19:07:11Z"
@@ -1658,7 +1648,7 @@
   "iwac": {
    "check": {
     "state": "answered",
-    "ms": 981,
+    "ms": 735,
     "protocol": "2026-07-28",
     "version": "7.1.0",
     "tools": 39,
@@ -1734,35 +1724,35 @@
   },
   "kenya-health": {
    "downloads": {
-    "month": 340,
-    "until": "2026-12-31",
+    "month": 339,
+    "until": "2027-01-01",
     "weeks": {
-     "first": "2026-07-17",
+     "first": "2026-07-18",
      "counts": [
-      137,
+      141,
+      15,
+      32,
+      29,
       21,
-      28,
       27,
-      27,
-      16,
-      16,
-      19,
-      30,
-      23,
-      23,
-      590,
+      5,
+      20,
+      34,
+      21,
+      21,
+      597,
       297,
-      413,
-      219,
-      274,
-      327,
-      99,
-      79,
-      82,
-      59,
+      542,
+      86,
+      370,
+      269,
+      71,
+      74,
+      84,
+      53,
       96,
       71,
-      95
+      99
      ]
     }
    },
@@ -1822,7 +1812,7 @@
   "kenya-law": {
    "check": {
     "state": "answered",
-    "ms": 781,
+    "ms": 222,
     "protocol": "2026-07-28",
     "version": "0.1.0",
     "tools": 8,
@@ -1868,7 +1858,7 @@
   "kenya-licence-check": {
    "check": {
     "state": "answered",
-    "ms": 187,
+    "ms": 133,
     "protocol": "2025-06-18",
     "version": "1.0.0",
     "tools": 2,
@@ -2006,7 +1996,7 @@
   "mansa-identity": {
    "check": {
     "state": "answered",
-    "ms": 518,
+    "ms": 45,
     "protocol": "2025-06-18",
     "version": "1.1.0",
     "tools": 9,
@@ -2053,7 +2043,7 @@
   "mansa-markets": {
    "check": {
     "state": "answered",
-    "ms": 44,
+    "ms": 69,
     "protocol": "2025-11-25",
     "version": "1.1.0",
     "tools": 21,
@@ -2331,7 +2321,7 @@
   "morocco-communes": {
    "check": {
     "state": "answered",
-    "ms": 23,
+    "ms": 35,
     "protocol": "2025-11-25",
     "version": "1.10.0",
     "tools": 13,
@@ -2370,7 +2360,7 @@
   "morocco-companies": {
    "check": {
     "state": "answered",
-    "ms": 170,
+    "ms": 156,
     "protocol": "2025-03-26",
     "version": "2026-12-11",
     "tools": 3,
@@ -2396,7 +2386,7 @@
   "morocco-jobs": {
    "check": {
     "state": "answered",
-    "ms": 171,
+    "ms": 125,
     "protocol": "2025-11-25",
     "version": "1.0.0",
     "tools": 8,
@@ -2407,7 +2397,7 @@
   "morocco-statistics": {
    "check": {
     "state": "answered",
-    "ms": 251,
+    "ms": 1392,
     "protocol": "2026-07-28",
     "version": "0.1.0",
     "tools": 8,
@@ -2440,35 +2430,35 @@
   },
   "mpesa": {
    "downloads": {
-    "month": 541,
-    "until": "2026-12-31",
+    "month": 555,
+    "until": "2027-01-01",
     "weeks": {
-     "first": "2026-07-17",
+     "first": "2026-07-18",
      "counts": [
-      172,
-      46,
+      188,
+      32,
       37,
-      34,
-      102,
-      59,
-      417,
-      586,
-      189,
-      28,
-      34,
-      130,
-      429,
-      397,
-      501,
-      257,
-      921,
-      176,
-      148,
-      191,
-      100,
-      131,
-      59,
-      223
+      44,
+      92,
+      89,
+      478,
+      558,
+      126,
+      32,
+      29,
+      140,
+      438,
+      414,
+      476,
+      340,
+      845,
+      187,
+      160,
+      166,
+      85,
+      137,
+      54,
+      256
      ]
     }
    },
@@ -2534,10 +2524,10 @@
   },
   "mpesa-agent-kit": {
    "downloads": {
-    "month": 445,
-    "until": "2026-12-31",
+    "month": 436,
+    "until": "2027-01-01",
     "weeks": {
-     "first": "2026-07-17",
+     "first": "2026-07-18",
      "counts": [
       0,
       0,
@@ -2552,17 +2542,17 @@
       0,
       0,
       0,
-      448,
-      450,
-      108,
-      64,
-      44,
-      69,
+      471,
+      459,
+      88,
+      70,
+      33,
+      65,
       67,
-      30,
-      38,
-      272,
-      85
+      34,
+      45,
+      265,
+      80
      ]
     }
    },
@@ -2658,7 +2648,7 @@
   "my-insure-bank": {
    "check": {
     "state": "answered",
-    "ms": 26,
+    "ms": 8,
     "protocol": "2025-06-18",
     "version": "1.0.0",
     "tools": 7,
@@ -2796,10 +2786,10 @@
   },
   "ndpa-reference": {
    "downloads": {
-    "month": 216,
-    "until": "2026-12-31",
+    "month": 220,
+    "until": "2027-01-01",
     "weeks": {
-     "first": "2026-07-17",
+     "first": "2026-07-18",
      "counts": [
       0,
       0,
@@ -2821,10 +2811,10 @@
       0,
       0,
       0,
-      131,
-      34,
+      136,
+      31,
       25,
-      26
+      28
      ]
     }
    },
@@ -2848,10 +2838,10 @@
   },
   "ng-flood": {
    "downloads": {
-    "month": 243,
-    "until": "2026-12-31",
+    "month": 236,
+    "until": "2027-01-01",
     "weeks": {
-     "first": "2026-07-17",
+     "first": "2026-07-18",
      "counts": [
       0,
       0,
@@ -2870,13 +2860,13 @@
       0,
       0,
       0,
-      188,
-      57,
-      22,
-      12,
-      14,
-      7,
-      199
+      212,
+      33,
+      25,
+      9,
+      15,
+      6,
+      201
      ]
     }
    },
@@ -3430,9 +3420,9 @@
   "paystack-usefulapi": {
    "check": {
     "state": "answered",
-    "ms": 195,
+    "ms": 60,
     "protocol": "2026-07-28",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "tools": 27,
     "labelled": 27,
     "findings": []
@@ -3442,8 +3432,8 @@
     "forks": 0,
     "archived": false,
     "licence": "MIT",
-    "pushed": "2027-01-01T12:35:42Z",
-    "commitsInYear": 1499,
+    "pushed": "2027-01-01T21:16:24Z",
+    "commitsInYear": 1502,
     "release": null,
     "starWeeks": {
      "first": "2026-07-12",
@@ -3500,7 +3490,7 @@
   "rovv": {
    "check": {
     "state": "answered",
-    "ms": 191,
+    "ms": 152,
     "protocol": "2025-03-26",
     "version": "1.0.0",
     "tools": 9,
@@ -3516,7 +3506,7 @@
   "south-africa-law": {
    "check": {
     "state": "answered",
-    "ms": 207,
+    "ms": 1558,
     "protocol": "2026-07-28",
     "version": "0.1.0",
     "tools": 7,
@@ -3547,7 +3537,7 @@
   "south-africa-tenders": {
    "check": {
     "state": "answered",
-    "ms": 83,
+    "ms": 533,
     "protocol": "2026-07-28",
     "version": "0.1.0",
     "tools": 7,
@@ -3634,11 +3624,11 @@
   "trotro-guide": {
    "check": {
     "state": "answered",
-    "ms": 331,
+    "ms": 257,
     "protocol": "2026-07-28",
-    "version": "1.4.0",
-    "tools": 16,
-    "labelled": 16,
+    "version": "1.5.0",
+    "tools": 23,
+    "labelled": 23,
     "findings": []
    },
    "github": {
@@ -3694,7 +3684,7 @@
    },
    "check": {
     "state": "answered",
-    "ms": 98,
+    "ms": 58,
     "protocol": "2025-11-25",
     "version": "1.0.0",
     "tools": 18,

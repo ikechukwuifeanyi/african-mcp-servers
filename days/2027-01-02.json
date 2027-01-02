@@ -1,0 +1,357 @@
+{
+ "africa-api": {
+  "stars": 0,
+  "dl": 289
+ },
+ "africa-compliance": {
+  "s": "answered",
+  "ms": 31,
+  "t": 19
+ },
+ "africa-pay": {
+  "s": "answered",
+  "ms": 811,
+  "t": 5
+ },
+ "africa-payments": {
+  "stars": 0,
+  "dl": 157
+ },
+ "africa-scam-check": {
+  "s": "answered",
+  "ms": 874,
+  "t": 3
+ },
+ "african-charter": {
+  "s": "answered",
+  "ms": 113,
+  "t": 5,
+  "stars": 0
+ },
+ "african-court": {
+  "s": "answered",
+  "ms": 2370,
+  "t": 8,
+  "stars": 0
+ },
+ "african-money": {
+  "s": "answered",
+  "ms": 121,
+  "t": 9
+ },
+ "african-mutual-funds": {
+  "s": "answered",
+  "ms": 60,
+  "t": 8
+ },
+ "african-speech": {
+  "stars": 1,
+  "dl": 188
+ },
+ "africas-talking": {
+  "s": "answered",
+  "ms": 163,
+  "t": 10,
+  "stars": 1
+ },
+ "africas-talking-airtime": {
+  "stars": 2
+ },
+ "afrotools": {
+  "s": "no-answer",
+  "stars": 32
+ },
+ "aloc": {
+  "s": "answered",
+  "ms": 166,
+  "t": 12,
+  "stars": 1,
+  "dl": 460
+ },
+ "binasmart": {
+  "stars": 1
+ },
+ "cape-town-open-data": {
+  "stars": 7
+ },
+ "cbn": {
+  "stars": 19
+ },
+ "chowdeck": {
+  "stars": 6
+ },
+ "cv-chap-chap": {
+  "s": "answered",
+  "ms": 241,
+  "t": 4
+ },
+ "daraja-docs": {
+  "stars": 17
+ },
+ "daraja-php": {
+  "stars": 9
+ },
+ "divisi": {
+  "s": "answered",
+  "ms": 380,
+  "t": 34
+ },
+ "edacap": {
+  "stars": 0
+ },
+ "egypt-parts": {
+  "stars": 6
+ },
+ "egypt-property": {
+  "s": "answered",
+  "ms": 45,
+  "t": 3
+ },
+ "egyptian-id-ocr": {
+  "stars": 1,
+  "dl": 65
+ },
+ "egyptian-law": {
+  "stars": 0
+ },
+ "eskomsepush": {
+  "stars": 5
+ },
+ "ethiomcp": {
+  "stars": 0
+ },
+ "fayda": {
+  "stars": 33
+ },
+ "feexpay-docs": {
+  "stars": 5
+ },
+ "flutterwave": {
+  "stars": 6,
+  "dl": 1209
+ },
+ "flutterwave-readonly": {
+  "s": "answered",
+  "ms": 21,
+  "t": 15,
+  "stars": 0
+ },
+ "founderstack": {
+  "s": "answered",
+  "ms": 121,
+  "t": 5
+ },
+ "ghana-data": {
+  "stars": 3
+ },
+ "ghana-driving": {
+  "s": "no-answer"
+ },
+ "ghana-gov-guide": {
+  "s": "answered",
+  "ms": 645,
+  "t": 3
+ },
+ "ghana-health-access": {
+  "stars": 0
+ },
+ "ghana-numbers": {
+  "s": "answered",
+  "ms": 645,
+  "t": 3
+ },
+ "ghana-search": {
+  "stars": 0
+ },
+ "ghana-translate": {
+  "s": "answered",
+  "ms": 516,
+  "t": 2
+ },
+ "ghanapost-gps": {
+  "stars": 1
+ },
+ "harmattan": {
+  "stars": 2
+ },
+ "iwac": {
+  "s": "answered",
+  "ms": 735,
+  "t": 39,
+  "stars": 2
+ },
+ "kenya-health": {
+  "stars": 0,
+  "dl": 339
+ },
+ "kenya-law": {
+  "s": "answered",
+  "ms": 222,
+  "t": 8,
+  "stars": 1
+ },
+ "kenya-licence-check": {
+  "s": "answered",
+  "ms": 133,
+  "t": 2,
+  "stars": 0
+ },
+ "kenya-public-data": {
+  "stars": 1
+ },
+ "kra-etims": {
+  "stars": 1
+ },
+ "lomi": {
+  "s": "sign-in"
+ },
+ "mansa-identity": {
+  "s": "answered",
+  "ms": 45,
+  "t": 9,
+  "stars": 0
+ },
+ "mansa-markets": {
+  "s": "answered",
+  "ms": 69,
+  "t": 21,
+  "stars": 0
+ },
+ "mobility-africa": {
+  "stars": 0
+ },
+ "monnify": {
+  "stars": 0,
+  "dl": 362
+ },
+ "mono-banking": {
+  "s": "sign-in",
+  "stars": 59
+ },
+ "morocco-communes": {
+  "s": "answered",
+  "ms": 35,
+  "t": 13,
+  "stars": 57
+ },
+ "morocco-companies": {
+  "s": "answered",
+  "ms": 156,
+  "t": 3,
+  "stars": 0
+ },
+ "morocco-jobs": {
+  "s": "answered",
+  "ms": 125,
+  "t": 8
+ },
+ "morocco-statistics": {
+  "s": "answered",
+  "ms": 1392,
+  "t": 8,
+  "stars": 0
+ },
+ "mpesa": {
+  "stars": 10,
+  "dl": 555
+ },
+ "mpesa-agent-kit": {
+  "stars": 3,
+  "dl": 436
+ },
+ "msingi": {
+  "stars": 4
+ },
+ "my-insure-bank": {
+  "s": "answered",
+  "ms": 8,
+  "t": 7,
+  "stars": 0
+ },
+ "naija-faker": {
+  "stars": 0,
+  "dl": 222
+ },
+ "ndpa-reference": {
+  "stars": 0,
+  "dl": 220
+ },
+ "ng-flood": {
+  "stars": 0,
+  "dl": 236
+ },
+ "ng-postcode": {
+  "stars": 6,
+  "dl": 1050
+ },
+ "nigeria-data": {
+  "stars": 2
+ },
+ "nomba": {
+  "stars": 0,
+  "dl": 292
+ },
+ "ozow": {
+  "stars": 0
+ },
+ "payfast": {
+  "stars": 2,
+  "dl": 309
+ },
+ "paylink": {
+  "stars": 10
+ },
+ "paystack": {
+  "stars": 56,
+  "dl": 668
+ },
+ "paystack-readonly": {
+  "stars": 0
+ },
+ "paystack-usefulapi": {
+  "s": "answered",
+  "ms": 60,
+  "t": 27,
+  "stars": 1
+ },
+ "plotweaver": {
+  "s": "sign-in",
+  "stars": 1
+ },
+ "rovv": {
+  "s": "answered",
+  "ms": 152,
+  "t": 9
+ },
+ "south-africa-law": {
+  "s": "answered",
+  "ms": 1558,
+  "t": 7,
+  "stars": 0
+ },
+ "south-africa-tenders": {
+  "s": "answered",
+  "ms": 533,
+  "t": 7,
+  "stars": 0
+ },
+ "thndr": {
+  "s": "sign-in"
+ },
+ "thndr-community": {
+  "stars": 17
+ },
+ "trotro-guide": {
+  "s": "answered",
+  "ms": 257,
+  "t": 23,
+  "stars": 0
+ },
+ "ufriends": {
+  "s": "answered",
+  "ms": 58,
+  "t": 18,
+  "stars": 0,
+  "dl": 1105
+ }
+}

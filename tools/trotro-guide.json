@@ -8,6 +8,14 @@
   "inputsHash": "7faab4017b573713"
  },
  {
+  "name": "get_boutique_hotel",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one boutique hotel: Doors and the six scores in tenths (character, rooms, welcome, table, setting, consistency), rooms and ownership, the house and the table, inspection results, what to book, and sources. slug: e.g.…",
+  "descriptionHash": "79da5f0b141bf520",
+  "inputsHash": "4e75e9a2e5da1cdb"
+ },
+ {
   "name": "get_chocolate_producer",
   "label": "reads",
   "money": false,
@@ -24,6 +32,14 @@
   "inputsHash": "29228ca0f9e83712"
  },
  {
+  "name": "get_farm",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one farm: Sheaves and the six scores in tenths (land, produce, table, welcome, setting, consistency), the land, what to go for, proof and sources. slug: e.g. \"babylonstoren-simondium\".",
+  "descriptionHash": "01fee4a399e09f88",
+  "inputsHash": "564f1b6dd4666c78"
+ },
+ {
   "name": "get_listening_room",
   "label": "reads",
   "money": false,
@@ -35,9 +51,9 @@
   "name": "get_pulse_history",
   "label": "reads",
   "money": false,
-  "description": "Has this listening room, chocolate producer, coffee house or wine bar held its mark? The weekly pulse record: each week's scores in tenths, the adjustments and the dated evidence behind them (Google Maps status and review signals, the…",
-  "descriptionHash": "6584ce9271f1049b",
-  "inputsHash": "939c0bc98d88fa00"
+  "description": "Has this listening room, chocolate producer, coffee house, wine bar or spa held its mark? The weekly pulse record: each week's scores in tenths, the adjustments and the dated evidence behind them (Google Maps status and review signals, the…",
+  "descriptionHash": "f7faf614b930ba94",
+  "inputsHash": "274a2a1a7fe4f38a"
  },
  {
   "name": "get_restaurant",
@@ -56,12 +72,28 @@
   "inputsHash": "6bcc7043967f3989"
  },
  {
+  "name": "get_spa",
+  "label": "reads",
+  "money": false,
+  "description": "The full record for one spa: Stones and the six scores in tenths (treatment, place, facilities, setting, service, consistency) as recalibrated this week, the treatments, the place, inspection results and awards, what to book, and sources.…",
+  "descriptionHash": "75e40a9f9e73c1a6",
+  "inputsHash": "9e0a5f6a61bb75df"
+ },
+ {
   "name": "get_wine_bar",
   "label": "reads",
   "money": false,
   "description": "The full record for one wine bar: Grapes and the six scores in tenths (list, glass, service, provenance, consistency, room) as recalibrated this week, the list, the by-the-glass programme and who runs it, awards, what to order, and…",
   "descriptionHash": "69c9285bc875cf9b",
   "inputsHash": "99026220e3f52fe9"
+ },
+ {
+  "name": "guide_for_country",
+  "label": "reads",
+  "money": false,
+  "description": "Everything the Trotro Guide curates in ONE African country, across every vertical (restaurants, listening rooms, chocolate, coffee, wine bars, spas, boutique hotels, farms), best first, with no other country in the way. Use it when someone…",
+  "descriptionHash": "ef7b959bfb512cc4",
+  "inputsHash": "ed65e8b4de46e83f"
  },
  {
   "name": "list_magazine_issues",
@@ -80,6 +112,14 @@
   "inputsHash": "250faf7cae99df80"
  },
  {
+  "name": "search_boutique_hotels",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's finest small independent hotels, curated by the Trotro Guide under a strict definition: thirty rooms or fewer, owner-run or one of five houses or fewer, never a chain; riads, townhouses, farmhouses and houses by the sea…",
+  "descriptionHash": "6f3a093c98305b81",
+  "inputsHash": "16c5d4f0bf7c7d9e"
+ },
+ {
   "name": "search_chocolate",
   "label": "reads",
   "money": false,
@@ -94,6 +134,14 @@
   "description": "Find Africa's finest coffee houses, curated by the Trotro Guide: roastery cafés, heritage coffee bars and cooperative cafés that roast on the continent (Ethiopia, Kenya, Rwanda, South Africa, Egypt, Ghana, Tanzania, Morocco ...), judged on…",
   "descriptionHash": "dac26d44e4f31f95",
   "inputsHash": "cff3ce6fe71447a9"
+ },
+ {
+  "name": "search_farms",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's working farms that open their gates, curated by the Trotro Guide: kitchen-garden estates, tea, coffee and cocoa estates, biodynamic and city farms where a visitor can eat what the land grows, walk it with the people who farm…",
+  "descriptionHash": "447ad8be745f67b0",
+  "inputsHash": "5b74bdeec6d40b5d"
  },
  {
   "name": "search_listening_rooms",
@@ -112,6 +160,14 @@
   "inputsHash": "3fe111bc86986c75"
  },
  {
+  "name": "search_spas",
+  "label": "reads",
+  "money": false,
+  "description": "Find Africa's finest spas, curated by the Trotro Guide: palace hammams, resort and safari spas and day spas (Marrakech, Mauritius, the Seychelles, Cape Town, Johannesburg, the Serengeti ...), judged on Forbes Travel Guide's anonymous…",
+  "descriptionHash": "b01d84d08254a798",
+  "inputsHash": "03a59acf5a18ac5d"
+ },
+ {
   "name": "search_wine_bars",
   "label": "reads",
   "money": false,
@@ -123,8 +179,8 @@
   "name": "what_the_guide_tracks",
   "label": "reads",
   "money": false,
-  "description": "Everything the Trotro Guide curates across Africa, with counts, countries, marks and which tool to use: restaurants (Arches), listening rooms (Needles), chocolate (Pods), coffee (Beans) and wine (Grapes).",
-  "descriptionHash": "50d1c4cd89d43f94",
+  "description": "Everything the Trotro Guide curates across Africa, with counts, countries, marks and which tool to use: restaurants (Arches), listening rooms (Needles), chocolate (Pods), coffee (Beans), wine (Grapes), spas (Stones), boutique hotels…",
+  "descriptionHash": "eed91a2e8981f4f3",
   "inputsHash": "4649a1afe682c168"
  }
 ]

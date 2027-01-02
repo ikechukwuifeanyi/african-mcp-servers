@@ -1,0 +1,10 @@
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"get_boutique_hotel"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"get_farm"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"description","tool":"get_pulse_history"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"inputs","tool":"get_pulse_history"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"get_spa"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"guide_for_country"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"search_boutique_hotels"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"search_farms"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"added","tool":"search_spas"}
+{"date":"2027-01-02","server":"trotro-guide","kind":"description","tool":"what_the_guide_tracks"}

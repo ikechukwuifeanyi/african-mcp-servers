@@ -11,7 +11,7 @@
   "name": "ask_pipeworx_grounded",
   "label": "reads",
   "money": false,
-  "description": "Hallucination-resistant answer mode for high-stakes reads. Same routing as ask_pipeworx, picks the right tool from 24,480 across 6457 sources, fills arguments, fetches the data, then EXTRACTS the answer using ONLY what the tool result…",
+  "description": "Hallucination-resistant answer mode for high-stakes reads. Same routing as ask_pipeworx, picks the right tool from 24,528 across 6468 sources, fills arguments, fetches the data, then EXTRACTS the answer using ONLY what the tool result…",
   "descriptionHash": "35181b5a1653c3a2",
   "inputsHash": "7af605f339dbe9a8"
  },
